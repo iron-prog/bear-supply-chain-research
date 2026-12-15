@@ -1,0 +1,10 @@
+{
+  "description": "Exploratory convenience sample of Python repositories",
+  "repositories": [
+    "github.com/psf/requests",
+    "github.com/pallets/flask",
+    "github.com/django/django",
+    "github.com/fastapi/fastapi",
+    "github.com/urllib3/urllib3"
+  ]
+}
