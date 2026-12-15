@@ -1,0 +1,167 @@
+{
+  "files": [
+    {
+      "bytes": 45607,
+      "path": "data/django-sbom.json",
+      "sha256": "e4a6eb0a30359250b0520c25a1983d87da0ca266a286643da662baf59ef90a0e"
+    },
+    {
+      "bytes": 23614,
+      "path": "data/django-scorecard.json",
+      "sha256": "f56b421d310cbe243ed06fb182c02973f7b8b39d06b4ffac08883236b0669397"
+    },
+    {
+      "bytes": 241860,
+      "path": "data/flask-sbom.json",
+      "sha256": "9a33f7d4943076b429826d33f1d5de2ae0d1dbf6672f38142d86717260fcb246"
+    },
+    {
+      "bytes": 7937,
+      "path": "data/flask-scorecard.json",
+      "sha256": "be4daa39aeb62bf6df4be8a1a8dbcdf5a7c8ebc51bdfbc93001f9242dd8e534a"
+    },
+    {
+      "bytes": 35372,
+      "path": "data/osv-sample.json",
+      "sha256": "02a1b55b3955d4623ce460e709decc67f74fc3cf531a6f63381c381e17149119"
+    },
+    {
+      "bytes": 28225,
+      "path": "data/requests-sbom.json",
+      "sha256": "b68bc24df227b5d36fd3237ef5a7e7ab5932776da096b8d76f73476d17374121"
+    },
+    {
+      "bytes": 8653,
+      "path": "data/requests-scorecard.json",
+      "sha256": "4292aef0bf56a380bb656c91427fab7d2e8e5ac4209e20c5ca3ad19a6cb6aae5"
+    },
+    {
+      "bytes": 339211,
+      "path": "data/urllib3-sbom.json",
+      "sha256": "2b7b3bcd0f47e8b171939866a75e3148faea7aabae9f8dece125ceb31721601e"
+    },
+    {
+      "bytes": 11987,
+      "path": "data/urllib3-scorecard.json",
+      "sha256": "fc342f7b699065c38f92f04efe357d4cd31ffd67dd17637d71bda24266c1c6d9"
+    }
+  ],
+  "historical_osv_query": {
+    "ecosystem": "PyPI",
+    "endpoint": "https://api.osv.dev/v1/query",
+    "method": "POST",
+    "package": "requests",
+    "sha256": "02a1b55b3955d4623ce460e709decc67f74fc3cf531a6f63381c381e17149119",
+    "version": "2.19.0"
+  },
+  "repositories": [
+    {
+      "repository": "github.com/psf/requests",
+      "sbom_format": "CycloneDX",
+      "sbom_sha256": "b68bc24df227b5d36fd3237ef5a7e7ab5932776da096b8d76f73476d17374121",
+      "sbom_spec_version": "1.7",
+      "sbom_status": "available",
+      "sbom_timestamp": "2026-12-14T22:31:31+05:30",
+      "sbom_tools": {
+        "components": [
+          {
+            "author": "anchore",
+            "name": "syft",
+            "type": "application",
+            "version": "1.57.2"
+          }
+        ]
+      },
+      "scorecard_commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "scorecard_date": "2026-11-30",
+      "scorecard_sha256": "4292aef0bf56a380bb656c91427fab7d2e8e5ac4209e20c5ca3ad19a6cb6aae5",
+      "scorecard_status": "available",
+      "scorecard_version": "v5.7.0",
+      "source_commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "source_commit_matches_scorecard": true
+    },
+    {
+      "repository": "github.com/pallets/flask",
+      "sbom_format": "CycloneDX",
+      "sbom_sha256": "9a33f7d4943076b429826d33f1d5de2ae0d1dbf6672f38142d86717260fcb246",
+      "sbom_spec_version": "1.7",
+      "sbom_status": "available",
+      "sbom_timestamp": "2026-12-14T22:31:20+05:30",
+      "sbom_tools": {
+        "components": [
+          {
+            "author": "anchore",
+            "name": "syft",
+            "type": "application",
+            "version": "1.57.2"
+          }
+        ]
+      },
+      "scorecard_commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "scorecard_date": "2026-11-30",
+      "scorecard_sha256": "be4daa39aeb62bf6df4be8a1a8dbcdf5a7c8ebc51bdfbc93001f9242dd8e534a",
+      "scorecard_status": "available",
+      "scorecard_version": "v5.7.0",
+      "source_commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "source_commit_matches_scorecard": true
+    },
+    {
+      "repository": "github.com/django/django",
+      "sbom_format": "CycloneDX",
+      "sbom_sha256": "e4a6eb0a30359250b0520c25a1983d87da0ca266a286643da662baf59ef90a0e",
+      "sbom_spec_version": "1.7",
+      "sbom_status": "available",
+      "sbom_timestamp": "2026-12-14T22:31:09+05:30",
+      "sbom_tools": {
+        "components": [
+          {
+            "author": "anchore",
+            "name": "syft",
+            "type": "application",
+            "version": "1.57.2"
+          }
+        ]
+      },
+      "scorecard_commit": "56b3b1bf02099ec86c6a4ef7ed17dd674689cedd",
+      "scorecard_date": "2026-12-14",
+      "scorecard_sha256": "f56b421d310cbe243ed06fb182c02973f7b8b39d06b4ffac08883236b0669397",
+      "scorecard_status": "available",
+      "scorecard_version": "v5.7.0",
+      "source_commit": "56b3b1bf02099ec86c6a4ef7ed17dd674689cedd",
+      "source_commit_matches_scorecard": true
+    },
+    {
+      "collection_note": "Scorecard request returned HTTP 404 during initial collection.",
+      "repository": "github.com/fastapi/fastapi",
+      "sbom_status": "missing",
+      "scorecard_status": "missing",
+      "source_commit": null
+    },
+    {
+      "repository": "github.com/urllib3/urllib3",
+      "sbom_format": "CycloneDX",
+      "sbom_sha256": "2b7b3bcd0f47e8b171939866a75e3148faea7aabae9f8dece125ceb31721601e",
+      "sbom_spec_version": "1.7",
+      "sbom_status": "available",
+      "sbom_timestamp": "2026-12-14T22:31:39+05:30",
+      "sbom_tools": {
+        "components": [
+          {
+            "author": "anchore",
+            "name": "syft",
+            "type": "application",
+            "version": "1.57.2"
+          }
+        ]
+      },
+      "scorecard_commit": "90afd7d87cb348c16094cc24493971324be928a0",
+      "scorecard_date": "2026-12-13T13:04:50Z",
+      "scorecard_sha256": "fc342f7b699065c38f92f04efe357d4cd31ffd67dd17637d71bda24266c1c6d9",
+      "scorecard_status": "available",
+      "scorecard_version": "v5.7.0",
+      "source_commit": "90afd7d87cb348c16094cc24493971324be928a0",
+      "source_commit_matches_scorecard": true
+    }
+  ],
+  "sampling_method": "Convenience sample"
+}
