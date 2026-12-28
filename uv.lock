@@ -22,6 +22,7 @@ source = { editable = "." }
 dependencies = [
     { name = "httpx" },
     { name = "packageurl-python" },
+    { name = "packaging" },
 ]
 
 [package.dev-dependencies]
@@ -35,6 +36,7 @@ dev = [
 requires-dist = [
     { name = "httpx", specifier = ">=0.28,<1" },
     { name = "packageurl-python", specifier = ">=0.16,<1" },
+    { name = "packaging", specifier = ">=24,<27" },
 ]
 
 [package.metadata.requires-dev]

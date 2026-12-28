@@ -1,0 +1,6570 @@
+{
+  "advisories": {
+    "alias_group_count": 8,
+    "groups": [
+      {
+        "advisory_ids": [
+          "GHSA-37ch-88jc-xwx2"
+        ],
+        "group_id": "CVE-2024-45296",
+        "identifiers": [
+          "CVE-2024-45296",
+          "CVE-2026-4867",
+          "GHSA-37ch-88jc-xwx2",
+          "GHSA-9wv6-86v2-598j"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-6rw7-vpxm-498p"
+        ],
+        "group_id": "CVE-2025-15284",
+        "identifiers": [
+          "CVE-2025-15284",
+          "GHSA-6rw7-vpxm-498p"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-6pq8-jhm2-2vcw"
+        ],
+        "group_id": "CVE-2026-110816",
+        "identifiers": [
+          "CVE-2026-110816",
+          "GHSA-6pq8-jhm2-2vcw"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-27r3-jxmh-p828"
+        ],
+        "group_id": "CVE-2026-111181",
+        "identifiers": [
+          "CVE-2026-111181",
+          "GHSA-27r3-jxmh-p828"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-v422-hmwv-36x6"
+        ],
+        "group_id": "CVE-2026-12590",
+        "identifiers": [
+          "CVE-2026-12590",
+          "GHSA-v422-hmwv-36x6"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-w7fw-mjwx-w883"
+        ],
+        "group_id": "CVE-2026-2391",
+        "identifiers": [
+          "CVE-2026-2391",
+          "GHSA-w7fw-mjwx-w883"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "qs's arrayLimit bypass in comma parsing allows denial of service"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-4mjr-xmp4-gh2g"
+        ],
+        "group_id": "CVE-2026-82417",
+        "identifiers": [
+          "CVE-2026-82417",
+          "GHSA-4mjr-xmp4-gh2g"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "qs: Denial of Service via Attacker Controlled isBuffer"
+        ]
+      },
+      {
+        "advisory_ids": [
+          "GHSA-q8mj-m7cp-5q26"
+        ],
+        "group_id": "CVE-2026-8723",
+        "identifiers": [
+          "CVE-2026-8723",
+          "GHSA-q8mj-m7cp-5q26"
+        ],
+        "record_count": 1,
+        "summaries": [
+          "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set"
+        ]
+      }
+    ],
+    "observed_advisory_ids": [
+      "GHSA-27r3-jxmh-p828",
+      "GHSA-37ch-88jc-xwx2",
+      "GHSA-4mjr-xmp4-gh2g",
+      "GHSA-6pq8-jhm2-2vcw",
+      "GHSA-6rw7-vpxm-498p",
+      "GHSA-q8mj-m7cp-5q26",
+      "GHSA-v422-hmwv-36x6",
+      "GHSA-w7fw-mjwx-w883"
+    ],
+    "unavailable_advisory_details": []
+  },
+  "capture_finished": "2026-12-28T16:23:03.890787+00:00",
+  "capture_started": "2026-12-28T16:22:46.013781+00:00",
+  "casing_sensitivity": {
+    "changed_spelling_observations": [
+      {
+        "canonical_repository": "github.com/raynos/function-bind",
+        "key": [
+          "NPM",
+          "function-bind",
+          "1.1.2"
+        ],
+        "lowercase_lookup": {
+          "score": null,
+          "status": "not_found"
+        },
+        "source_spelling": "github.com/Raynos/function-bind",
+        "source_spelling_lookup": {
+          "commit": "40197beb5f4cf89dd005f0b268256c1e4716ea81",
+          "date": "2026-11-30",
+          "score": 4.5,
+          "status": "available"
+        }
+      },
+      {
+        "canonical_repository": "github.com/timothygu/generator-function",
+        "key": [
+          "NPM",
+          "generator-function",
+          "2.0.1"
+        ],
+        "lowercase_lookup": {
+          "commit": "0e6ed2ae2706c0e363014383b1ce7bffba819a71",
+          "date": "2026-12-21",
+          "score": 3.1,
+          "status": "available"
+        },
+        "source_spelling": "github.com/TimothyGu/generator-function",
+        "source_spelling_lookup": {
+          "score": null,
+          "status": "not_found"
+        }
+      },
+      {
+        "canonical_repository": "github.com/inspect-js/hasown",
+        "key": [
+          "NPM",
+          "hasown",
+          "2.0.4"
+        ],
+        "lowercase_lookup": {
+          "commit": "65c9fc9cabca2f10170a5d037d2f7f9f6380e80f",
+          "date": "2026-11-02",
+          "score": 3.8,
+          "status": "available"
+        },
+        "source_spelling": "github.com/inspect-js/hasOwn",
+        "source_spelling_lookup": {
+          "score": null,
+          "status": "not_found"
+        }
+      },
+      {
+        "canonical_repository": "github.com/chalker/safer-buffer",
+        "key": [
+          "NPM",
+          "safer-buffer",
+          "2.1.2"
+        ],
+        "lowercase_lookup": {
+          "score": null,
+          "status": "not_found"
+        },
+        "source_spelling": "github.com/ChALkeR/safer-buffer",
+        "source_spelling_lookup": {
+          "commit": "ed7f4fbca47c851873bc39a5a465d0de6d380950",
+          "date": "2026-12-21",
+          "score": 2.1,
+          "status": "available"
+        }
+      },
+      {
+        "canonical_repository": "github.com/rob--w/proxy-from-env",
+        "key": [
+          "NPM",
+          "proxy-from-env",
+          "1.1.0"
+        ],
+        "lowercase_lookup": {
+          "score": null,
+          "status": "not_found"
+        },
+        "source_spelling": "github.com/Rob--W/proxy-from-env",
+        "source_spelling_lookup": {
+          "commit": "570ce3a4279d83af3ff13e7600a347d01c453394",
+          "date": "2026-11-30",
+          "score": 2.9,
+          "status": "available"
+        }
+      }
+    ],
+    "dependency_versions": 93,
+    "different_source_spelling_versions": 5,
+    "either_lookup_available_versions": 79,
+    "lowercase_scored_versions": 76,
+    "source_spelling_scored_versions": 77
+  },
+  "depth_occurrences": {
+    "depth_2": {
+      "dependency_versions": 25,
+      "mapped_repository_scorecard_coverage": 1.0,
+      "mapped_unique_repositories": 24,
+      "mapped_versions": 25,
+      "mapping_statuses": {
+        "candidate": 25
+      },
+      "osv_complete": 25,
+      "osv_match_bounds": {
+        "lower_count": 0,
+        "lower_fraction": 0.0,
+        "upper_count": 0,
+        "upper_fraction": 0.0
+      },
+      "osv_statuses": {
+        "no_match": 25
+      },
+      "osv_unknown_or_partial": 0,
+      "score_below_threshold_bounds": {
+        "4": {
+          "lower_count": 11,
+          "lower_fraction": 0.44,
+          "upper_count": 11,
+          "upper_fraction": 0.44
+        },
+        "6": {
+          "lower_count": 20,
+          "lower_fraction": 0.8,
+          "upper_count": 20,
+          "upper_fraction": 0.8
+        },
+        "8": {
+          "lower_count": 24,
+          "lower_fraction": 0.96,
+          "upper_count": 24,
+          "upper_fraction": 0.96
+        }
+      },
+      "scorecard_statuses": {
+        "available": 25
+      },
+      "scored_unique_repositories": 24,
+      "scored_versions": 25,
+      "version_scorecard_coverage": 1.0
+    },
+    "depth_3_plus": {
+      "dependency_versions": 39,
+      "mapped_repository_scorecard_coverage": 0.375,
+      "mapped_unique_repositories": 24,
+      "mapped_versions": 39,
+      "mapping_statuses": {
+        "candidate": 39
+      },
+      "osv_complete": 39,
+      "osv_match_bounds": {
+        "lower_count": 0,
+        "lower_fraction": 0.0,
+        "upper_count": 0,
+        "upper_fraction": 0.0
+      },
+      "osv_statuses": {
+        "no_match": 39
+      },
+      "osv_unknown_or_partial": 0,
+      "score_below_threshold_bounds": {
+        "4": {
+          "lower_count": 11,
+          "lower_fraction": 0.28205128205128205,
+          "upper_count": 36,
+          "upper_fraction": 0.9230769230769231
+        },
+        "6": {
+          "lower_count": 12,
+          "lower_fraction": 0.3076923076923077,
+          "upper_count": 37,
+          "upper_fraction": 0.9487179487179487
+        },
+        "8": {
+          "lower_count": 14,
+          "lower_fraction": 0.358974358974359,
+          "upper_count": 39,
+          "upper_fraction": 1.0
+        }
+      },
+      "scorecard_statuses": {
+        "available": 14,
+        "not_found": 25
+      },
+      "scored_unique_repositories": 9,
+      "scored_versions": 14,
+      "version_scorecard_coverage": 0.358974358974359
+    },
+    "direct": {
+      "dependency_versions": 48,
+      "mapped_repository_scorecard_coverage": 0.9565217391304348,
+      "mapped_unique_repositories": 46,
+      "mapped_versions": 48,
+      "mapping_statuses": {
+        "candidate": 48
+      },
+      "osv_complete": 48,
+      "osv_match_bounds": {
+        "lower_count": 3,
+        "lower_fraction": 0.0625,
+        "upper_count": 3,
+        "upper_fraction": 0.0625
+      },
+      "osv_statuses": {
+        "match": 3,
+        "no_match": 45
+      },
+      "osv_unknown_or_partial": 0,
+      "score_below_threshold_bounds": {
+        "4": {
+          "lower_count": 9,
+          "lower_fraction": 0.1875,
+          "upper_count": 11,
+          "upper_fraction": 0.22916666666666666
+        },
+        "6": {
+          "lower_count": 17,
+          "lower_fraction": 0.3541666666666667,
+          "upper_count": 19,
+          "upper_fraction": 0.3958333333333333
+        },
+        "8": {
+          "lower_count": 42,
+          "lower_fraction": 0.875,
+          "upper_count": 44,
+          "upper_fraction": 0.9166666666666666
+        }
+      },
+      "scorecard_statuses": {
+        "available": 46,
+        "not_found": 2
+      },
+      "scored_unique_repositories": 44,
+      "scored_versions": 46,
+      "version_scorecard_coverage": 0.9583333333333334
+    }
+  },
+  "ecosystem_occurrences": {
+    "NPM": {
+      "dependency_versions": 96,
+      "mapped_repository_scorecard_coverage": 0.7948717948717948,
+      "mapped_unique_repositories": 78,
+      "mapped_versions": 96,
+      "mapping_statuses": {
+        "candidate": 96
+      },
+      "osv_complete": 96,
+      "osv_match_bounds": {
+        "lower_count": 3,
+        "lower_fraction": 0.03125,
+        "upper_count": 3,
+        "upper_fraction": 0.03125
+      },
+      "osv_statuses": {
+        "match": 3,
+        "no_match": 93
+      },
+      "osv_unknown_or_partial": 0,
+      "score_below_threshold_bounds": {
+        "4": {
+          "lower_count": 31,
+          "lower_fraction": 0.3229166666666667,
+          "upper_count": 57,
+          "upper_fraction": 0.59375
+        },
+        "6": {
+          "lower_count": 44,
+          "lower_fraction": 0.4583333333333333,
+          "upper_count": 70,
+          "upper_fraction": 0.7291666666666666
+        },
+        "8": {
+          "lower_count": 70,
+          "lower_fraction": 0.7291666666666666,
+          "upper_count": 96,
+          "upper_fraction": 1.0
+        }
+      },
+      "scorecard_statuses": {
+        "available": 70,
+        "not_found": 26
+      },
+      "scored_unique_repositories": 62,
+      "scored_versions": 70,
+      "version_scorecard_coverage": 0.7291666666666666
+    },
+    "PYPI": {
+      "dependency_versions": 16,
+      "mapped_repository_scorecard_coverage": 0.9285714285714286,
+      "mapped_unique_repositories": 14,
+      "mapped_versions": 16,
+      "mapping_statuses": {
+        "candidate": 16
+      },
+      "osv_complete": 16,
+      "osv_match_bounds": {
+        "lower_count": 0,
+        "lower_fraction": 0.0,
+        "upper_count": 0,
+        "upper_fraction": 0.0
+      },
+      "osv_statuses": {
+        "no_match": 16
+      },
+      "osv_unknown_or_partial": 0,
+      "score_below_threshold_bounds": {
+        "4": {
+          "lower_count": 0,
+          "lower_fraction": 0.0,
+          "upper_count": 1,
+          "upper_fraction": 0.0625
+        },
+        "6": {
+          "lower_count": 5,
+          "lower_fraction": 0.3125,
+          "upper_count": 6,
+          "upper_fraction": 0.375
+        },
+        "8": {
+          "lower_count": 10,
+          "lower_fraction": 0.625,
+          "upper_count": 11,
+          "upper_fraction": 0.6875
+        }
+      },
+      "scorecard_statuses": {
+        "available": 15,
+        "not_found": 1
+      },
+      "scored_unique_repositories": 13,
+      "scored_versions": 15,
+      "version_scorecard_coverage": 0.9375
+    }
+  },
+  "globally_unique_dependency_versions": {
+    "dependency_versions": 93,
+    "mapped_repository_scorecard_coverage": 0.8152173913043478,
+    "mapped_unique_repositories": 92,
+    "mapped_versions": 93,
+    "mapping_statuses": {
+      "candidate": 93
+    },
+    "osv_complete": 93,
+    "osv_match_bounds": {
+      "lower_count": 3,
+      "lower_fraction": 0.03225806451612903,
+      "upper_count": 3,
+      "upper_fraction": 0.03225806451612903
+    },
+    "osv_statuses": {
+      "match": 3,
+      "no_match": 90
+    },
+    "osv_unknown_or_partial": 0,
+    "score_below_threshold_bounds": {
+      "4": {
+        "lower_count": 26,
+        "lower_fraction": 0.27956989247311825,
+        "upper_count": 43,
+        "upper_fraction": 0.46236559139784944
+      },
+      "6": {
+        "lower_count": 44,
+        "lower_fraction": 0.4731182795698925,
+        "upper_count": 61,
+        "upper_fraction": 0.6559139784946236
+      },
+      "8": {
+        "lower_count": 72,
+        "lower_fraction": 0.7741935483870968,
+        "upper_count": 89,
+        "upper_fraction": 0.956989247311828
+      }
+    },
+    "scorecard_statuses": {
+      "available": 76,
+      "not_found": 17
+    },
+    "scored_unique_repositories": 75,
+    "scored_versions": 76,
+    "version_scorecard_coverage": 0.8172043010752689
+  },
+  "graph_statuses": {
+    "available": 6,
+    "not_found": 1
+  },
+  "mapping_sensitivity": {
+    "https_only": {
+      "dependency_versions": 93,
+      "mapped_versions": 20,
+      "scored_fraction": 0.20430107526881722,
+      "scored_unique_repositories": 19,
+      "scored_versions": 19,
+      "unique_candidate_repositories": 20
+    },
+    "structured": {
+      "dependency_versions": 93,
+      "mapped_versions": 93,
+      "scored_fraction": 0.8172043010752689,
+      "scored_unique_repositories": 75,
+      "scored_versions": 76,
+      "unique_candidate_repositories": 92
+    }
+  },
+  "mapping_sensitivity_by_ecosystem": {
+    "NPM": {
+      "https_only": {
+        "dependency_versions": 79,
+        "mapped_versions": 6,
+        "scored_fraction": 0.0759493670886076,
+        "scored_unique_repositories": 6,
+        "scored_versions": 6,
+        "unique_candidate_repositories": 6
+      },
+      "structured": {
+        "dependency_versions": 79,
+        "mapped_versions": 79,
+        "scored_fraction": 0.7974683544303798,
+        "scored_unique_repositories": 62,
+        "scored_versions": 63,
+        "unique_candidate_repositories": 78
+      }
+    },
+    "PYPI": {
+      "https_only": {
+        "dependency_versions": 14,
+        "mapped_versions": 14,
+        "scored_fraction": 0.9285714285714286,
+        "scored_unique_repositories": 13,
+        "scored_versions": 13,
+        "unique_candidate_repositories": 14
+      },
+      "structured": {
+        "dependency_versions": 14,
+        "mapped_versions": 14,
+        "scored_fraction": 0.9285714285714286,
+        "scored_unique_repositories": 13,
+        "scored_versions": 13,
+        "unique_candidate_repositories": 14
+      }
+    }
+  },
+  "root_scoped_occurrences": {
+    "dependency_versions": 112,
+    "mapped_repository_scorecard_coverage": 0.8152173913043478,
+    "mapped_unique_repositories": 92,
+    "mapped_versions": 112,
+    "mapping_statuses": {
+      "candidate": 112
+    },
+    "osv_complete": 112,
+    "osv_match_bounds": {
+      "lower_count": 3,
+      "lower_fraction": 0.026785714285714284,
+      "upper_count": 3,
+      "upper_fraction": 0.026785714285714284
+    },
+    "osv_statuses": {
+      "match": 3,
+      "no_match": 109
+    },
+    "osv_unknown_or_partial": 0,
+    "score_below_threshold_bounds": {
+      "4": {
+        "lower_count": 31,
+        "lower_fraction": 0.2767857142857143,
+        "upper_count": 58,
+        "upper_fraction": 0.5178571428571429
+      },
+      "6": {
+        "lower_count": 49,
+        "lower_fraction": 0.4375,
+        "upper_count": 76,
+        "upper_fraction": 0.6785714285714286
+      },
+      "8": {
+        "lower_count": 80,
+        "lower_fraction": 0.7142857142857143,
+        "upper_count": 107,
+        "upper_fraction": 0.9553571428571429
+      }
+    },
+    "scorecard_statuses": {
+      "available": 85,
+      "not_found": 27
+    },
+    "scored_unique_repositories": 75,
+    "scored_versions": 85,
+    "version_scorecard_coverage": 0.7589285714285714
+  },
+  "root_threshold_sensitivity": {
+    "4": {
+      "at_or_above_root_threshold": 7,
+      "inherited_evidence_unknown": 1,
+      "no_observed_dependency_match": 5,
+      "with_observed_dependency_match": 1
+    },
+    "6": {
+      "at_or_above_root_threshold": 5,
+      "below_root_threshold": 2,
+      "no_observed_dependency_match": 4,
+      "with_observed_dependency_match": 1
+    },
+    "8": {
+      "at_or_above_root_threshold": 1,
+      "below_root_threshold": 6,
+      "with_observed_dependency_match": 1
+    }
+  },
+  "roots": [
+    {
+      "advisories": {
+        "alias_group_count": 0,
+        "groups": [],
+        "observed_advisory_ids": [],
+        "unavailable_advisory_details": []
+      },
+      "dependencies": [
+        {
+          "candidates": [
+            "github.com/certifi/python-certifi"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/certifi/python-certifi"
+          ],
+          "key": [
+            "PYPI",
+            "certifi",
+            "2026.11.20"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/certifi/python-certifi",
+          "scorecard": {
+            "commit": "bf6a4859116b0cba96673893e394298bbe529b1f",
+            "date": "2026-11-30",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "bf6a4859116b0cba96673893e394298bbe529b1f",
+            "date": "2026-11-30",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/certifi/python-certifi"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jawah/charset_normalizer"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/jawah/charset_normalizer"
+          ],
+          "key": [
+            "PYPI",
+            "charset-normalizer",
+            "3.5.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jawah/charset_normalizer",
+          "scorecard": {
+            "commit": "0b45fe26ec06006533c4b038fe239a01957e9d71",
+            "date": "2026-12-22T07:24:01Z",
+            "score": 9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "0b45fe26ec06006533c4b038fe239a01957e9d71",
+            "date": "2026-12-22T07:24:01Z",
+            "score": 9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jawah/charset_normalizer"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/kjd/idna"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/kjd/idna"
+          ],
+          "key": [
+            "PYPI",
+            "idna",
+            "3.22.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/kjd/idna",
+          "scorecard": {
+            "commit": "90dd38fc89ac02e34ca94e679f90b70945342149",
+            "date": "2026-12-28T04:33:29Z",
+            "score": 8.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "90dd38fc89ac02e34ca94e679f90b70945342149",
+            "date": "2026-12-28T04:33:29Z",
+            "score": 8.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/kjd/idna"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/urllib3/urllib3"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/urllib3/urllib3"
+          ],
+          "key": [
+            "PYPI",
+            "urllib3",
+            "2.8.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/urllib3/urllib3",
+          "scorecard": {
+            "commit": "31cfc875c52eafbbebc467673c4945fc5381d1db",
+            "date": "2026-12-27T05:27:13Z",
+            "score": 8.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "31cfc875c52eafbbebc467673c4945fc5381d1db",
+            "date": "2026-12-27T05:27:13Z",
+            "score": 8.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/urllib3/urllib3"
+          ]
+        }
+      ],
+      "depth_buckets": {
+        "depth_2": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "depth_3_plus": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "direct": {
+          "dependency_versions": 4,
+          "mapped_repository_scorecard_coverage": 1.0,
+          "mapped_unique_repositories": 4,
+          "mapped_versions": 4,
+          "mapping_statuses": {
+            "candidate": 4
+          },
+          "osv_complete": 4,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 4
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": 0.0,
+              "upper_count": 0,
+              "upper_fraction": 0.0
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": 0.0,
+              "upper_count": 0,
+              "upper_fraction": 0.0
+            },
+            "8": {
+              "lower_count": 1,
+              "lower_fraction": 0.25,
+              "upper_count": 1,
+              "upper_fraction": 0.25
+            }
+          },
+          "scorecard_statuses": {
+            "available": 4
+          },
+          "scored_unique_repositories": 4,
+          "scored_versions": 4,
+          "version_scorecard_coverage": 1.0
+        }
+      },
+      "graph": {
+        "edge_count": 4,
+        "node_count": 5,
+        "status": "available",
+        "unreachable_nodes": 0
+      },
+      "mapping_sensitivity": {
+        "https_only": {
+          "dependency_versions": 4,
+          "mapped_versions": 4,
+          "scored_fraction": 1.0,
+          "scored_unique_repositories": 4,
+          "scored_versions": 4,
+          "unique_candidate_repositories": 4
+        },
+        "structured": {
+          "dependency_versions": 4,
+          "mapped_versions": 4,
+          "scored_fraction": 1.0,
+          "scored_unique_repositories": 4,
+          "scored_versions": 4,
+          "unique_candidate_repositories": 4
+        }
+      },
+      "root": [
+        "PYPI",
+        "requests",
+        "2.32.5"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/psf/requests"
+        ],
+        "https_only_candidates": [
+          "github.com/psf/requests"
+        ],
+        "key": [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [
+            "GHSA-gc5v-m9x4-r6x2",
+            "PYSEC-2026-2275"
+          ],
+          "status": "match"
+        },
+        "repository": "github.com/psf/requests",
+        "scorecard": {
+          "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+          "date": "2026-11-30",
+          "score": 7.7,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+          "date": "2026-11-30",
+          "score": 7.7,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/psf/requests"
+        ]
+      },
+      "summary": {
+        "dependency_versions": 4,
+        "mapped_repository_scorecard_coverage": 1.0,
+        "mapped_unique_repositories": 4,
+        "mapped_versions": 4,
+        "mapping_statuses": {
+          "candidate": 4
+        },
+        "osv_complete": 4,
+        "osv_match_bounds": {
+          "lower_count": 0,
+          "lower_fraction": 0.0,
+          "upper_count": 0,
+          "upper_fraction": 0.0
+        },
+        "osv_statuses": {
+          "no_match": 4
+        },
+        "osv_unknown_or_partial": 0,
+        "score_below_threshold_bounds": {
+          "4": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "6": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "8": {
+            "lower_count": 1,
+            "lower_fraction": 0.25,
+            "upper_count": 1,
+            "upper_fraction": 0.25
+          }
+        },
+        "scorecard_statuses": {
+          "available": 4
+        },
+        "scored_unique_repositories": 4,
+        "scored_versions": 4,
+        "version_scorecard_coverage": 1.0
+      }
+    },
+    {
+      "advisories": {
+        "alias_group_count": 0,
+        "groups": [],
+        "observed_advisory_ids": [],
+        "unavailable_advisory_details": []
+      },
+      "dependencies": [
+        {
+          "candidates": [
+            "github.com/pallets-eco/blinker"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/pallets-eco/blinker"
+          ],
+          "key": [
+            "PYPI",
+            "blinker",
+            "1.9.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pallets-eco/blinker",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/pallets-eco/blinker"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pallets/click"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/pallets/click"
+          ],
+          "key": [
+            "PYPI",
+            "click",
+            "8.5.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pallets/click",
+          "scorecard": {
+            "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+            "date": "2026-11-30",
+            "score": 7.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+            "date": "2026-11-30",
+            "score": 7.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pallets/click"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pallets/itsdangerous"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/pallets/itsdangerous"
+          ],
+          "key": [
+            "PYPI",
+            "itsdangerous",
+            "2.2.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pallets/itsdangerous",
+          "scorecard": {
+            "commit": "672971d66a2ef9f85151e53283113f33d642dabd",
+            "date": "2026-11-30",
+            "score": 5.4,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "672971d66a2ef9f85151e53283113f33d642dabd",
+            "date": "2026-11-30",
+            "score": 5.4,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pallets/itsdangerous"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pallets/jinja"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/pallets/jinja"
+          ],
+          "key": [
+            "PYPI",
+            "jinja2",
+            "3.1.6"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pallets/jinja",
+          "scorecard": {
+            "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+            "date": "2026-11-30",
+            "score": 5.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+            "date": "2026-11-30",
+            "score": 5.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pallets/jinja"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pallets/markupsafe"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/pallets/markupsafe"
+          ],
+          "key": [
+            "PYPI",
+            "markupsafe",
+            "3.0.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pallets/markupsafe",
+          "scorecard": {
+            "commit": "4e111271b1494995708a9e878a10829b5e10c7ba",
+            "date": "2026-11-30",
+            "score": 7.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "4e111271b1494995708a9e878a10829b5e10c7ba",
+            "date": "2026-11-30",
+            "score": 7.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pallets/markupsafe"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pallets/werkzeug"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/pallets/werkzeug"
+          ],
+          "key": [
+            "PYPI",
+            "werkzeug",
+            "3.1.9"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pallets/werkzeug",
+          "scorecard": {
+            "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+            "date": "2026-11-30",
+            "score": 6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+            "date": "2026-11-30",
+            "score": 6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pallets/werkzeug"
+          ]
+        }
+      ],
+      "depth_buckets": {
+        "depth_2": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "depth_3_plus": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "direct": {
+          "dependency_versions": 6,
+          "mapped_repository_scorecard_coverage": 0.8333333333333334,
+          "mapped_unique_repositories": 6,
+          "mapped_versions": 6,
+          "mapping_statuses": {
+            "candidate": 6
+          },
+          "osv_complete": 6,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 6
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": 0.0,
+              "upper_count": 1,
+              "upper_fraction": 0.16666666666666666
+            },
+            "6": {
+              "lower_count": 2,
+              "lower_fraction": 0.3333333333333333,
+              "upper_count": 3,
+              "upper_fraction": 0.5
+            },
+            "8": {
+              "lower_count": 5,
+              "lower_fraction": 0.8333333333333334,
+              "upper_count": 6,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 5,
+            "not_found": 1
+          },
+          "scored_unique_repositories": 5,
+          "scored_versions": 5,
+          "version_scorecard_coverage": 0.8333333333333334
+        }
+      },
+      "graph": {
+        "edge_count": 8,
+        "node_count": 7,
+        "status": "available",
+        "unreachable_nodes": 0
+      },
+      "mapping_sensitivity": {
+        "https_only": {
+          "dependency_versions": 6,
+          "mapped_versions": 6,
+          "scored_fraction": 0.8333333333333334,
+          "scored_unique_repositories": 5,
+          "scored_versions": 5,
+          "unique_candidate_repositories": 6
+        },
+        "structured": {
+          "dependency_versions": 6,
+          "mapped_versions": 6,
+          "scored_fraction": 0.8333333333333334,
+          "scored_unique_repositories": 5,
+          "scored_versions": 5,
+          "unique_candidate_repositories": 6
+        }
+      },
+      "root": [
+        "PYPI",
+        "flask",
+        "3.1.2"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/pallets/flask"
+        ],
+        "https_only_candidates": [
+          "github.com/pallets/flask"
+        ],
+        "key": [
+          "PYPI",
+          "flask",
+          "3.1.2"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [
+            "GHSA-68rp-wp8r-4726",
+            "PYSEC-2026-2151"
+          ],
+          "status": "match"
+        },
+        "repository": "github.com/pallets/flask",
+        "scorecard": {
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "date": "2026-11-30",
+          "score": 7.1,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "date": "2026-11-30",
+          "score": 7.1,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/pallets/flask"
+        ]
+      },
+      "summary": {
+        "dependency_versions": 6,
+        "mapped_repository_scorecard_coverage": 0.8333333333333334,
+        "mapped_unique_repositories": 6,
+        "mapped_versions": 6,
+        "mapping_statuses": {
+          "candidate": 6
+        },
+        "osv_complete": 6,
+        "osv_match_bounds": {
+          "lower_count": 0,
+          "lower_fraction": 0.0,
+          "upper_count": 0,
+          "upper_fraction": 0.0
+        },
+        "osv_statuses": {
+          "no_match": 6
+        },
+        "osv_unknown_or_partial": 0,
+        "score_below_threshold_bounds": {
+          "4": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 1,
+            "upper_fraction": 0.16666666666666666
+          },
+          "6": {
+            "lower_count": 2,
+            "lower_fraction": 0.3333333333333333,
+            "upper_count": 3,
+            "upper_fraction": 0.5
+          },
+          "8": {
+            "lower_count": 5,
+            "lower_fraction": 0.8333333333333334,
+            "upper_count": 6,
+            "upper_fraction": 1.0
+          }
+        },
+        "scorecard_statuses": {
+          "available": 5,
+          "not_found": 1
+        },
+        "scored_unique_repositories": 5,
+        "scored_versions": 5,
+        "version_scorecard_coverage": 0.8333333333333334
+      }
+    },
+    {
+      "advisories": {
+        "alias_group_count": 0,
+        "groups": [],
+        "observed_advisory_ids": [],
+        "unavailable_advisory_details": []
+      },
+      "dependencies": [
+        {
+          "candidates": [
+            "github.com/agronholm/anyio"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/agronholm/anyio"
+          ],
+          "key": [
+            "PYPI",
+            "anyio",
+            "4.16.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/agronholm/anyio",
+          "scorecard": {
+            "commit": "1044d39b09b6e8c5a1c2c0199ab6091f499aa89c",
+            "date": "2026-11-30",
+            "score": 5.4,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "1044d39b09b6e8c5a1c2c0199ab6091f499aa89c",
+            "date": "2026-11-30",
+            "score": 5.4,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/agronholm/anyio"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/certifi/python-certifi"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/certifi/python-certifi"
+          ],
+          "key": [
+            "PYPI",
+            "certifi",
+            "2026.11.20"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/certifi/python-certifi",
+          "scorecard": {
+            "commit": "bf6a4859116b0cba96673893e394298bbe529b1f",
+            "date": "2026-11-30",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "bf6a4859116b0cba96673893e394298bbe529b1f",
+            "date": "2026-11-30",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/certifi/python-certifi"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/python-hyper/h11"
+          ],
+          "depth": 2,
+          "https_only_candidates": [
+            "github.com/python-hyper/h11"
+          ],
+          "key": [
+            "PYPI",
+            "h11",
+            "0.16.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/python-hyper/h11",
+          "scorecard": {
+            "commit": "62c5068c971579d61fa1b55373390e12f25fd856",
+            "date": "2026-11-30",
+            "score": 4.4,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "62c5068c971579d61fa1b55373390e12f25fd856",
+            "date": "2026-11-30",
+            "score": 4.4,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/python-hyper/h11"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/encode/httpcore"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/encode/httpcore"
+          ],
+          "key": [
+            "PYPI",
+            "httpcore",
+            "1.0.9"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/encode/httpcore",
+          "scorecard": {
+            "commit": "10a658221deb38a4c5b16db55ab554b0bf731707",
+            "date": "2026-12-14",
+            "score": 4.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "10a658221deb38a4c5b16db55ab554b0bf731707",
+            "date": "2026-12-14",
+            "score": 4.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/encode/httpcore"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/kjd/idna"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/kjd/idna"
+          ],
+          "key": [
+            "PYPI",
+            "idna",
+            "3.22.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/kjd/idna",
+          "scorecard": {
+            "commit": "90dd38fc89ac02e34ca94e679f90b70945342149",
+            "date": "2026-12-28T04:33:29Z",
+            "score": 8.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "90dd38fc89ac02e34ca94e679f90b70945342149",
+            "date": "2026-12-28T04:33:29Z",
+            "score": 8.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/kjd/idna"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/python/typing_extensions"
+          ],
+          "depth": 2,
+          "https_only_candidates": [
+            "github.com/python/typing_extensions"
+          ],
+          "key": [
+            "PYPI",
+            "typing-extensions",
+            "4.16.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/python/typing_extensions",
+          "scorecard": {
+            "commit": "a2024556ab75799fbd2f41d1c2d114dd6372de12",
+            "date": "2026-11-23",
+            "score": 8.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "a2024556ab75799fbd2f41d1c2d114dd6372de12",
+            "date": "2026-11-23",
+            "score": 8.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/python/typing_extensions"
+          ]
+        }
+      ],
+      "depth_buckets": {
+        "depth_2": {
+          "dependency_versions": 2,
+          "mapped_repository_scorecard_coverage": 1.0,
+          "mapped_unique_repositories": 2,
+          "mapped_versions": 2,
+          "mapping_statuses": {
+            "candidate": 2
+          },
+          "osv_complete": 2,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 2
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": 0.0,
+              "upper_count": 0,
+              "upper_fraction": 0.0
+            },
+            "6": {
+              "lower_count": 1,
+              "lower_fraction": 0.5,
+              "upper_count": 1,
+              "upper_fraction": 0.5
+            },
+            "8": {
+              "lower_count": 1,
+              "lower_fraction": 0.5,
+              "upper_count": 1,
+              "upper_fraction": 0.5
+            }
+          },
+          "scorecard_statuses": {
+            "available": 2
+          },
+          "scored_unique_repositories": 2,
+          "scored_versions": 2,
+          "version_scorecard_coverage": 1.0
+        },
+        "depth_3_plus": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "direct": {
+          "dependency_versions": 4,
+          "mapped_repository_scorecard_coverage": 1.0,
+          "mapped_unique_repositories": 4,
+          "mapped_versions": 4,
+          "mapping_statuses": {
+            "candidate": 4
+          },
+          "osv_complete": 4,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 4
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": 0.0,
+              "upper_count": 0,
+              "upper_fraction": 0.0
+            },
+            "6": {
+              "lower_count": 2,
+              "lower_fraction": 0.5,
+              "upper_count": 2,
+              "upper_fraction": 0.5
+            },
+            "8": {
+              "lower_count": 3,
+              "lower_fraction": 0.75,
+              "upper_count": 3,
+              "upper_fraction": 0.75
+            }
+          },
+          "scorecard_statuses": {
+            "available": 4
+          },
+          "scored_unique_repositories": 4,
+          "scored_versions": 4,
+          "version_scorecard_coverage": 1.0
+        }
+      },
+      "graph": {
+        "edge_count": 8,
+        "node_count": 7,
+        "status": "available",
+        "unreachable_nodes": 0
+      },
+      "mapping_sensitivity": {
+        "https_only": {
+          "dependency_versions": 6,
+          "mapped_versions": 6,
+          "scored_fraction": 1.0,
+          "scored_unique_repositories": 6,
+          "scored_versions": 6,
+          "unique_candidate_repositories": 6
+        },
+        "structured": {
+          "dependency_versions": 6,
+          "mapped_versions": 6,
+          "scored_fraction": 1.0,
+          "scored_unique_repositories": 6,
+          "scored_versions": 6,
+          "unique_candidate_repositories": 6
+        }
+      },
+      "root": [
+        "PYPI",
+        "httpx",
+        "0.28.1"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/encode/httpx"
+        ],
+        "https_only_candidates": [
+          "github.com/encode/httpx"
+        ],
+        "key": [
+          "PYPI",
+          "httpx",
+          "0.28.1"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [],
+          "status": "no_match"
+        },
+        "repository": "github.com/encode/httpx",
+        "scorecard": {
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "date": "2026-12-14",
+          "score": 5.7,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+          "date": "2026-12-14",
+          "score": 5.7,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/encode/httpx"
+        ]
+      },
+      "summary": {
+        "dependency_versions": 6,
+        "mapped_repository_scorecard_coverage": 1.0,
+        "mapped_unique_repositories": 6,
+        "mapped_versions": 6,
+        "mapping_statuses": {
+          "candidate": 6
+        },
+        "osv_complete": 6,
+        "osv_match_bounds": {
+          "lower_count": 0,
+          "lower_fraction": 0.0,
+          "upper_count": 0,
+          "upper_fraction": 0.0
+        },
+        "osv_statuses": {
+          "no_match": 6
+        },
+        "osv_unknown_or_partial": 0,
+        "score_below_threshold_bounds": {
+          "4": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "6": {
+            "lower_count": 3,
+            "lower_fraction": 0.5,
+            "upper_count": 3,
+            "upper_fraction": 0.5
+          },
+          "8": {
+            "lower_count": 4,
+            "lower_fraction": 0.6666666666666666,
+            "upper_count": 4,
+            "upper_fraction": 0.6666666666666666
+          }
+        },
+        "scorecard_statuses": {
+          "available": 6
+        },
+        "scored_unique_repositories": 6,
+        "scored_versions": 6,
+        "version_scorecard_coverage": 1.0
+      }
+    },
+    {
+      "advisories": {
+        "alias_group_count": 8,
+        "groups": [
+          {
+            "advisory_ids": [
+              "GHSA-37ch-88jc-xwx2"
+            ],
+            "group_id": "CVE-2024-45296",
+            "identifiers": [
+              "CVE-2024-45296",
+              "CVE-2026-4867",
+              "GHSA-37ch-88jc-xwx2",
+              "GHSA-9wv6-86v2-598j"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-6rw7-vpxm-498p"
+            ],
+            "group_id": "CVE-2025-15284",
+            "identifiers": [
+              "CVE-2025-15284",
+              "GHSA-6rw7-vpxm-498p"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-6pq8-jhm2-2vcw"
+            ],
+            "group_id": "CVE-2026-110816",
+            "identifiers": [
+              "CVE-2026-110816",
+              "GHSA-6pq8-jhm2-2vcw"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-27r3-jxmh-p828"
+            ],
+            "group_id": "CVE-2026-111181",
+            "identifiers": [
+              "CVE-2026-111181",
+              "GHSA-27r3-jxmh-p828"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-v422-hmwv-36x6"
+            ],
+            "group_id": "CVE-2026-12590",
+            "identifiers": [
+              "CVE-2026-12590",
+              "GHSA-v422-hmwv-36x6"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-w7fw-mjwx-w883"
+            ],
+            "group_id": "CVE-2026-2391",
+            "identifiers": [
+              "CVE-2026-2391",
+              "GHSA-w7fw-mjwx-w883"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "qs's arrayLimit bypass in comma parsing allows denial of service"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-4mjr-xmp4-gh2g"
+            ],
+            "group_id": "CVE-2026-82417",
+            "identifiers": [
+              "CVE-2026-82417",
+              "GHSA-4mjr-xmp4-gh2g"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "qs: Denial of Service via Attacker Controlled isBuffer"
+            ]
+          },
+          {
+            "advisory_ids": [
+              "GHSA-q8mj-m7cp-5q26"
+            ],
+            "group_id": "CVE-2026-8723",
+            "identifiers": [
+              "CVE-2026-8723",
+              "GHSA-q8mj-m7cp-5q26"
+            ],
+            "record_count": 1,
+            "summaries": [
+              "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set"
+            ]
+          }
+        ],
+        "observed_advisory_ids": [
+          "GHSA-27r3-jxmh-p828",
+          "GHSA-37ch-88jc-xwx2",
+          "GHSA-4mjr-xmp4-gh2g",
+          "GHSA-6pq8-jhm2-2vcw",
+          "GHSA-6rw7-vpxm-498p",
+          "GHSA-q8mj-m7cp-5q26",
+          "GHSA-v422-hmwv-36x6",
+          "GHSA-w7fw-mjwx-w883"
+        ],
+        "unavailable_advisory_details": []
+      },
+      "dependencies": [
+        {
+          "candidates": [
+            "github.com/jshttp/accepts"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "accepts",
+            "1.3.9"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/accepts",
+          "scorecard": {
+            "commit": "19db02a05c325e1814833c1b6fde58acdb5ba96a",
+            "date": "2026-07-06T22:37:05Z",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "19db02a05c325e1814833c1b6fde58acdb5ba96a",
+            "date": "2026-07-06T22:37:05Z",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/accepts"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/blakeembrey/array-flatten"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "array-flatten",
+            "1.1.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/blakeembrey/array-flatten",
+          "scorecard": {
+            "commit": "97ee847d203dd0f819bbf0972fa285fcc22b258e",
+            "date": "2026-11-30",
+            "score": 3.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "97ee847d203dd0f819bbf0972fa285fcc22b258e",
+            "date": "2026-11-30",
+            "score": 3.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/blakeembrey/array-flatten"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/async-function"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "async-function",
+            "1.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/async-function",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/async-function"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/async-generator-function"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "async-generator-function",
+            "1.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/async-generator-function",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/async-generator-function"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/expressjs/body-parser"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "body-parser",
+            "1.20.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [
+              "GHSA-27r3-jxmh-p828",
+              "GHSA-v422-hmwv-36x6"
+            ],
+            "status": "match"
+          },
+          "repository": "github.com/expressjs/body-parser",
+          "scorecard": {
+            "commit": "3767560e6de1fa7f981590545d4b1190890f5391",
+            "date": "2026-12-27T14:20:47Z",
+            "score": 7.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "3767560e6de1fa7f981590545d4b1190890f5391",
+            "date": "2026-12-27T14:20:47Z",
+            "score": 7.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/expressjs/body-parser"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/visionmedia/bytes.js"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "bytes",
+            "3.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/visionmedia/bytes.js",
+          "scorecard": {
+            "commit": "9ddc13b6c66e0cb293616fba246e05db4b6cef4d",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "9ddc13b6c66e0cb293616fba246e05db4b6cef4d",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/visionmedia/bytes.js"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/call-bind-apply-helpers"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "call-bind-apply-helpers",
+            "1.0.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/call-bind-apply-helpers",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/call-bind-apply-helpers"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/call-bound"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "call-bound",
+            "1.0.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/call-bound",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/call-bound"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/content-disposition"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "content-disposition",
+            "0.5.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/content-disposition",
+          "scorecard": {
+            "commit": "01734c246fd5988db939e0a41083b17987126655",
+            "date": "2026-12-22T02:40:29Z",
+            "score": 6.4,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "01734c246fd5988db939e0a41083b17987126655",
+            "date": "2026-12-22T02:40:29Z",
+            "score": 6.4,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/content-disposition"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/content-type"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "content-type",
+            "1.0.5"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/content-type",
+          "scorecard": {
+            "commit": "5d8c14e1a238e1841f621145c6426bf2cd20a72c",
+            "date": "2026-11-16",
+            "score": 7.4,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "5d8c14e1a238e1841f621145c6426bf2cd20a72c",
+            "date": "2026-11-16",
+            "score": 7.4,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/content-type"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/cookie"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "cookie",
+            "0.7.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/cookie",
+          "scorecard": {
+            "commit": "51c485421a95ee796de6d8dab53a5ade0a20db8a",
+            "date": "2026-08-25T08:01:38Z",
+            "score": 7.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "51c485421a95ee796de6d8dab53a5ade0a20db8a",
+            "date": "2026-08-25T08:01:38Z",
+            "score": 7.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/cookie"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/visionmedia/node-cookie-signature"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/visionmedia/node-cookie-signature"
+          ],
+          "key": [
+            "NPM",
+            "cookie-signature",
+            "1.0.6"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/visionmedia/node-cookie-signature",
+          "scorecard": {
+            "commit": "b7bd4cb9500bfa5e696143f51d61e5f24f7a625d",
+            "date": "2026-12-07",
+            "score": 2.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "b7bd4cb9500bfa5e696143f51d61e5f24f7a625d",
+            "date": "2026-12-07",
+            "score": 2.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/visionmedia/node-cookie-signature"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/visionmedia/debug"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "debug",
+            "2.6.9"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/visionmedia/debug",
+          "scorecard": {
+            "commit": "666dbc50680933bde9e7fde3a6c3241102e8f60b",
+            "date": "2026-11-16",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "666dbc50680933bde9e7fde3a6c3241102e8f60b",
+            "date": "2026-11-16",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/visionmedia/debug"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/dougwilson/nodejs-depd"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "depd",
+            "2.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/dougwilson/nodejs-depd",
+          "scorecard": {
+            "commit": "7ad9a48dff1e7fe52d4298da7c1235944073bfc9",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "7ad9a48dff1e7fe52d4298da7c1235944073bfc9",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/dougwilson/nodejs-depd"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/stream-utils/destroy"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "destroy",
+            "1.2.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/stream-utils/destroy",
+          "scorecard": {
+            "commit": "f387a486a42869ab8ef1c37a90922925063aeb57",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "f387a486a42869ab8ef1c37a90922925063aeb57",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/stream-utils/destroy"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/es-shims/dunder-proto"
+          ],
+          "depth": 6,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "dunder-proto",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/es-shims/dunder-proto",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/es-shims/dunder-proto"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jonathanong/ee-first"
+          ],
+          "depth": 2,
+          "https_only_candidates": [
+            "github.com/jonathanong/ee-first"
+          ],
+          "key": [
+            "NPM",
+            "ee-first",
+            "1.1.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jonathanong/ee-first",
+          "scorecard": {
+            "commit": "661cfe51c4ad65b968ca909b70772a007a098764",
+            "date": "2026-11-30",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "661cfe51c4ad65b968ca909b70772a007a098764",
+            "date": "2026-11-30",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jonathanong/ee-first"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pillarjs/encodeurl"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "encodeurl",
+            "1.0.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pillarjs/encodeurl",
+          "scorecard": {
+            "commit": "059977240f83b724c75b4f8f684d583dd4779c48",
+            "date": "2025-12-01T21:27:53Z",
+            "score": 6.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "059977240f83b724c75b4f8f684d583dd4779c48",
+            "date": "2025-12-01T21:27:53Z",
+            "score": 6.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pillarjs/encodeurl"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pillarjs/encodeurl"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "encodeurl",
+            "2.0.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pillarjs/encodeurl",
+          "scorecard": {
+            "commit": "059977240f83b724c75b4f8f684d583dd4779c48",
+            "date": "2025-12-01T21:27:53Z",
+            "score": 6.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "059977240f83b724c75b4f8f684d583dd4779c48",
+            "date": "2025-12-01T21:27:53Z",
+            "score": 6.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pillarjs/encodeurl"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/es-define-property"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-define-property",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/es-define-property",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/es-define-property"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/es-errors"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-errors",
+            "1.3.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/es-errors",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/es-errors"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/es-object-atoms"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-object-atoms",
+            "1.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/es-object-atoms",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/es-object-atoms"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/component/escape-html"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/component/escape-html"
+          ],
+          "key": [
+            "NPM",
+            "escape-html",
+            "1.0.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/component/escape-html",
+          "scorecard": {
+            "commit": "b42947eefa79efff01b3fe988c4c7e7b051ec8d8",
+            "date": "2026-12-21",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "b42947eefa79efff01b3fe988c4c7e7b051ec8d8",
+            "date": "2026-12-21",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/component/escape-html"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/etag"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "etag",
+            "1.8.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/etag",
+          "scorecard": {
+            "commit": "5df2cfdd46d310ccf51638d5b702375cbd99da44",
+            "date": "2026-06-22T22:54:45Z",
+            "score": 6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "5df2cfdd46d310ccf51638d5b702375cbd99da44",
+            "date": "2026-06-22T22:54:45Z",
+            "score": 6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/etag"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pillarjs/finalhandler"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "finalhandler",
+            "1.3.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pillarjs/finalhandler",
+          "scorecard": {
+            "commit": "17a43509f8c322b611f27c3d991ede7416c8da05",
+            "date": "2026-12-22T02:39:03Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "17a43509f8c322b611f27c3d991ede7416c8da05",
+            "date": "2026-12-22T02:39:03Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pillarjs/finalhandler"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/forwarded"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "forwarded",
+            "0.2.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/forwarded",
+          "scorecard": {
+            "commit": "b3097d832aea409b1a1934fd60ecba8129116edc",
+            "date": "2026-11-09",
+            "score": 5.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "b3097d832aea409b1a1934fd60ecba8129116edc",
+            "date": "2026-11-09",
+            "score": 5.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/forwarded"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/fresh"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "fresh",
+            "0.5.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/fresh",
+          "scorecard": {
+            "commit": "388c73ea2bfd40a5d4a9c367f37445b9885e92a6",
+            "date": "2026-12-22T02:40:50Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "388c73ea2bfd40a5d4a9c367f37445b9885e92a6",
+            "date": "2026-12-22T02:40:50Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/fresh"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/raynos/function-bind"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "function-bind",
+            "1.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/raynos/function-bind",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "commit": "40197beb5f4cf89dd005f0b268256c1e4716ea81",
+            "date": "2026-11-30",
+            "score": 4.5,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/Raynos/function-bind"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/timothygu/generator-function"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "generator-function",
+            "2.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/timothygu/generator-function",
+          "scorecard": {
+            "commit": "0e6ed2ae2706c0e363014383b1ce7bffba819a71",
+            "date": "2026-12-21",
+            "score": 3.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/TimothyGu/generator-function"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/get-intrinsic"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "get-intrinsic",
+            "1.3.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/get-intrinsic",
+          "scorecard": {
+            "commit": "dddf5ac2693ef9acc9e2f3ca5d501ba645e50090",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "dddf5ac2693ef9acc9e2f3ca5d501ba645e50090",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ljharb/get-intrinsic"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/get-proto"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "get-proto",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/get-proto",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/get-proto"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/gopd"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "gopd",
+            "1.2.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/gopd",
+          "scorecard": {
+            "commit": "662b07819410e3f83329721bb890ea91f4db47e0",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "662b07819410e3f83329721bb890ea91f4db47e0",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ljharb/gopd"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/inspect-js/has-symbols"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "has-symbols",
+            "1.1.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/inspect-js/has-symbols",
+          "scorecard": {
+            "commit": "8e5041604a716727cb95bb8ec1e25423a427756d",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "8e5041604a716727cb95bb8ec1e25423a427756d",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/inspect-js/has-symbols"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/inspect-js/hasown"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "hasown",
+            "2.0.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/inspect-js/hasown",
+          "scorecard": {
+            "commit": "65c9fc9cabca2f10170a5d037d2f7f9f6380e80f",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/inspect-js/hasOwn"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/http-errors"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "http-errors",
+            "2.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/http-errors",
+          "scorecard": {
+            "commit": "814207e1f69eab337d82794c8f4e552805d02047",
+            "date": "2026-12-22T02:40:35Z",
+            "score": 7.2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "814207e1f69eab337d82794c8f4e552805d02047",
+            "date": "2026-12-22T02:40:35Z",
+            "score": 7.2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/http-errors"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ashtuchkin/iconv-lite"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "iconv-lite",
+            "0.4.24"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ashtuchkin/iconv-lite",
+          "scorecard": {
+            "commit": "b5a801b6388299451886d72ccf0f33a501f6b7ef",
+            "date": "2026-11-30",
+            "score": 5.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "b5a801b6388299451886d72ccf0f33a501f6b7ef",
+            "date": "2026-11-30",
+            "score": 5.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ashtuchkin/iconv-lite"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/isaacs/inherits"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "inherits",
+            "2.0.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/isaacs/inherits",
+          "scorecard": {
+            "commit": "b10941ca718ae3a01b4183fb4d044f055f109a74",
+            "date": "2026-11-30",
+            "score": 3.6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "b10941ca718ae3a01b4183fb4d044f055f109a74",
+            "date": "2026-11-30",
+            "score": 3.6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/isaacs/inherits"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/whitequark/ipaddr.js"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "ipaddr.js",
+            "1.9.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/whitequark/ipaddr.js",
+          "scorecard": {
+            "commit": "97f20854eba980d5de1df0497bc7eed5a0eeb9fa",
+            "date": "2026-12-21",
+            "score": 5.6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "97f20854eba980d5de1df0497bc7eed5a0eeb9fa",
+            "date": "2026-12-21",
+            "score": 5.6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/whitequark/ipaddr.js"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/es-shims/math-intrinsics"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "math-intrinsics",
+            "1.1.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/es-shims/math-intrinsics",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/es-shims/math-intrinsics"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/media-typer"
+          ],
+          "depth": 2,
+          "https_only_candidates": [
+            "github.com/jshttp/media-typer"
+          ],
+          "key": [
+            "NPM",
+            "media-typer",
+            "0.3.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/media-typer",
+          "scorecard": {
+            "commit": "102bab110bdbc87c76bc0bd585a5f5e754204b13",
+            "date": "2026-10-13T02:33:55Z",
+            "score": 5.6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "102bab110bdbc87c76bc0bd585a5f5e754204b13",
+            "date": "2026-10-13T02:33:55Z",
+            "score": 5.6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/media-typer"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/sindresorhus/merge-descriptors"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "merge-descriptors",
+            "1.0.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/sindresorhus/merge-descriptors",
+          "scorecard": {
+            "commit": "1780e2b719eb1f3edad4053e2d4447e2bb51f675",
+            "date": "2026-11-23",
+            "score": 3.4,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "1780e2b719eb1f3edad4053e2d4447e2bb51f675",
+            "date": "2026-11-23",
+            "score": 3.4,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/sindresorhus/merge-descriptors"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/methods"
+          ],
+          "depth": 1,
+          "https_only_candidates": [
+            "github.com/jshttp/methods"
+          ],
+          "key": [
+            "NPM",
+            "methods",
+            "1.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/methods",
+          "scorecard": {
+            "commit": "f89e491ab3f2a1e8c418648b890da2e96ef15edb",
+            "date": "2026-11-09",
+            "score": 5.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "f89e491ab3f2a1e8c418648b890da2e96ef15edb",
+            "date": "2026-11-09",
+            "score": 5.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/methods"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/broofa/node-mime"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "mime",
+            "1.6.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/broofa/node-mime",
+          "scorecard": {
+            "commit": "ddc25d2276759df702a8e91b257bc7b8738f5f4b",
+            "date": "2026-11-30",
+            "score": 4.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "ddc25d2276759df702a8e91b257bc7b8738f5f4b",
+            "date": "2026-11-30",
+            "score": 4.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/broofa/node-mime"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/mime-db"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "mime-db",
+            "1.52.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/mime-db",
+          "scorecard": {
+            "commit": "ba120a7f71bc8ab7d5299e88c0049063239029a7",
+            "date": "2026-08-24T21:42:25Z",
+            "score": 6.6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "ba120a7f71bc8ab7d5299e88c0049063239029a7",
+            "date": "2026-08-24T21:42:25Z",
+            "score": 6.6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/mime-db"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/mime-types"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "mime-types",
+            "2.1.35"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/mime-types",
+          "scorecard": {
+            "commit": "3a1187ee21388efe46b916d4991589d595bcb26c",
+            "date": "2026-12-22T02:39:43Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "3a1187ee21388efe46b916d4991589d595bcb26c",
+            "date": "2026-12-22T02:39:43Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/mime-types"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/zeit/ms"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "ms",
+            "2.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/zeit/ms",
+          "scorecard": {
+            "commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+            "date": "2026-12-07",
+            "score": 5,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+            "date": "2026-12-07",
+            "score": 5,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/zeit/ms"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/vercel/ms"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "ms",
+            "2.1.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/vercel/ms",
+          "scorecard": {
+            "commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+            "date": "2026-12-14",
+            "score": 5,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+            "date": "2026-12-14",
+            "score": 5,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/vercel/ms"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/negotiator"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "negotiator",
+            "0.6.5"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/negotiator",
+          "scorecard": {
+            "commit": "14b0a7b88e7e7bb1cae38681195951bff29ca2fd",
+            "date": "2026-10-20T12:44:21Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "14b0a7b88e7e7bb1cae38681195951bff29ca2fd",
+            "date": "2026-10-20T12:44:21Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/negotiator"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/inspect-js/object-inspect"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "object-inspect",
+            "1.14.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/inspect-js/object-inspect",
+          "scorecard": {
+            "commit": "0b7f10293627c0cadd48157ddf7e7634282170c0",
+            "date": "2026-11-23",
+            "score": 5.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "0b7f10293627c0cadd48157ddf7e7634282170c0",
+            "date": "2026-11-23",
+            "score": 5.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/inspect-js/object-inspect"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/on-finished"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "on-finished",
+            "2.4.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/on-finished",
+          "scorecard": {
+            "commit": "00ed69c7cf0175bdf6169df56b5e79e6df8c6137",
+            "date": "2026-12-22T02:39:12Z",
+            "score": 7.2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "00ed69c7cf0175bdf6169df56b5e79e6df8c6137",
+            "date": "2026-12-22T02:39:12Z",
+            "score": 7.2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/on-finished"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pillarjs/parseurl"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "parseurl",
+            "1.3.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pillarjs/parseurl",
+          "scorecard": {
+            "commit": "97cab2ffdba7bdab88061bd2f415b9dfa193b9d5",
+            "date": "2026-06-29T22:31:22Z",
+            "score": 6.2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "97cab2ffdba7bdab88061bd2f415b9dfa193b9d5",
+            "date": "2026-06-29T22:31:22Z",
+            "score": 6.2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pillarjs/parseurl"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pillarjs/path-to-regexp"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "path-to-regexp",
+            "0.1.12"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [
+              "GHSA-37ch-88jc-xwx2"
+            ],
+            "status": "match"
+          },
+          "repository": "github.com/pillarjs/path-to-regexp",
+          "scorecard": {
+            "commit": "8877f41873e37a30258d3935feaf1d2679321735",
+            "date": "2026-08-28T18:42:16Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "8877f41873e37a30258d3935feaf1d2679321735",
+            "date": "2026-08-28T18:42:16Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pillarjs/path-to-regexp"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/proxy-addr"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "proxy-addr",
+            "2.0.8"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/proxy-addr",
+          "scorecard": {
+            "commit": "a11ad82545698af5c33e59f3ed0b52eab79bf610",
+            "date": "2026-09-15T06:04:58Z",
+            "score": 7.3,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "a11ad82545698af5c33e59f3ed0b52eab79bf610",
+            "date": "2026-09-15T06:04:58Z",
+            "score": 7.3,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/proxy-addr"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/qs"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "qs",
+            "6.13.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [
+              "GHSA-4mjr-xmp4-gh2g",
+              "GHSA-6pq8-jhm2-2vcw",
+              "GHSA-6rw7-vpxm-498p",
+              "GHSA-q8mj-m7cp-5q26",
+              "GHSA-w7fw-mjwx-w883"
+            ],
+            "status": "match"
+          },
+          "repository": "github.com/ljharb/qs",
+          "scorecard": {
+            "commit": "43baea4655cb9b543fb1c5cc0db95cde42852140",
+            "date": "2026-11-16",
+            "score": 5.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "43baea4655cb9b543fb1c5cc0db95cde42852140",
+            "date": "2026-11-16",
+            "score": 5.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ljharb/qs"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/range-parser"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "range-parser",
+            "1.2.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/range-parser",
+          "scorecard": {
+            "commit": "a493aad9561a69c44e90051fa4d75d4ad48aed7c",
+            "date": "2026-11-30",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "a493aad9561a69c44e90051fa4d75d4ad48aed7c",
+            "date": "2026-11-30",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/range-parser"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/stream-utils/raw-body"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "raw-body",
+            "2.5.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/stream-utils/raw-body",
+          "scorecard": {
+            "commit": "001c5f794d609a0920e6ec7548c65e4571e7d1f8",
+            "date": "2026-12-22T02:39:49Z",
+            "score": 5.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "001c5f794d609a0920e6ec7548c65e4571e7d1f8",
+            "date": "2026-12-22T02:39:49Z",
+            "score": 5.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/stream-utils/raw-body"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/feross/safe-buffer"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "safe-buffer",
+            "5.2.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/feross/safe-buffer",
+          "scorecard": {
+            "commit": "bc5ead0f17e0da69bb97f727d19787778b738acc",
+            "date": "2026-12-14",
+            "score": 2.5,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "bc5ead0f17e0da69bb97f727d19787778b738acc",
+            "date": "2026-12-14",
+            "score": 2.5,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/feross/safe-buffer"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/chalker/safer-buffer"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "safer-buffer",
+            "2.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/chalker/safer-buffer",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "commit": "ed7f4fbca47c851873bc39a5a465d0de6d380950",
+            "date": "2026-12-21",
+            "score": 2.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ChALkeR/safer-buffer"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/pillarjs/send"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "send",
+            "0.19.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/pillarjs/send",
+          "scorecard": {
+            "commit": "4d246b3429f3ea44bb3a3193ef30d4497400f8ef",
+            "date": "2026-12-22T02:39:50Z",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "4d246b3429f3ea44bb3a3193ef30d4497400f8ef",
+            "date": "2026-12-22T02:39:50Z",
+            "score": 6.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/pillarjs/send"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/expressjs/serve-static"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "serve-static",
+            "1.16.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/expressjs/serve-static",
+          "scorecard": {
+            "commit": "47f66397b69dbb46a55b3671f13afd875c01f41e",
+            "date": "2026-12-21T21:17:37Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "47f66397b69dbb46a55b3671f13afd875c01f41e",
+            "date": "2026-12-21T21:17:37Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/expressjs/serve-static"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/wesleytodd/setprototypeof"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "setprototypeof",
+            "1.2.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/wesleytodd/setprototypeof",
+          "scorecard": {
+            "commit": "129b00faad103bb9ceace038c85fda03628bbc13",
+            "date": "2026-12-21",
+            "score": 3.2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "129b00faad103bb9ceace038c85fda03628bbc13",
+            "date": "2026-12-21",
+            "score": 3.2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/wesleytodd/setprototypeof"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/side-channel"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "side-channel",
+            "1.1.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/side-channel",
+          "scorecard": {
+            "commit": "3d260956bc92a85f140352bd814dc5c9d31fc65a",
+            "date": "2026-11-16",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "3d260956bc92a85f140352bd814dc5c9d31fc65a",
+            "date": "2026-11-16",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ljharb/side-channel"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/side-channel-list"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "side-channel-list",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/side-channel-list",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/side-channel-list"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/side-channel-map"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "side-channel-map",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/side-channel-map",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/side-channel-map"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/side-channel-weakmap"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "side-channel-weakmap",
+            "1.0.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/side-channel-weakmap",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/side-channel-weakmap"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/statuses"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "statuses",
+            "2.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/statuses",
+          "scorecard": {
+            "commit": "770a97d931c1bb40ebbfefdbb77f0419601890b5",
+            "date": "2026-03-09T21:47:24Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "770a97d931c1bb40ebbfefdbb77f0419601890b5",
+            "date": "2026-03-09T21:47:24Z",
+            "score": 7.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/statuses"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/component/toidentifier"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "toidentifier",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/component/toidentifier",
+          "scorecard": {
+            "commit": "a885785de8dc9eb3f5dba0c38de034ffdb68223f",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "a885785de8dc9eb3f5dba0c38de034ffdb68223f",
+            "date": "2026-12-21",
+            "score": 2.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/component/toidentifier"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/type-is"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "type-is",
+            "1.6.18"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/type-is",
+          "scorecard": {
+            "commit": "3fe15564b3585a28442a9d88421b8ac8954b9efc",
+            "date": "2026-08-10T22:00:26Z",
+            "score": 6.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "3fe15564b3585a28442a9d88421b8ac8954b9efc",
+            "date": "2026-08-10T22:00:26Z",
+            "score": 6.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/type-is"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/stream-utils/unpipe"
+          ],
+          "depth": 2,
+          "https_only_candidates": [
+            "github.com/stream-utils/unpipe"
+          ],
+          "key": [
+            "NPM",
+            "unpipe",
+            "1.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/stream-utils/unpipe",
+          "scorecard": {
+            "commit": "a69045d0f12752d64310eea365efa015cbfc97c5",
+            "date": "2026-11-16",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "a69045d0f12752d64310eea365efa015cbfc97c5",
+            "date": "2026-11-16",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/stream-utils/unpipe"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jaredhanson/utils-merge"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "utils-merge",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jaredhanson/utils-merge",
+          "scorecard": {
+            "commit": "28785ebce0697c077510debbaf08dcbe344953e7",
+            "date": "2026-11-23",
+            "score": 2.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "28785ebce0697c077510debbaf08dcbe344953e7",
+            "date": "2026-11-23",
+            "score": 2.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jaredhanson/utils-merge"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/vary"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "vary",
+            "1.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/vary",
+          "scorecard": {
+            "commit": "d31197cae861dccf2f635a805cc91a4aaf745eb5",
+            "date": "2026-12-22T02:40:05Z",
+            "score": 6.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "d31197cae861dccf2f635a805cc91a4aaf745eb5",
+            "date": "2026-12-22T02:40:05Z",
+            "score": 6.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/vary"
+          ]
+        }
+      ],
+      "depth_buckets": {
+        "depth_2": {
+          "dependency_versions": 18,
+          "mapped_repository_scorecard_coverage": 1.0,
+          "mapped_unique_repositories": 18,
+          "mapped_versions": 18,
+          "mapping_statuses": {
+            "candidate": 18
+          },
+          "osv_complete": 18,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 18
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 7,
+              "lower_fraction": 0.3888888888888889,
+              "upper_count": 7,
+              "upper_fraction": 0.3888888888888889
+            },
+            "6": {
+              "lower_count": 15,
+              "lower_fraction": 0.8333333333333334,
+              "upper_count": 15,
+              "upper_fraction": 0.8333333333333334
+            },
+            "8": {
+              "lower_count": 18,
+              "lower_fraction": 1.0,
+              "upper_count": 18,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 18
+          },
+          "scored_unique_repositories": 18,
+          "scored_versions": 18,
+          "version_scorecard_coverage": 1.0
+        },
+        "depth_3_plus": {
+          "dependency_versions": 22,
+          "mapped_repository_scorecard_coverage": 0.3181818181818182,
+          "mapped_unique_repositories": 22,
+          "mapped_versions": 22,
+          "mapping_statuses": {
+            "candidate": 22
+          },
+          "osv_complete": 22,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 22
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 5,
+              "lower_fraction": 0.22727272727272727,
+              "upper_count": 20,
+              "upper_fraction": 0.9090909090909091
+            },
+            "6": {
+              "lower_count": 6,
+              "lower_fraction": 0.2727272727272727,
+              "upper_count": 21,
+              "upper_fraction": 0.9545454545454546
+            },
+            "8": {
+              "lower_count": 7,
+              "lower_fraction": 0.3181818181818182,
+              "upper_count": 22,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 7,
+            "not_found": 15
+          },
+          "scored_unique_repositories": 7,
+          "scored_versions": 7,
+          "version_scorecard_coverage": 0.3181818181818182
+        },
+        "direct": {
+          "dependency_versions": 31,
+          "mapped_repository_scorecard_coverage": 1.0,
+          "mapped_unique_repositories": 31,
+          "mapped_versions": 31,
+          "mapping_statuses": {
+            "candidate": 31
+          },
+          "osv_complete": 31,
+          "osv_match_bounds": {
+            "lower_count": 3,
+            "lower_fraction": 0.0967741935483871,
+            "upper_count": 3,
+            "upper_fraction": 0.0967741935483871
+          },
+          "osv_statuses": {
+            "match": 3,
+            "no_match": 28
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 9,
+              "lower_fraction": 0.2903225806451613,
+              "upper_count": 9,
+              "upper_fraction": 0.2903225806451613
+            },
+            "6": {
+              "lower_count": 11,
+              "lower_fraction": 0.3548387096774194,
+              "upper_count": 11,
+              "upper_fraction": 0.3548387096774194
+            },
+            "8": {
+              "lower_count": 31,
+              "lower_fraction": 1.0,
+              "upper_count": 31,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 31
+          },
+          "scored_unique_repositories": 31,
+          "scored_versions": 31,
+          "version_scorecard_coverage": 1.0
+        }
+      },
+      "graph": {
+        "edge_count": 128,
+        "node_count": 72,
+        "status": "available",
+        "unreachable_nodes": 0
+      },
+      "mapping_sensitivity": {
+        "https_only": {
+          "dependency_versions": 71,
+          "mapped_versions": 6,
+          "scored_fraction": 0.08450704225352113,
+          "scored_unique_repositories": 6,
+          "scored_versions": 6,
+          "unique_candidate_repositories": 6
+        },
+        "structured": {
+          "dependency_versions": 71,
+          "mapped_versions": 71,
+          "scored_fraction": 0.7887323943661971,
+          "scored_unique_repositories": 55,
+          "scored_versions": 56,
+          "unique_candidate_repositories": 70
+        }
+      },
+      "root": [
+        "NPM",
+        "express",
+        "4.21.2"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/expressjs/express"
+        ],
+        "https_only_candidates": [],
+        "key": [
+          "NPM",
+          "express",
+          "4.21.2"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [],
+          "status": "no_match"
+        },
+        "repository": "github.com/expressjs/express",
+        "scorecard": {
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "date": "2026-12-21T21:19:15Z",
+          "score": 8.9,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+          "date": "2026-12-21T21:19:15Z",
+          "score": 8.9,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/expressjs/express"
+        ]
+      },
+      "summary": {
+        "dependency_versions": 71,
+        "mapped_repository_scorecard_coverage": 0.7857142857142857,
+        "mapped_unique_repositories": 70,
+        "mapped_versions": 71,
+        "mapping_statuses": {
+          "candidate": 71
+        },
+        "osv_complete": 71,
+        "osv_match_bounds": {
+          "lower_count": 3,
+          "lower_fraction": 0.04225352112676056,
+          "upper_count": 3,
+          "upper_fraction": 0.04225352112676056
+        },
+        "osv_statuses": {
+          "match": 3,
+          "no_match": 68
+        },
+        "osv_unknown_or_partial": 0,
+        "score_below_threshold_bounds": {
+          "4": {
+            "lower_count": 21,
+            "lower_fraction": 0.29577464788732394,
+            "upper_count": 36,
+            "upper_fraction": 0.5070422535211268
+          },
+          "6": {
+            "lower_count": 32,
+            "lower_fraction": 0.4507042253521127,
+            "upper_count": 47,
+            "upper_fraction": 0.6619718309859155
+          },
+          "8": {
+            "lower_count": 56,
+            "lower_fraction": 0.7887323943661971,
+            "upper_count": 71,
+            "upper_fraction": 1.0
+          }
+        },
+        "scorecard_statuses": {
+          "available": 56,
+          "not_found": 15
+        },
+        "scored_unique_repositories": 55,
+        "scored_versions": 56,
+        "version_scorecard_coverage": 0.7887323943661971
+      }
+    },
+    {
+      "advisories": {
+        "alias_group_count": 0,
+        "groups": [],
+        "observed_advisory_ids": [],
+        "unavailable_advisory_details": []
+      },
+      "dependencies": [
+        {
+          "candidates": [
+            "github.com/ljharb/async-function"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "async-function",
+            "1.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/async-function",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/async-function"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/async-generator-function"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "async-generator-function",
+            "1.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/async-generator-function",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/async-generator-function"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/alexindigo/asynckit"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "asynckit",
+            "0.4.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/alexindigo/asynckit",
+          "scorecard": {
+            "commit": "c187bb532519a78509942ce405c9165434003378",
+            "date": "2026-11-30",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "c187bb532519a78509942ce405c9165434003378",
+            "date": "2026-11-30",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/alexindigo/asynckit"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/call-bind-apply-helpers"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "call-bind-apply-helpers",
+            "1.0.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/call-bind-apply-helpers",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/call-bind-apply-helpers"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/felixge/node-combined-stream"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "combined-stream",
+            "1.0.8"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/felixge/node-combined-stream",
+          "scorecard": {
+            "commit": "5298bece5aba2cf4d2f5ec84c4fc128572c41cee",
+            "date": "2026-11-30",
+            "score": 2.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "5298bece5aba2cf4d2f5ec84c4fc128572c41cee",
+            "date": "2026-11-30",
+            "score": 2.1,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/felixge/node-combined-stream"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/felixge/node-delayed-stream"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "delayed-stream",
+            "1.0.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/felixge/node-delayed-stream",
+          "scorecard": {
+            "commit": "07a9dc99fb8f1a488160026b9ad77493f766fb84",
+            "date": "2026-11-30",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "07a9dc99fb8f1a488160026b9ad77493f766fb84",
+            "date": "2026-11-30",
+            "score": 2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/felixge/node-delayed-stream"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/es-shims/dunder-proto"
+          ],
+          "depth": 5,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "dunder-proto",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/es-shims/dunder-proto",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/es-shims/dunder-proto"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/es-define-property"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-define-property",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/es-define-property",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/es-define-property"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/es-errors"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-errors",
+            "1.3.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/es-errors",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/es-errors"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/es-object-atoms"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-object-atoms",
+            "1.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/es-object-atoms",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/es-object-atoms"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/es-shims/es-set-tostringtag"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "es-set-tostringtag",
+            "2.1.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/es-shims/es-set-tostringtag",
+          "scorecard": {
+            "commit": "90e506fbfe24630e6fe3871639000d2f0ba09d6f",
+            "date": "2026-12-14",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "90e506fbfe24630e6fe3871639000d2f0ba09d6f",
+            "date": "2026-12-14",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/es-shims/es-set-tostringtag"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/follow-redirects/follow-redirects"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "follow-redirects",
+            "1.16.3"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/follow-redirects/follow-redirects",
+          "scorecard": {
+            "commit": "0130c9ab9296132408319cf53b5e6bd47c055510",
+            "date": "2026-11-30",
+            "score": 5.7,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "0130c9ab9296132408319cf53b5e6bd47c055510",
+            "date": "2026-11-30",
+            "score": 5.7,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/follow-redirects/follow-redirects"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/form-data/form-data"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "form-data",
+            "4.0.7"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/form-data/form-data",
+          "scorecard": {
+            "commit": "ecd6d1ca3f77019c20a3b057a83bc09268cd0be9",
+            "date": "2026-11-30",
+            "score": 4.2,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "ecd6d1ca3f77019c20a3b057a83bc09268cd0be9",
+            "date": "2026-11-30",
+            "score": 4.2,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/form-data/form-data"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/raynos/function-bind"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "function-bind",
+            "1.1.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/raynos/function-bind",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "commit": "40197beb5f4cf89dd005f0b268256c1e4716ea81",
+            "date": "2026-11-30",
+            "score": 4.5,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/Raynos/function-bind"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/timothygu/generator-function"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "generator-function",
+            "2.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/timothygu/generator-function",
+          "scorecard": {
+            "commit": "0e6ed2ae2706c0e363014383b1ce7bffba819a71",
+            "date": "2026-12-21",
+            "score": 3.1,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/TimothyGu/generator-function"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/get-intrinsic"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "get-intrinsic",
+            "1.3.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/get-intrinsic",
+          "scorecard": {
+            "commit": "dddf5ac2693ef9acc9e2f3ca5d501ba645e50090",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "dddf5ac2693ef9acc9e2f3ca5d501ba645e50090",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ljharb/get-intrinsic"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/get-proto"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "get-proto",
+            "1.0.1"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/get-proto",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/ljharb/get-proto"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/ljharb/gopd"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "gopd",
+            "1.2.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/ljharb/gopd",
+          "scorecard": {
+            "commit": "662b07819410e3f83329721bb890ea91f4db47e0",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "662b07819410e3f83329721bb890ea91f4db47e0",
+            "date": "2026-11-23",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/ljharb/gopd"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/inspect-js/has-symbols"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "has-symbols",
+            "1.1.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/inspect-js/has-symbols",
+          "scorecard": {
+            "commit": "8e5041604a716727cb95bb8ec1e25423a427756d",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "8e5041604a716727cb95bb8ec1e25423a427756d",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/inspect-js/has-symbols"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/inspect-js/has-tostringtag"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "has-tostringtag",
+            "1.0.2"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/inspect-js/has-tostringtag",
+          "scorecard": {
+            "commit": "72ad5650b10c6876c563f7d3e0ec7a03076c235d",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "72ad5650b10c6876c563f7d3e0ec7a03076c235d",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/inspect-js/has-tostringtag"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/inspect-js/hasown"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "hasown",
+            "2.0.4"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/inspect-js/hasown",
+          "scorecard": {
+            "commit": "65c9fc9cabca2f10170a5d037d2f7f9f6380e80f",
+            "date": "2026-11-02",
+            "score": 3.8,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/inspect-js/hasOwn"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/es-shims/math-intrinsics"
+          ],
+          "depth": 4,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "math-intrinsics",
+            "1.1.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/es-shims/math-intrinsics",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spellings": [
+            "github.com/es-shims/math-intrinsics"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/mime-db"
+          ],
+          "depth": 3,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "mime-db",
+            "1.52.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/mime-db",
+          "scorecard": {
+            "commit": "ba120a7f71bc8ab7d5299e88c0049063239029a7",
+            "date": "2026-08-24T21:42:25Z",
+            "score": 6.6,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "ba120a7f71bc8ab7d5299e88c0049063239029a7",
+            "date": "2026-08-24T21:42:25Z",
+            "score": 6.6,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/mime-db"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/jshttp/mime-types"
+          ],
+          "depth": 2,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "mime-types",
+            "2.1.35"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/jshttp/mime-types",
+          "scorecard": {
+            "commit": "3a1187ee21388efe46b916d4991589d595bcb26c",
+            "date": "2026-12-22T02:39:43Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spelling_scorecard": {
+            "commit": "3a1187ee21388efe46b916d4991589d595bcb26c",
+            "date": "2026-12-22T02:39:43Z",
+            "score": 6.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/jshttp/mime-types"
+          ]
+        },
+        {
+          "candidates": [
+            "github.com/rob--w/proxy-from-env"
+          ],
+          "depth": 1,
+          "https_only_candidates": [],
+          "key": [
+            "NPM",
+            "proxy-from-env",
+            "1.1.0"
+          ],
+          "mapping_status": "candidate",
+          "metadata_status": "available",
+          "osv": {
+            "ids": [],
+            "status": "no_match"
+          },
+          "repository": "github.com/rob--w/proxy-from-env",
+          "scorecard": {
+            "score": null,
+            "status": "not_found"
+          },
+          "source_spelling_scorecard": {
+            "commit": "570ce3a4279d83af3ff13e7600a347d01c453394",
+            "date": "2026-11-30",
+            "score": 2.9,
+            "status": "available"
+          },
+          "source_spellings": [
+            "github.com/Rob--W/proxy-from-env"
+          ]
+        }
+      ],
+      "depth_buckets": {
+        "depth_2": {
+          "dependency_versions": 5,
+          "mapped_repository_scorecard_coverage": 1.0,
+          "mapped_unique_repositories": 5,
+          "mapped_versions": 5,
+          "mapping_statuses": {
+            "candidate": 5
+          },
+          "osv_complete": 5,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 5
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 4,
+              "lower_fraction": 0.8,
+              "upper_count": 4,
+              "upper_fraction": 0.8
+            },
+            "6": {
+              "lower_count": 4,
+              "lower_fraction": 0.8,
+              "upper_count": 4,
+              "upper_fraction": 0.8
+            },
+            "8": {
+              "lower_count": 5,
+              "lower_fraction": 1.0,
+              "upper_count": 5,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 5
+          },
+          "scored_unique_repositories": 5,
+          "scored_versions": 5,
+          "version_scorecard_coverage": 1.0
+        },
+        "depth_3_plus": {
+          "dependency_versions": 17,
+          "mapped_repository_scorecard_coverage": 0.4117647058823529,
+          "mapped_unique_repositories": 17,
+          "mapped_versions": 17,
+          "mapping_statuses": {
+            "candidate": 17
+          },
+          "osv_complete": 17,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 17
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 6,
+              "lower_fraction": 0.35294117647058826,
+              "upper_count": 16,
+              "upper_fraction": 0.9411764705882353
+            },
+            "6": {
+              "lower_count": 6,
+              "lower_fraction": 0.35294117647058826,
+              "upper_count": 16,
+              "upper_fraction": 0.9411764705882353
+            },
+            "8": {
+              "lower_count": 7,
+              "lower_fraction": 0.4117647058823529,
+              "upper_count": 17,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 7,
+            "not_found": 10
+          },
+          "scored_unique_repositories": 7,
+          "scored_versions": 7,
+          "version_scorecard_coverage": 0.4117647058823529
+        },
+        "direct": {
+          "dependency_versions": 3,
+          "mapped_repository_scorecard_coverage": 0.6666666666666666,
+          "mapped_unique_repositories": 3,
+          "mapped_versions": 3,
+          "mapping_statuses": {
+            "candidate": 3
+          },
+          "osv_complete": 3,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": 0.0,
+            "upper_count": 0,
+            "upper_fraction": 0.0
+          },
+          "osv_statuses": {
+            "no_match": 3
+          },
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": 0.0,
+              "upper_count": 1,
+              "upper_fraction": 0.3333333333333333
+            },
+            "6": {
+              "lower_count": 2,
+              "lower_fraction": 0.6666666666666666,
+              "upper_count": 3,
+              "upper_fraction": 1.0
+            },
+            "8": {
+              "lower_count": 2,
+              "lower_fraction": 0.6666666666666666,
+              "upper_count": 3,
+              "upper_fraction": 1.0
+            }
+          },
+          "scorecard_statuses": {
+            "available": 2,
+            "not_found": 1
+          },
+          "scored_unique_repositories": 2,
+          "scored_versions": 2,
+          "version_scorecard_coverage": 0.6666666666666666
+        }
+      },
+      "graph": {
+        "edge_count": 37,
+        "node_count": 26,
+        "status": "available",
+        "unreachable_nodes": 0
+      },
+      "mapping_sensitivity": {
+        "https_only": {
+          "dependency_versions": 25,
+          "mapped_versions": 0,
+          "scored_fraction": 0.0,
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "unique_candidate_repositories": 0
+        },
+        "structured": {
+          "dependency_versions": 25,
+          "mapped_versions": 25,
+          "scored_fraction": 0.56,
+          "scored_unique_repositories": 14,
+          "scored_versions": 14,
+          "unique_candidate_repositories": 25
+        }
+      },
+      "root": [
+        "NPM",
+        "axios",
+        "1.7.9"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/axios/axios"
+        ],
+        "https_only_candidates": [],
+        "key": [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [
+            "GHSA-26pv-57r2-4g6r",
+            "GHSA-35jp-ww65-95wh",
+            "GHSA-3g43-6gmg-66jw",
+            "GHSA-3p68-rc4w-qgx5",
+            "GHSA-3w6x-2g7m-8v23",
+            "GHSA-42h9-826w-cgv3",
+            "GHSA-43fc-jf86-j433",
+            "GHSA-445q-vr5w-6q77",
+            "GHSA-4hjh-wcwx-xvwj",
+            "GHSA-5c9x-8gcm-mpgx",
+            "GHSA-62hf-57xw-28j9",
+            "GHSA-6746-99mh-37fc",
+            "GHSA-6chq-wfr3-2hj9",
+            "GHSA-777c-7fjr-54vf",
+            "GHSA-7q8q-rj6j-mhjq",
+            "GHSA-898c-q2cr-xwhg",
+            "GHSA-9fr6-4gfg-395g",
+            "GHSA-fvcv-3m26-pcqx",
+            "GHSA-hfxv-24rg-xrqf",
+            "GHSA-j5f8-grm9-p9fc",
+            "GHSA-j8rh-479h-cp32",
+            "GHSA-jqh4-m9w3-8hp9",
+            "GHSA-jr5f-v2jv-69x6",
+            "GHSA-m7pr-hjqh-92cm",
+            "GHSA-mmx7-hfxf-jppx",
+            "GHSA-p92q-9vqr-4j8v",
+            "GHSA-pf86-5x62-jrwf",
+            "GHSA-pmv8-rq9r-6j72",
+            "GHSA-pmwg-cvhr-8vh7",
+            "GHSA-q8qp-cvcw-x6jj",
+            "GHSA-vf2m-468p-8v99",
+            "GHSA-vh66-26gq-q6x8",
+            "GHSA-w9j2-pvgh-6h63",
+            "GHSA-xhjh-pmcv-23jw",
+            "GHSA-xx6v-rp6x-q39c"
+          ],
+          "status": "match"
+        },
+        "repository": "github.com/axios/axios",
+        "scorecard": {
+          "commit": "7c281d8f7a054a5a1527a50cbe444e217599274a",
+          "date": "2026-11-30",
+          "score": 7.4,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "7c281d8f7a054a5a1527a50cbe444e217599274a",
+          "date": "2026-11-30",
+          "score": 7.4,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/axios/axios"
+        ]
+      },
+      "summary": {
+        "dependency_versions": 25,
+        "mapped_repository_scorecard_coverage": 0.56,
+        "mapped_unique_repositories": 25,
+        "mapped_versions": 25,
+        "mapping_statuses": {
+          "candidate": 25
+        },
+        "osv_complete": 25,
+        "osv_match_bounds": {
+          "lower_count": 0,
+          "lower_fraction": 0.0,
+          "upper_count": 0,
+          "upper_fraction": 0.0
+        },
+        "osv_statuses": {
+          "no_match": 25
+        },
+        "osv_unknown_or_partial": 0,
+        "score_below_threshold_bounds": {
+          "4": {
+            "lower_count": 10,
+            "lower_fraction": 0.4,
+            "upper_count": 21,
+            "upper_fraction": 0.84
+          },
+          "6": {
+            "lower_count": 12,
+            "lower_fraction": 0.48,
+            "upper_count": 23,
+            "upper_fraction": 0.92
+          },
+          "8": {
+            "lower_count": 14,
+            "lower_fraction": 0.56,
+            "upper_count": 25,
+            "upper_fraction": 1.0
+          }
+        },
+        "scorecard_statuses": {
+          "available": 14,
+          "not_found": 11
+        },
+        "scored_unique_repositories": 14,
+        "scored_versions": 14,
+        "version_scorecard_coverage": 0.56
+      }
+    },
+    {
+      "advisories": {
+        "alias_group_count": 0,
+        "groups": [],
+        "observed_advisory_ids": [],
+        "unavailable_advisory_details": []
+      },
+      "dependencies": [],
+      "depth_buckets": {
+        "depth_2": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "depth_3_plus": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        },
+        "direct": {
+          "dependency_versions": 0,
+          "mapped_repository_scorecard_coverage": null,
+          "mapped_unique_repositories": 0,
+          "mapped_versions": 0,
+          "mapping_statuses": {},
+          "osv_complete": 0,
+          "osv_match_bounds": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "osv_statuses": {},
+          "osv_unknown_or_partial": 0,
+          "score_below_threshold_bounds": {
+            "4": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "6": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            },
+            "8": {
+              "lower_count": 0,
+              "lower_fraction": null,
+              "upper_count": 0,
+              "upper_fraction": null
+            }
+          },
+          "scorecard_statuses": {},
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "version_scorecard_coverage": null
+        }
+      },
+      "graph": {
+        "edge_count": 0,
+        "node_count": 1,
+        "status": "available",
+        "unreachable_nodes": 0
+      },
+      "mapping_sensitivity": {
+        "https_only": {
+          "dependency_versions": 0,
+          "mapped_versions": 0,
+          "scored_fraction": null,
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "unique_candidate_repositories": 0
+        },
+        "structured": {
+          "dependency_versions": 0,
+          "mapped_versions": 0,
+          "scored_fraction": null,
+          "scored_unique_repositories": 0,
+          "scored_versions": 0,
+          "unique_candidate_repositories": 0
+        }
+      },
+      "root": [
+        "NPM",
+        "commander",
+        "12.1.0"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/tj/commander.js"
+        ],
+        "https_only_candidates": [],
+        "key": [
+          "NPM",
+          "commander",
+          "12.1.0"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [],
+          "status": "no_match"
+        },
+        "repository": "github.com/tj/commander.js",
+        "scorecard": {
+          "commit": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+          "date": "2026-12-21",
+          "score": 7.8,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+          "date": "2026-12-21",
+          "score": 7.8,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/tj/commander.js"
+        ]
+      },
+      "summary": {
+        "dependency_versions": 0,
+        "mapped_repository_scorecard_coverage": null,
+        "mapped_unique_repositories": 0,
+        "mapped_versions": 0,
+        "mapping_statuses": {},
+        "osv_complete": 0,
+        "osv_match_bounds": {
+          "lower_count": 0,
+          "lower_fraction": null,
+          "upper_count": 0,
+          "upper_fraction": null
+        },
+        "osv_statuses": {},
+        "osv_unknown_or_partial": 0,
+        "score_below_threshold_bounds": {
+          "4": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "6": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          },
+          "8": {
+            "lower_count": 0,
+            "lower_fraction": null,
+            "upper_count": 0,
+            "upper_fraction": null
+          }
+        },
+        "scorecard_statuses": {},
+        "scored_unique_repositories": 0,
+        "scored_versions": 0,
+        "version_scorecard_coverage": null
+      }
+    },
+    {
+      "graph": {
+        "status": "not_found"
+      },
+      "root": [
+        "GO",
+        "github.com/spf13/cobra",
+        "v1.9.1"
+      ],
+      "root_evidence": {
+        "candidates": [
+          "github.com/spf13/cobra"
+        ],
+        "https_only_candidates": [
+          "github.com/spf13/cobra"
+        ],
+        "key": [
+          "GO",
+          "github.com/spf13/cobra",
+          "v1.9.1"
+        ],
+        "mapping_status": "candidate",
+        "metadata_status": "available",
+        "osv": {
+          "ids": [],
+          "status": "no_match"
+        },
+        "repository": "github.com/spf13/cobra",
+        "scorecard": {
+          "commit": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+          "date": "2026-11-30",
+          "score": 5.4,
+          "status": "available"
+        },
+        "source_spelling_scorecard": {
+          "commit": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+          "date": "2026-11-30",
+          "score": 5.4,
+          "status": "available"
+        },
+        "source_spellings": [
+          "github.com/spf13/cobra"
+        ]
+      }
+    }
+  ],
+  "sample_size": 7,
+  "schema": 1,
+  "shared_identities": [
+    {
+      "key": [
+        "NPM",
+        "async-function",
+        "1.0.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "async-generator-function",
+        "1.0.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "call-bind-apply-helpers",
+        "1.0.2"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "dunder-proto",
+        "1.0.1"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "es-define-property",
+        "1.0.1"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "es-errors",
+        "1.3.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "es-object-atoms",
+        "1.1.2"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "function-bind",
+        "1.1.2"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "generator-function",
+        "2.0.1"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "get-intrinsic",
+        "1.3.1"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "get-proto",
+        "1.0.1"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "gopd",
+        "1.2.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "has-symbols",
+        "1.1.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "hasown",
+        "2.0.4"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "math-intrinsics",
+        "1.1.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "mime-db",
+        "1.52.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NPM",
+        "mime-types",
+        "2.1.35"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        [
+          "NPM",
+          "express",
+          "4.21.2"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PYPI",
+        "certifi",
+        "2026.11.20"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "PYPI",
+          "httpx",
+          "0.28.1"
+        ],
+        [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PYPI",
+        "idna",
+        "3.22.0"
+      ],
+      "osv": {
+        "ids": [],
+        "status": "no_match"
+      },
+      "roots": [
+        [
+          "PYPI",
+          "httpx",
+          "0.28.1"
+        ],
+        [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ]
+      ]
+    }
+  ]
+}

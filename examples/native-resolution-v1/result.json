@@ -1,0 +1,4383 @@
+{
+  "capture_finished": "2026-12-28T16:34:51.775781+00:00",
+  "capture_started": "2026-12-28T16:33:48.603173+00:00",
+  "cases": [
+    {
+      "case": "requests-linux",
+      "native_dependency_versions": [
+        [
+          "PYPI",
+          "certifi",
+          "2026.11.20"
+        ],
+        [
+          "PYPI",
+          "charset-normalizer",
+          "3.5.3"
+        ],
+        [
+          "PYPI",
+          "idna",
+          "3.22"
+        ],
+        [
+          "PYPI",
+          "urllib3",
+          "2.8.1"
+        ]
+      ],
+      "native_details": {
+        "native_graph_status": "not_reconstructed"
+      },
+      "provider_comparison": {
+        "exact_matches": 2,
+        "observed_count": 4,
+        "observed_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22"
+          ],
+          [
+            "PYPI",
+            "urllib3",
+            "2.8.1"
+          ]
+        ],
+        "pypi_pep440_equivalent_spellings": [
+          {
+            "name": "idna",
+            "observed": "3.22",
+            "reference": "3.22.0"
+          }
+        ],
+        "reference_count": 4,
+        "reference_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22.0"
+          ],
+          [
+            "PYPI",
+            "urllib3",
+            "2.8.0"
+          ]
+        ],
+        "same_name_different_version_sets": [
+          {
+            "name": "idna",
+            "observed": [
+              "3.22"
+            ],
+            "reference": [
+              "3.22.0"
+            ],
+            "system": "PYPI"
+          },
+          {
+            "name": "urllib3",
+            "observed": [
+              "2.8.1"
+            ],
+            "reference": [
+              "2.8.0"
+            ],
+            "system": "PYPI"
+          }
+        ]
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "PYPI",
+        "requests",
+        "2.32.5"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 4,
+            "reference_only": [
+              [
+                "PYPI",
+                "certifi",
+                "2026.11.20"
+              ],
+              [
+                "PYPI",
+                "charset-normalizer",
+                "3.5.3"
+              ],
+              [
+                "PYPI",
+                "idna",
+                "3.22"
+              ],
+              [
+                "PYPI",
+                "urllib3",
+                "2.8.1"
+              ]
+            ],
+            "same_name_different_version_sets": [
+              {
+                "name": "certifi",
+                "observed": [],
+                "reference": [
+                  "2026.11.20"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "charset-normalizer",
+                "observed": [],
+                "reference": [
+                  "3.5.3"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "idna",
+                "observed": [],
+                "reference": [
+                  "3.22"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "urllib3",
+                "observed": [],
+                "reference": [
+                  "2.8.1"
+                ],
+                "system": "PYPI"
+              }
+            ]
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": false,
+          "wrapper_present": false
+        },
+        "requirements_projection": {
+          "comparison": {
+            "exact_matches": 4,
+            "observed_count": 4,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 4,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": false
+        }
+      },
+      "target": {
+        "platform": "x86_64-unknown-linux-gnu",
+        "python": "3.12.0"
+      }
+    },
+    {
+      "case": "requests-windows",
+      "native_dependency_versions": [
+        [
+          "PYPI",
+          "certifi",
+          "2026.11.20"
+        ],
+        [
+          "PYPI",
+          "charset-normalizer",
+          "3.5.3"
+        ],
+        [
+          "PYPI",
+          "idna",
+          "3.22"
+        ],
+        [
+          "PYPI",
+          "urllib3",
+          "2.8.1"
+        ]
+      ],
+      "native_details": {
+        "native_graph_status": "not_reconstructed"
+      },
+      "provider_comparison": {
+        "exact_matches": 2,
+        "observed_count": 4,
+        "observed_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22"
+          ],
+          [
+            "PYPI",
+            "urllib3",
+            "2.8.1"
+          ]
+        ],
+        "pypi_pep440_equivalent_spellings": [
+          {
+            "name": "idna",
+            "observed": "3.22",
+            "reference": "3.22.0"
+          }
+        ],
+        "reference_count": 4,
+        "reference_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22.0"
+          ],
+          [
+            "PYPI",
+            "urllib3",
+            "2.8.0"
+          ]
+        ],
+        "same_name_different_version_sets": [
+          {
+            "name": "idna",
+            "observed": [
+              "3.22"
+            ],
+            "reference": [
+              "3.22.0"
+            ],
+            "system": "PYPI"
+          },
+          {
+            "name": "urllib3",
+            "observed": [
+              "2.8.1"
+            ],
+            "reference": [
+              "2.8.0"
+            ],
+            "system": "PYPI"
+          }
+        ]
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "PYPI",
+        "requests",
+        "2.32.5"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 4,
+            "reference_only": [
+              [
+                "PYPI",
+                "certifi",
+                "2026.11.20"
+              ],
+              [
+                "PYPI",
+                "charset-normalizer",
+                "3.5.3"
+              ],
+              [
+                "PYPI",
+                "idna",
+                "3.22"
+              ],
+              [
+                "PYPI",
+                "urllib3",
+                "2.8.1"
+              ]
+            ],
+            "same_name_different_version_sets": [
+              {
+                "name": "certifi",
+                "observed": [],
+                "reference": [
+                  "2026.11.20"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "charset-normalizer",
+                "observed": [],
+                "reference": [
+                  "3.5.3"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "idna",
+                "observed": [],
+                "reference": [
+                  "3.22"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "urllib3",
+                "observed": [],
+                "reference": [
+                  "2.8.1"
+                ],
+                "system": "PYPI"
+              }
+            ]
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": false,
+          "wrapper_present": false
+        },
+        "requirements_projection": {
+          "comparison": {
+            "exact_matches": 4,
+            "observed_count": 4,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 4,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": false
+        }
+      },
+      "target": {
+        "platform": "x86_64-pc-windows-msvc",
+        "python": "3.12.0"
+      }
+    },
+    {
+      "case": "flask-linux",
+      "native_dependency_versions": [
+        [
+          "PYPI",
+          "blinker",
+          "1.9.0"
+        ],
+        [
+          "PYPI",
+          "click",
+          "8.5.1"
+        ],
+        [
+          "PYPI",
+          "itsdangerous",
+          "2.2.0"
+        ],
+        [
+          "PYPI",
+          "jinja2",
+          "3.1.6"
+        ],
+        [
+          "PYPI",
+          "markupsafe",
+          "3.0.4"
+        ],
+        [
+          "PYPI",
+          "werkzeug",
+          "3.1.9"
+        ]
+      ],
+      "native_details": {
+        "native_graph_status": "not_reconstructed"
+      },
+      "provider_comparison": {
+        "exact_matches": 6,
+        "observed_count": 6,
+        "observed_only": [],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 6,
+        "reference_only": [],
+        "same_name_different_version_sets": []
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "PYPI",
+        "flask",
+        "3.1.2"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [
+              [
+                "PYPI",
+                "blinker",
+                "1.9.0"
+              ],
+              [
+                "PYPI",
+                "click",
+                "8.5.1"
+              ],
+              [
+                "PYPI",
+                "itsdangerous",
+                "2.2.0"
+              ],
+              [
+                "PYPI",
+                "jinja2",
+                "3.1.6"
+              ],
+              [
+                "PYPI",
+                "markupsafe",
+                "3.0.4"
+              ],
+              [
+                "PYPI",
+                "werkzeug",
+                "3.1.9"
+              ]
+            ],
+            "same_name_different_version_sets": [
+              {
+                "name": "blinker",
+                "observed": [],
+                "reference": [
+                  "1.9.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "click",
+                "observed": [],
+                "reference": [
+                  "8.5.1"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "itsdangerous",
+                "observed": [],
+                "reference": [
+                  "2.2.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "jinja2",
+                "observed": [],
+                "reference": [
+                  "3.1.6"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "markupsafe",
+                "observed": [],
+                "reference": [
+                  "3.0.4"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "werkzeug",
+                "observed": [],
+                "reference": [
+                  "3.1.9"
+                ],
+                "system": "PYPI"
+              }
+            ]
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": false,
+          "wrapper_present": false
+        },
+        "requirements_projection": {
+          "comparison": {
+            "exact_matches": 6,
+            "observed_count": 6,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": false
+        }
+      },
+      "target": {
+        "platform": "x86_64-unknown-linux-gnu",
+        "python": "3.12.0"
+      }
+    },
+    {
+      "case": "flask-windows",
+      "native_dependency_versions": [
+        [
+          "PYPI",
+          "blinker",
+          "1.9.0"
+        ],
+        [
+          "PYPI",
+          "click",
+          "8.5.1"
+        ],
+        [
+          "PYPI",
+          "itsdangerous",
+          "2.2.0"
+        ],
+        [
+          "PYPI",
+          "jinja2",
+          "3.1.6"
+        ],
+        [
+          "PYPI",
+          "markupsafe",
+          "3.0.4"
+        ],
+        [
+          "PYPI",
+          "werkzeug",
+          "3.1.9"
+        ]
+      ],
+      "native_details": {
+        "native_graph_status": "not_reconstructed"
+      },
+      "provider_comparison": {
+        "exact_matches": 6,
+        "observed_count": 6,
+        "observed_only": [],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 6,
+        "reference_only": [],
+        "same_name_different_version_sets": []
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "PYPI",
+        "flask",
+        "3.1.2"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [
+              [
+                "PYPI",
+                "blinker",
+                "1.9.0"
+              ],
+              [
+                "PYPI",
+                "click",
+                "8.5.1"
+              ],
+              [
+                "PYPI",
+                "itsdangerous",
+                "2.2.0"
+              ],
+              [
+                "PYPI",
+                "jinja2",
+                "3.1.6"
+              ],
+              [
+                "PYPI",
+                "markupsafe",
+                "3.0.4"
+              ],
+              [
+                "PYPI",
+                "werkzeug",
+                "3.1.9"
+              ]
+            ],
+            "same_name_different_version_sets": [
+              {
+                "name": "blinker",
+                "observed": [],
+                "reference": [
+                  "1.9.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "click",
+                "observed": [],
+                "reference": [
+                  "8.5.1"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "itsdangerous",
+                "observed": [],
+                "reference": [
+                  "2.2.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "jinja2",
+                "observed": [],
+                "reference": [
+                  "3.1.6"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "markupsafe",
+                "observed": [],
+                "reference": [
+                  "3.0.4"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "werkzeug",
+                "observed": [],
+                "reference": [
+                  "3.1.9"
+                ],
+                "system": "PYPI"
+              }
+            ]
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": false,
+          "wrapper_present": false
+        },
+        "requirements_projection": {
+          "comparison": {
+            "exact_matches": 6,
+            "observed_count": 6,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": false
+        }
+      },
+      "target": {
+        "platform": "x86_64-pc-windows-msvc",
+        "python": "3.12.0"
+      }
+    },
+    {
+      "case": "httpx-linux",
+      "native_dependency_versions": [
+        [
+          "PYPI",
+          "anyio",
+          "4.16.0"
+        ],
+        [
+          "PYPI",
+          "certifi",
+          "2026.11.20"
+        ],
+        [
+          "PYPI",
+          "h11",
+          "0.16.0"
+        ],
+        [
+          "PYPI",
+          "httpcore",
+          "1.0.9"
+        ],
+        [
+          "PYPI",
+          "idna",
+          "3.22"
+        ],
+        [
+          "PYPI",
+          "typing-extensions",
+          "4.16.0"
+        ]
+      ],
+      "native_details": {
+        "native_graph_status": "not_reconstructed"
+      },
+      "provider_comparison": {
+        "exact_matches": 5,
+        "observed_count": 6,
+        "observed_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22"
+          ]
+        ],
+        "pypi_pep440_equivalent_spellings": [
+          {
+            "name": "idna",
+            "observed": "3.22",
+            "reference": "3.22.0"
+          }
+        ],
+        "reference_count": 6,
+        "reference_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22.0"
+          ]
+        ],
+        "same_name_different_version_sets": [
+          {
+            "name": "idna",
+            "observed": [
+              "3.22"
+            ],
+            "reference": [
+              "3.22.0"
+            ],
+            "system": "PYPI"
+          }
+        ]
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "PYPI",
+        "httpx",
+        "0.28.1"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [
+              [
+                "PYPI",
+                "anyio",
+                "4.16.0"
+              ],
+              [
+                "PYPI",
+                "certifi",
+                "2026.11.20"
+              ],
+              [
+                "PYPI",
+                "h11",
+                "0.16.0"
+              ],
+              [
+                "PYPI",
+                "httpcore",
+                "1.0.9"
+              ],
+              [
+                "PYPI",
+                "idna",
+                "3.22"
+              ],
+              [
+                "PYPI",
+                "typing-extensions",
+                "4.16.0"
+              ]
+            ],
+            "same_name_different_version_sets": [
+              {
+                "name": "anyio",
+                "observed": [],
+                "reference": [
+                  "4.16.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "certifi",
+                "observed": [],
+                "reference": [
+                  "2026.11.20"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "h11",
+                "observed": [],
+                "reference": [
+                  "0.16.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "httpcore",
+                "observed": [],
+                "reference": [
+                  "1.0.9"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "idna",
+                "observed": [],
+                "reference": [
+                  "3.22"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "typing-extensions",
+                "observed": [],
+                "reference": [
+                  "4.16.0"
+                ],
+                "system": "PYPI"
+              }
+            ]
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": false,
+          "wrapper_present": false
+        },
+        "requirements_projection": {
+          "comparison": {
+            "exact_matches": 6,
+            "observed_count": 6,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": false
+        }
+      },
+      "target": {
+        "platform": "x86_64-unknown-linux-gnu",
+        "python": "3.12.0"
+      }
+    },
+    {
+      "case": "httpx-windows",
+      "native_dependency_versions": [
+        [
+          "PYPI",
+          "anyio",
+          "4.16.0"
+        ],
+        [
+          "PYPI",
+          "certifi",
+          "2026.11.20"
+        ],
+        [
+          "PYPI",
+          "h11",
+          "0.16.0"
+        ],
+        [
+          "PYPI",
+          "httpcore",
+          "1.0.9"
+        ],
+        [
+          "PYPI",
+          "idna",
+          "3.22"
+        ],
+        [
+          "PYPI",
+          "typing-extensions",
+          "4.16.0"
+        ]
+      ],
+      "native_details": {
+        "native_graph_status": "not_reconstructed"
+      },
+      "provider_comparison": {
+        "exact_matches": 5,
+        "observed_count": 6,
+        "observed_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22"
+          ]
+        ],
+        "pypi_pep440_equivalent_spellings": [
+          {
+            "name": "idna",
+            "observed": "3.22",
+            "reference": "3.22.0"
+          }
+        ],
+        "reference_count": 6,
+        "reference_only": [
+          [
+            "PYPI",
+            "idna",
+            "3.22.0"
+          ]
+        ],
+        "same_name_different_version_sets": [
+          {
+            "name": "idna",
+            "observed": [
+              "3.22"
+            ],
+            "reference": [
+              "3.22.0"
+            ],
+            "system": "PYPI"
+          }
+        ]
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "PYPI",
+        "httpx",
+        "0.28.1"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [
+              [
+                "PYPI",
+                "anyio",
+                "4.16.0"
+              ],
+              [
+                "PYPI",
+                "certifi",
+                "2026.11.20"
+              ],
+              [
+                "PYPI",
+                "h11",
+                "0.16.0"
+              ],
+              [
+                "PYPI",
+                "httpcore",
+                "1.0.9"
+              ],
+              [
+                "PYPI",
+                "idna",
+                "3.22"
+              ],
+              [
+                "PYPI",
+                "typing-extensions",
+                "4.16.0"
+              ]
+            ],
+            "same_name_different_version_sets": [
+              {
+                "name": "anyio",
+                "observed": [],
+                "reference": [
+                  "4.16.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "certifi",
+                "observed": [],
+                "reference": [
+                  "2026.11.20"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "h11",
+                "observed": [],
+                "reference": [
+                  "0.16.0"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "httpcore",
+                "observed": [],
+                "reference": [
+                  "1.0.9"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "idna",
+                "observed": [],
+                "reference": [
+                  "3.22"
+                ],
+                "system": "PYPI"
+              },
+              {
+                "name": "typing-extensions",
+                "observed": [],
+                "reference": [
+                  "4.16.0"
+                ],
+                "system": "PYPI"
+              }
+            ]
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": false,
+          "wrapper_present": false
+        },
+        "requirements_projection": {
+          "comparison": {
+            "exact_matches": 6,
+            "observed_count": 6,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 6,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": false
+        }
+      },
+      "target": {
+        "platform": "x86_64-pc-windows-msvc",
+        "python": "3.12.0"
+      }
+    },
+    {
+      "case": "express-npm",
+      "native_dependency_versions": [
+        [
+          "NPM",
+          "accepts",
+          "1.3.9"
+        ],
+        [
+          "NPM",
+          "array-flatten",
+          "1.1.1"
+        ],
+        [
+          "NPM",
+          "body-parser",
+          "1.20.3"
+        ],
+        [
+          "NPM",
+          "bytes",
+          "3.1.2"
+        ],
+        [
+          "NPM",
+          "call-bind-apply-helpers",
+          "1.0.2"
+        ],
+        [
+          "NPM",
+          "call-bound",
+          "1.0.4"
+        ],
+        [
+          "NPM",
+          "content-disposition",
+          "0.5.4"
+        ],
+        [
+          "NPM",
+          "content-type",
+          "1.0.5"
+        ],
+        [
+          "NPM",
+          "cookie",
+          "0.7.1"
+        ],
+        [
+          "NPM",
+          "cookie-signature",
+          "1.0.6"
+        ],
+        [
+          "NPM",
+          "debug",
+          "2.6.9"
+        ],
+        [
+          "NPM",
+          "depd",
+          "2.0.0"
+        ],
+        [
+          "NPM",
+          "destroy",
+          "1.2.0"
+        ],
+        [
+          "NPM",
+          "dunder-proto",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "ee-first",
+          "1.1.1"
+        ],
+        [
+          "NPM",
+          "encodeurl",
+          "1.0.4"
+        ],
+        [
+          "NPM",
+          "encodeurl",
+          "2.0.3"
+        ],
+        [
+          "NPM",
+          "es-define-property",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "es-errors",
+          "1.3.0"
+        ],
+        [
+          "NPM",
+          "es-object-atoms",
+          "1.1.2"
+        ],
+        [
+          "NPM",
+          "escape-html",
+          "1.0.3"
+        ],
+        [
+          "NPM",
+          "etag",
+          "1.8.1"
+        ],
+        [
+          "NPM",
+          "finalhandler",
+          "1.3.1"
+        ],
+        [
+          "NPM",
+          "forwarded",
+          "0.2.0"
+        ],
+        [
+          "NPM",
+          "fresh",
+          "0.5.2"
+        ],
+        [
+          "NPM",
+          "function-bind",
+          "1.1.2"
+        ],
+        [
+          "NPM",
+          "get-intrinsic",
+          "1.3.0"
+        ],
+        [
+          "NPM",
+          "get-proto",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "gopd",
+          "1.2.0"
+        ],
+        [
+          "NPM",
+          "has-symbols",
+          "1.1.0"
+        ],
+        [
+          "NPM",
+          "hasown",
+          "2.0.4"
+        ],
+        [
+          "NPM",
+          "http-errors",
+          "2.0.0"
+        ],
+        [
+          "NPM",
+          "iconv-lite",
+          "0.4.24"
+        ],
+        [
+          "NPM",
+          "inherits",
+          "2.0.4"
+        ],
+        [
+          "NPM",
+          "ipaddr.js",
+          "1.9.1"
+        ],
+        [
+          "NPM",
+          "math-intrinsics",
+          "1.1.0"
+        ],
+        [
+          "NPM",
+          "media-typer",
+          "0.3.0"
+        ],
+        [
+          "NPM",
+          "merge-descriptors",
+          "1.0.3"
+        ],
+        [
+          "NPM",
+          "methods",
+          "1.1.2"
+        ],
+        [
+          "NPM",
+          "mime",
+          "1.6.0"
+        ],
+        [
+          "NPM",
+          "mime-db",
+          "1.52.0"
+        ],
+        [
+          "NPM",
+          "mime-types",
+          "2.1.35"
+        ],
+        [
+          "NPM",
+          "ms",
+          "2.0.0"
+        ],
+        [
+          "NPM",
+          "ms",
+          "2.1.3"
+        ],
+        [
+          "NPM",
+          "negotiator",
+          "0.6.5"
+        ],
+        [
+          "NPM",
+          "object-inspect",
+          "1.14.0"
+        ],
+        [
+          "NPM",
+          "on-finished",
+          "2.4.1"
+        ],
+        [
+          "NPM",
+          "parseurl",
+          "1.3.3"
+        ],
+        [
+          "NPM",
+          "path-to-regexp",
+          "0.1.12"
+        ],
+        [
+          "NPM",
+          "proxy-addr",
+          "2.0.8"
+        ],
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        [
+          "NPM",
+          "range-parser",
+          "1.2.1"
+        ],
+        [
+          "NPM",
+          "raw-body",
+          "2.5.2"
+        ],
+        [
+          "NPM",
+          "safe-buffer",
+          "5.2.1"
+        ],
+        [
+          "NPM",
+          "safer-buffer",
+          "2.1.2"
+        ],
+        [
+          "NPM",
+          "send",
+          "0.19.0"
+        ],
+        [
+          "NPM",
+          "serve-static",
+          "1.16.2"
+        ],
+        [
+          "NPM",
+          "setprototypeof",
+          "1.2.0"
+        ],
+        [
+          "NPM",
+          "side-channel",
+          "1.1.1"
+        ],
+        [
+          "NPM",
+          "side-channel-list",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "side-channel-map",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "side-channel-weakmap",
+          "1.0.2"
+        ],
+        [
+          "NPM",
+          "statuses",
+          "2.0.1"
+        ],
+        [
+          "NPM",
+          "toidentifier",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "type-is",
+          "1.6.18"
+        ],
+        [
+          "NPM",
+          "unpipe",
+          "1.0.0"
+        ],
+        [
+          "NPM",
+          "utils-merge",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "vary",
+          "1.1.2"
+        ]
+      ],
+      "native_details": {
+        "dev_locations": 0,
+        "edges": [
+          {
+            "kind": "dependency",
+            "name": "mime-types",
+            "optional": false,
+            "requirement": "~2.1.34",
+            "source": "node_modules/accepts",
+            "target": "node_modules/mime-types"
+          },
+          {
+            "kind": "dependency",
+            "name": "negotiator",
+            "optional": false,
+            "requirement": "~0.6.5",
+            "source": "node_modules/accepts",
+            "target": "node_modules/negotiator"
+          },
+          {
+            "kind": "dependency",
+            "name": "bytes",
+            "optional": false,
+            "requirement": "3.1.2",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/bytes"
+          },
+          {
+            "kind": "dependency",
+            "name": "content-type",
+            "optional": false,
+            "requirement": "~1.0.5",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/content-type"
+          },
+          {
+            "kind": "dependency",
+            "name": "debug",
+            "optional": false,
+            "requirement": "2.6.9",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/debug"
+          },
+          {
+            "kind": "dependency",
+            "name": "depd",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/depd"
+          },
+          {
+            "kind": "dependency",
+            "name": "destroy",
+            "optional": false,
+            "requirement": "1.2.0",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/destroy"
+          },
+          {
+            "kind": "dependency",
+            "name": "http-errors",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/http-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "iconv-lite",
+            "optional": false,
+            "requirement": "0.4.24",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/iconv-lite"
+          },
+          {
+            "kind": "dependency",
+            "name": "on-finished",
+            "optional": false,
+            "requirement": "2.4.1",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/on-finished"
+          },
+          {
+            "kind": "dependency",
+            "name": "qs",
+            "optional": false,
+            "requirement": "6.13.0",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/qs"
+          },
+          {
+            "kind": "dependency",
+            "name": "raw-body",
+            "optional": false,
+            "requirement": "2.5.2",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/raw-body"
+          },
+          {
+            "kind": "dependency",
+            "name": "type-is",
+            "optional": false,
+            "requirement": "~1.6.18",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/type-is"
+          },
+          {
+            "kind": "dependency",
+            "name": "unpipe",
+            "optional": false,
+            "requirement": "1.0.0",
+            "source": "node_modules/body-parser",
+            "target": "node_modules/unpipe"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/call-bind-apply-helpers",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "function-bind",
+            "optional": false,
+            "requirement": "^1.1.2",
+            "source": "node_modules/call-bind-apply-helpers",
+            "target": "node_modules/function-bind"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bind-apply-helpers",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/call-bound",
+            "target": "node_modules/call-bind-apply-helpers"
+          },
+          {
+            "kind": "dependency",
+            "name": "get-intrinsic",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/call-bound",
+            "target": "node_modules/get-intrinsic"
+          },
+          {
+            "kind": "dependency",
+            "name": "safe-buffer",
+            "optional": false,
+            "requirement": "5.2.1",
+            "source": "node_modules/content-disposition",
+            "target": "node_modules/safe-buffer"
+          },
+          {
+            "kind": "dependency",
+            "name": "ms",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/debug",
+            "target": "node_modules/ms"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bind-apply-helpers",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/dunder-proto",
+            "target": "node_modules/call-bind-apply-helpers"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/dunder-proto",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "gopd",
+            "optional": false,
+            "requirement": "^1.2.0",
+            "source": "node_modules/dunder-proto",
+            "target": "node_modules/gopd"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/es-object-atoms",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "accepts",
+            "optional": false,
+            "requirement": "~1.3.8",
+            "source": "node_modules/express",
+            "target": "node_modules/accepts"
+          },
+          {
+            "kind": "dependency",
+            "name": "array-flatten",
+            "optional": false,
+            "requirement": "1.1.1",
+            "source": "node_modules/express",
+            "target": "node_modules/array-flatten"
+          },
+          {
+            "kind": "dependency",
+            "name": "body-parser",
+            "optional": false,
+            "requirement": "1.20.3",
+            "source": "node_modules/express",
+            "target": "node_modules/body-parser"
+          },
+          {
+            "kind": "dependency",
+            "name": "content-disposition",
+            "optional": false,
+            "requirement": "0.5.4",
+            "source": "node_modules/express",
+            "target": "node_modules/content-disposition"
+          },
+          {
+            "kind": "dependency",
+            "name": "content-type",
+            "optional": false,
+            "requirement": "~1.0.4",
+            "source": "node_modules/express",
+            "target": "node_modules/content-type"
+          },
+          {
+            "kind": "dependency",
+            "name": "cookie",
+            "optional": false,
+            "requirement": "0.7.1",
+            "source": "node_modules/express",
+            "target": "node_modules/cookie"
+          },
+          {
+            "kind": "dependency",
+            "name": "cookie-signature",
+            "optional": false,
+            "requirement": "1.0.6",
+            "source": "node_modules/express",
+            "target": "node_modules/cookie-signature"
+          },
+          {
+            "kind": "dependency",
+            "name": "debug",
+            "optional": false,
+            "requirement": "2.6.9",
+            "source": "node_modules/express",
+            "target": "node_modules/debug"
+          },
+          {
+            "kind": "dependency",
+            "name": "depd",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/express",
+            "target": "node_modules/depd"
+          },
+          {
+            "kind": "dependency",
+            "name": "encodeurl",
+            "optional": false,
+            "requirement": "~2.0.0",
+            "source": "node_modules/express",
+            "target": "node_modules/encodeurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "escape-html",
+            "optional": false,
+            "requirement": "~1.0.3",
+            "source": "node_modules/express",
+            "target": "node_modules/escape-html"
+          },
+          {
+            "kind": "dependency",
+            "name": "etag",
+            "optional": false,
+            "requirement": "~1.8.1",
+            "source": "node_modules/express",
+            "target": "node_modules/etag"
+          },
+          {
+            "kind": "dependency",
+            "name": "finalhandler",
+            "optional": false,
+            "requirement": "1.3.1",
+            "source": "node_modules/express",
+            "target": "node_modules/finalhandler"
+          },
+          {
+            "kind": "dependency",
+            "name": "fresh",
+            "optional": false,
+            "requirement": "0.5.2",
+            "source": "node_modules/express",
+            "target": "node_modules/fresh"
+          },
+          {
+            "kind": "dependency",
+            "name": "http-errors",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/express",
+            "target": "node_modules/http-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "merge-descriptors",
+            "optional": false,
+            "requirement": "1.0.3",
+            "source": "node_modules/express",
+            "target": "node_modules/merge-descriptors"
+          },
+          {
+            "kind": "dependency",
+            "name": "methods",
+            "optional": false,
+            "requirement": "~1.1.2",
+            "source": "node_modules/express",
+            "target": "node_modules/methods"
+          },
+          {
+            "kind": "dependency",
+            "name": "on-finished",
+            "optional": false,
+            "requirement": "2.4.1",
+            "source": "node_modules/express",
+            "target": "node_modules/on-finished"
+          },
+          {
+            "kind": "dependency",
+            "name": "parseurl",
+            "optional": false,
+            "requirement": "~1.3.3",
+            "source": "node_modules/express",
+            "target": "node_modules/parseurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "path-to-regexp",
+            "optional": false,
+            "requirement": "0.1.12",
+            "source": "node_modules/express",
+            "target": "node_modules/path-to-regexp"
+          },
+          {
+            "kind": "dependency",
+            "name": "proxy-addr",
+            "optional": false,
+            "requirement": "~2.0.7",
+            "source": "node_modules/express",
+            "target": "node_modules/proxy-addr"
+          },
+          {
+            "kind": "dependency",
+            "name": "qs",
+            "optional": false,
+            "requirement": "6.13.0",
+            "source": "node_modules/express",
+            "target": "node_modules/qs"
+          },
+          {
+            "kind": "dependency",
+            "name": "range-parser",
+            "optional": false,
+            "requirement": "~1.2.1",
+            "source": "node_modules/express",
+            "target": "node_modules/range-parser"
+          },
+          {
+            "kind": "dependency",
+            "name": "safe-buffer",
+            "optional": false,
+            "requirement": "5.2.1",
+            "source": "node_modules/express",
+            "target": "node_modules/safe-buffer"
+          },
+          {
+            "kind": "dependency",
+            "name": "send",
+            "optional": false,
+            "requirement": "0.19.0",
+            "source": "node_modules/express",
+            "target": "node_modules/send"
+          },
+          {
+            "kind": "dependency",
+            "name": "serve-static",
+            "optional": false,
+            "requirement": "1.16.2",
+            "source": "node_modules/express",
+            "target": "node_modules/serve-static"
+          },
+          {
+            "kind": "dependency",
+            "name": "setprototypeof",
+            "optional": false,
+            "requirement": "1.2.0",
+            "source": "node_modules/express",
+            "target": "node_modules/setprototypeof"
+          },
+          {
+            "kind": "dependency",
+            "name": "statuses",
+            "optional": false,
+            "requirement": "2.0.1",
+            "source": "node_modules/express",
+            "target": "node_modules/statuses"
+          },
+          {
+            "kind": "dependency",
+            "name": "type-is",
+            "optional": false,
+            "requirement": "~1.6.18",
+            "source": "node_modules/express",
+            "target": "node_modules/type-is"
+          },
+          {
+            "kind": "dependency",
+            "name": "utils-merge",
+            "optional": false,
+            "requirement": "1.0.1",
+            "source": "node_modules/express",
+            "target": "node_modules/utils-merge"
+          },
+          {
+            "kind": "dependency",
+            "name": "vary",
+            "optional": false,
+            "requirement": "~1.1.2",
+            "source": "node_modules/express",
+            "target": "node_modules/vary"
+          },
+          {
+            "kind": "dependency",
+            "name": "debug",
+            "optional": false,
+            "requirement": "2.6.9",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/debug"
+          },
+          {
+            "kind": "dependency",
+            "name": "encodeurl",
+            "optional": false,
+            "requirement": "~2.0.0",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/encodeurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "escape-html",
+            "optional": false,
+            "requirement": "~1.0.3",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/escape-html"
+          },
+          {
+            "kind": "dependency",
+            "name": "on-finished",
+            "optional": false,
+            "requirement": "2.4.1",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/on-finished"
+          },
+          {
+            "kind": "dependency",
+            "name": "parseurl",
+            "optional": false,
+            "requirement": "~1.3.3",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/parseurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "statuses",
+            "optional": false,
+            "requirement": "2.0.1",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/statuses"
+          },
+          {
+            "kind": "dependency",
+            "name": "unpipe",
+            "optional": false,
+            "requirement": "~1.0.0",
+            "source": "node_modules/finalhandler",
+            "target": "node_modules/unpipe"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bind-apply-helpers",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/call-bind-apply-helpers"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-define-property",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/es-define-property"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-object-atoms",
+            "optional": false,
+            "requirement": "^1.1.1",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/es-object-atoms"
+          },
+          {
+            "kind": "dependency",
+            "name": "function-bind",
+            "optional": false,
+            "requirement": "^1.1.2",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/function-bind"
+          },
+          {
+            "kind": "dependency",
+            "name": "get-proto",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/get-proto"
+          },
+          {
+            "kind": "dependency",
+            "name": "gopd",
+            "optional": false,
+            "requirement": "^1.2.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/gopd"
+          },
+          {
+            "kind": "dependency",
+            "name": "has-symbols",
+            "optional": false,
+            "requirement": "^1.1.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/has-symbols"
+          },
+          {
+            "kind": "dependency",
+            "name": "hasown",
+            "optional": false,
+            "requirement": "^2.0.2",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/hasown"
+          },
+          {
+            "kind": "dependency",
+            "name": "math-intrinsics",
+            "optional": false,
+            "requirement": "^1.1.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/math-intrinsics"
+          },
+          {
+            "kind": "dependency",
+            "name": "dunder-proto",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/get-proto",
+            "target": "node_modules/dunder-proto"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-object-atoms",
+            "optional": false,
+            "requirement": "^1.0.0",
+            "source": "node_modules/get-proto",
+            "target": "node_modules/es-object-atoms"
+          },
+          {
+            "kind": "dependency",
+            "name": "function-bind",
+            "optional": false,
+            "requirement": "^1.1.2",
+            "source": "node_modules/hasown",
+            "target": "node_modules/function-bind"
+          },
+          {
+            "kind": "dependency",
+            "name": "depd",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/http-errors",
+            "target": "node_modules/depd"
+          },
+          {
+            "kind": "dependency",
+            "name": "inherits",
+            "optional": false,
+            "requirement": "2.0.4",
+            "source": "node_modules/http-errors",
+            "target": "node_modules/inherits"
+          },
+          {
+            "kind": "dependency",
+            "name": "setprototypeof",
+            "optional": false,
+            "requirement": "1.2.0",
+            "source": "node_modules/http-errors",
+            "target": "node_modules/setprototypeof"
+          },
+          {
+            "kind": "dependency",
+            "name": "statuses",
+            "optional": false,
+            "requirement": "2.0.1",
+            "source": "node_modules/http-errors",
+            "target": "node_modules/statuses"
+          },
+          {
+            "kind": "dependency",
+            "name": "toidentifier",
+            "optional": false,
+            "requirement": "1.0.1",
+            "source": "node_modules/http-errors",
+            "target": "node_modules/toidentifier"
+          },
+          {
+            "kind": "dependency",
+            "name": "safer-buffer",
+            "optional": false,
+            "requirement": ">= 2.1.2 < 3",
+            "source": "node_modules/iconv-lite",
+            "target": "node_modules/safer-buffer"
+          },
+          {
+            "kind": "dependency",
+            "name": "mime-db",
+            "optional": false,
+            "requirement": "1.52.0",
+            "source": "node_modules/mime-types",
+            "target": "node_modules/mime-db"
+          },
+          {
+            "kind": "dependency",
+            "name": "ee-first",
+            "optional": false,
+            "requirement": "1.1.1",
+            "source": "node_modules/on-finished",
+            "target": "node_modules/ee-first"
+          },
+          {
+            "kind": "dependency",
+            "name": "forwarded",
+            "optional": false,
+            "requirement": "0.2.0",
+            "source": "node_modules/proxy-addr",
+            "target": "node_modules/forwarded"
+          },
+          {
+            "kind": "dependency",
+            "name": "ipaddr.js",
+            "optional": false,
+            "requirement": "1.9.1",
+            "source": "node_modules/proxy-addr",
+            "target": "node_modules/ipaddr.js"
+          },
+          {
+            "kind": "dependency",
+            "name": "side-channel",
+            "optional": false,
+            "requirement": "^1.0.6",
+            "source": "node_modules/qs",
+            "target": "node_modules/side-channel"
+          },
+          {
+            "kind": "dependency",
+            "name": "bytes",
+            "optional": false,
+            "requirement": "3.1.2",
+            "source": "node_modules/raw-body",
+            "target": "node_modules/bytes"
+          },
+          {
+            "kind": "dependency",
+            "name": "http-errors",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/raw-body",
+            "target": "node_modules/http-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "iconv-lite",
+            "optional": false,
+            "requirement": "0.4.24",
+            "source": "node_modules/raw-body",
+            "target": "node_modules/iconv-lite"
+          },
+          {
+            "kind": "dependency",
+            "name": "unpipe",
+            "optional": false,
+            "requirement": "1.0.0",
+            "source": "node_modules/raw-body",
+            "target": "node_modules/unpipe"
+          },
+          {
+            "kind": "dependency",
+            "name": "debug",
+            "optional": false,
+            "requirement": "2.6.9",
+            "source": "node_modules/send",
+            "target": "node_modules/debug"
+          },
+          {
+            "kind": "dependency",
+            "name": "depd",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/send",
+            "target": "node_modules/depd"
+          },
+          {
+            "kind": "dependency",
+            "name": "destroy",
+            "optional": false,
+            "requirement": "1.2.0",
+            "source": "node_modules/send",
+            "target": "node_modules/destroy"
+          },
+          {
+            "kind": "dependency",
+            "name": "encodeurl",
+            "optional": false,
+            "requirement": "~1.0.2",
+            "source": "node_modules/send",
+            "target": "node_modules/send/node_modules/encodeurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "escape-html",
+            "optional": false,
+            "requirement": "~1.0.3",
+            "source": "node_modules/send",
+            "target": "node_modules/escape-html"
+          },
+          {
+            "kind": "dependency",
+            "name": "etag",
+            "optional": false,
+            "requirement": "~1.8.1",
+            "source": "node_modules/send",
+            "target": "node_modules/etag"
+          },
+          {
+            "kind": "dependency",
+            "name": "fresh",
+            "optional": false,
+            "requirement": "0.5.2",
+            "source": "node_modules/send",
+            "target": "node_modules/fresh"
+          },
+          {
+            "kind": "dependency",
+            "name": "http-errors",
+            "optional": false,
+            "requirement": "2.0.0",
+            "source": "node_modules/send",
+            "target": "node_modules/http-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "mime",
+            "optional": false,
+            "requirement": "1.6.0",
+            "source": "node_modules/send",
+            "target": "node_modules/mime"
+          },
+          {
+            "kind": "dependency",
+            "name": "ms",
+            "optional": false,
+            "requirement": "2.1.3",
+            "source": "node_modules/send",
+            "target": "node_modules/send/node_modules/ms"
+          },
+          {
+            "kind": "dependency",
+            "name": "on-finished",
+            "optional": false,
+            "requirement": "2.4.1",
+            "source": "node_modules/send",
+            "target": "node_modules/on-finished"
+          },
+          {
+            "kind": "dependency",
+            "name": "range-parser",
+            "optional": false,
+            "requirement": "~1.2.1",
+            "source": "node_modules/send",
+            "target": "node_modules/range-parser"
+          },
+          {
+            "kind": "dependency",
+            "name": "statuses",
+            "optional": false,
+            "requirement": "2.0.1",
+            "source": "node_modules/send",
+            "target": "node_modules/statuses"
+          },
+          {
+            "kind": "dependency",
+            "name": "encodeurl",
+            "optional": false,
+            "requirement": "~2.0.0",
+            "source": "node_modules/serve-static",
+            "target": "node_modules/encodeurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "escape-html",
+            "optional": false,
+            "requirement": "~1.0.3",
+            "source": "node_modules/serve-static",
+            "target": "node_modules/escape-html"
+          },
+          {
+            "kind": "dependency",
+            "name": "parseurl",
+            "optional": false,
+            "requirement": "~1.3.3",
+            "source": "node_modules/serve-static",
+            "target": "node_modules/parseurl"
+          },
+          {
+            "kind": "dependency",
+            "name": "send",
+            "optional": false,
+            "requirement": "0.19.0",
+            "source": "node_modules/serve-static",
+            "target": "node_modules/send"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/side-channel",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "object-inspect",
+            "optional": false,
+            "requirement": "^1.13.4",
+            "source": "node_modules/side-channel",
+            "target": "node_modules/object-inspect"
+          },
+          {
+            "kind": "dependency",
+            "name": "side-channel-list",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/side-channel",
+            "target": "node_modules/side-channel-list"
+          },
+          {
+            "kind": "dependency",
+            "name": "side-channel-map",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/side-channel",
+            "target": "node_modules/side-channel-map"
+          },
+          {
+            "kind": "dependency",
+            "name": "side-channel-weakmap",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/side-channel",
+            "target": "node_modules/side-channel-weakmap"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/side-channel-list",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "object-inspect",
+            "optional": false,
+            "requirement": "^1.13.4",
+            "source": "node_modules/side-channel-list",
+            "target": "node_modules/object-inspect"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bound",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/side-channel-map",
+            "target": "node_modules/call-bound"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/side-channel-map",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "get-intrinsic",
+            "optional": false,
+            "requirement": "^1.2.5",
+            "source": "node_modules/side-channel-map",
+            "target": "node_modules/get-intrinsic"
+          },
+          {
+            "kind": "dependency",
+            "name": "object-inspect",
+            "optional": false,
+            "requirement": "^1.13.3",
+            "source": "node_modules/side-channel-map",
+            "target": "node_modules/object-inspect"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bound",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/side-channel-weakmap",
+            "target": "node_modules/call-bound"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/side-channel-weakmap",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "get-intrinsic",
+            "optional": false,
+            "requirement": "^1.2.5",
+            "source": "node_modules/side-channel-weakmap",
+            "target": "node_modules/get-intrinsic"
+          },
+          {
+            "kind": "dependency",
+            "name": "object-inspect",
+            "optional": false,
+            "requirement": "^1.13.3",
+            "source": "node_modules/side-channel-weakmap",
+            "target": "node_modules/object-inspect"
+          },
+          {
+            "kind": "dependency",
+            "name": "side-channel-map",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/side-channel-weakmap",
+            "target": "node_modules/side-channel-map"
+          },
+          {
+            "kind": "dependency",
+            "name": "media-typer",
+            "optional": false,
+            "requirement": "0.3.0",
+            "source": "node_modules/type-is",
+            "target": "node_modules/media-typer"
+          },
+          {
+            "kind": "dependency",
+            "name": "mime-types",
+            "optional": false,
+            "requirement": "~2.1.24",
+            "source": "node_modules/type-is",
+            "target": "node_modules/mime-types"
+          }
+        ],
+        "identity_duplicates": [],
+        "location_identities": {
+          "node_modules/accepts": [
+            "NPM",
+            "accepts",
+            "1.3.9"
+          ],
+          "node_modules/array-flatten": [
+            "NPM",
+            "array-flatten",
+            "1.1.1"
+          ],
+          "node_modules/body-parser": [
+            "NPM",
+            "body-parser",
+            "1.20.3"
+          ],
+          "node_modules/bytes": [
+            "NPM",
+            "bytes",
+            "3.1.2"
+          ],
+          "node_modules/call-bind-apply-helpers": [
+            "NPM",
+            "call-bind-apply-helpers",
+            "1.0.2"
+          ],
+          "node_modules/call-bound": [
+            "NPM",
+            "call-bound",
+            "1.0.4"
+          ],
+          "node_modules/content-disposition": [
+            "NPM",
+            "content-disposition",
+            "0.5.4"
+          ],
+          "node_modules/content-type": [
+            "NPM",
+            "content-type",
+            "1.0.5"
+          ],
+          "node_modules/cookie": [
+            "NPM",
+            "cookie",
+            "0.7.1"
+          ],
+          "node_modules/cookie-signature": [
+            "NPM",
+            "cookie-signature",
+            "1.0.6"
+          ],
+          "node_modules/debug": [
+            "NPM",
+            "debug",
+            "2.6.9"
+          ],
+          "node_modules/depd": [
+            "NPM",
+            "depd",
+            "2.0.0"
+          ],
+          "node_modules/destroy": [
+            "NPM",
+            "destroy",
+            "1.2.0"
+          ],
+          "node_modules/dunder-proto": [
+            "NPM",
+            "dunder-proto",
+            "1.0.1"
+          ],
+          "node_modules/ee-first": [
+            "NPM",
+            "ee-first",
+            "1.1.1"
+          ],
+          "node_modules/encodeurl": [
+            "NPM",
+            "encodeurl",
+            "2.0.3"
+          ],
+          "node_modules/es-define-property": [
+            "NPM",
+            "es-define-property",
+            "1.0.1"
+          ],
+          "node_modules/es-errors": [
+            "NPM",
+            "es-errors",
+            "1.3.0"
+          ],
+          "node_modules/es-object-atoms": [
+            "NPM",
+            "es-object-atoms",
+            "1.1.2"
+          ],
+          "node_modules/escape-html": [
+            "NPM",
+            "escape-html",
+            "1.0.3"
+          ],
+          "node_modules/etag": [
+            "NPM",
+            "etag",
+            "1.8.1"
+          ],
+          "node_modules/express": [
+            "NPM",
+            "express",
+            "4.21.2"
+          ],
+          "node_modules/finalhandler": [
+            "NPM",
+            "finalhandler",
+            "1.3.1"
+          ],
+          "node_modules/forwarded": [
+            "NPM",
+            "forwarded",
+            "0.2.0"
+          ],
+          "node_modules/fresh": [
+            "NPM",
+            "fresh",
+            "0.5.2"
+          ],
+          "node_modules/function-bind": [
+            "NPM",
+            "function-bind",
+            "1.1.2"
+          ],
+          "node_modules/get-intrinsic": [
+            "NPM",
+            "get-intrinsic",
+            "1.3.0"
+          ],
+          "node_modules/get-proto": [
+            "NPM",
+            "get-proto",
+            "1.0.1"
+          ],
+          "node_modules/gopd": [
+            "NPM",
+            "gopd",
+            "1.2.0"
+          ],
+          "node_modules/has-symbols": [
+            "NPM",
+            "has-symbols",
+            "1.1.0"
+          ],
+          "node_modules/hasown": [
+            "NPM",
+            "hasown",
+            "2.0.4"
+          ],
+          "node_modules/http-errors": [
+            "NPM",
+            "http-errors",
+            "2.0.0"
+          ],
+          "node_modules/iconv-lite": [
+            "NPM",
+            "iconv-lite",
+            "0.4.24"
+          ],
+          "node_modules/inherits": [
+            "NPM",
+            "inherits",
+            "2.0.4"
+          ],
+          "node_modules/ipaddr.js": [
+            "NPM",
+            "ipaddr.js",
+            "1.9.1"
+          ],
+          "node_modules/math-intrinsics": [
+            "NPM",
+            "math-intrinsics",
+            "1.1.0"
+          ],
+          "node_modules/media-typer": [
+            "NPM",
+            "media-typer",
+            "0.3.0"
+          ],
+          "node_modules/merge-descriptors": [
+            "NPM",
+            "merge-descriptors",
+            "1.0.3"
+          ],
+          "node_modules/methods": [
+            "NPM",
+            "methods",
+            "1.1.2"
+          ],
+          "node_modules/mime": [
+            "NPM",
+            "mime",
+            "1.6.0"
+          ],
+          "node_modules/mime-db": [
+            "NPM",
+            "mime-db",
+            "1.52.0"
+          ],
+          "node_modules/mime-types": [
+            "NPM",
+            "mime-types",
+            "2.1.35"
+          ],
+          "node_modules/ms": [
+            "NPM",
+            "ms",
+            "2.0.0"
+          ],
+          "node_modules/negotiator": [
+            "NPM",
+            "negotiator",
+            "0.6.5"
+          ],
+          "node_modules/object-inspect": [
+            "NPM",
+            "object-inspect",
+            "1.14.0"
+          ],
+          "node_modules/on-finished": [
+            "NPM",
+            "on-finished",
+            "2.4.1"
+          ],
+          "node_modules/parseurl": [
+            "NPM",
+            "parseurl",
+            "1.3.3"
+          ],
+          "node_modules/path-to-regexp": [
+            "NPM",
+            "path-to-regexp",
+            "0.1.12"
+          ],
+          "node_modules/proxy-addr": [
+            "NPM",
+            "proxy-addr",
+            "2.0.8"
+          ],
+          "node_modules/qs": [
+            "NPM",
+            "qs",
+            "6.13.0"
+          ],
+          "node_modules/range-parser": [
+            "NPM",
+            "range-parser",
+            "1.2.1"
+          ],
+          "node_modules/raw-body": [
+            "NPM",
+            "raw-body",
+            "2.5.2"
+          ],
+          "node_modules/safe-buffer": [
+            "NPM",
+            "safe-buffer",
+            "5.2.1"
+          ],
+          "node_modules/safer-buffer": [
+            "NPM",
+            "safer-buffer",
+            "2.1.2"
+          ],
+          "node_modules/send": [
+            "NPM",
+            "send",
+            "0.19.0"
+          ],
+          "node_modules/send/node_modules/encodeurl": [
+            "NPM",
+            "encodeurl",
+            "1.0.4"
+          ],
+          "node_modules/send/node_modules/ms": [
+            "NPM",
+            "ms",
+            "2.1.3"
+          ],
+          "node_modules/serve-static": [
+            "NPM",
+            "serve-static",
+            "1.16.2"
+          ],
+          "node_modules/setprototypeof": [
+            "NPM",
+            "setprototypeof",
+            "1.2.0"
+          ],
+          "node_modules/side-channel": [
+            "NPM",
+            "side-channel",
+            "1.1.1"
+          ],
+          "node_modules/side-channel-list": [
+            "NPM",
+            "side-channel-list",
+            "1.0.1"
+          ],
+          "node_modules/side-channel-map": [
+            "NPM",
+            "side-channel-map",
+            "1.0.1"
+          ],
+          "node_modules/side-channel-weakmap": [
+            "NPM",
+            "side-channel-weakmap",
+            "1.0.2"
+          ],
+          "node_modules/statuses": [
+            "NPM",
+            "statuses",
+            "2.0.1"
+          ],
+          "node_modules/toidentifier": [
+            "NPM",
+            "toidentifier",
+            "1.0.1"
+          ],
+          "node_modules/type-is": [
+            "NPM",
+            "type-is",
+            "1.6.18"
+          ],
+          "node_modules/unpipe": [
+            "NPM",
+            "unpipe",
+            "1.0.0"
+          ],
+          "node_modules/utils-merge": [
+            "NPM",
+            "utils-merge",
+            "1.0.1"
+          ],
+          "node_modules/vary": [
+            "NPM",
+            "vary",
+            "1.1.2"
+          ]
+        },
+        "lock_locations": 69,
+        "optional_locations": 0,
+        "peer_locations": 0,
+        "reachable_location_depths": {
+          "node_modules/accepts": 1,
+          "node_modules/array-flatten": 1,
+          "node_modules/body-parser": 1,
+          "node_modules/bytes": 2,
+          "node_modules/call-bind-apply-helpers": 5,
+          "node_modules/call-bound": 4,
+          "node_modules/content-disposition": 1,
+          "node_modules/content-type": 1,
+          "node_modules/cookie": 1,
+          "node_modules/cookie-signature": 1,
+          "node_modules/debug": 1,
+          "node_modules/depd": 1,
+          "node_modules/destroy": 2,
+          "node_modules/dunder-proto": 6,
+          "node_modules/ee-first": 2,
+          "node_modules/encodeurl": 1,
+          "node_modules/es-define-property": 5,
+          "node_modules/es-errors": 3,
+          "node_modules/es-object-atoms": 5,
+          "node_modules/escape-html": 1,
+          "node_modules/etag": 1,
+          "node_modules/express": 0,
+          "node_modules/finalhandler": 1,
+          "node_modules/forwarded": 2,
+          "node_modules/fresh": 1,
+          "node_modules/function-bind": 5,
+          "node_modules/get-intrinsic": 4,
+          "node_modules/get-proto": 5,
+          "node_modules/gopd": 5,
+          "node_modules/has-symbols": 5,
+          "node_modules/hasown": 5,
+          "node_modules/http-errors": 1,
+          "node_modules/iconv-lite": 2,
+          "node_modules/inherits": 2,
+          "node_modules/ipaddr.js": 2,
+          "node_modules/math-intrinsics": 5,
+          "node_modules/media-typer": 2,
+          "node_modules/merge-descriptors": 1,
+          "node_modules/methods": 1,
+          "node_modules/mime": 2,
+          "node_modules/mime-db": 3,
+          "node_modules/mime-types": 2,
+          "node_modules/ms": 2,
+          "node_modules/negotiator": 2,
+          "node_modules/object-inspect": 3,
+          "node_modules/on-finished": 1,
+          "node_modules/parseurl": 1,
+          "node_modules/path-to-regexp": 1,
+          "node_modules/proxy-addr": 1,
+          "node_modules/qs": 1,
+          "node_modules/range-parser": 1,
+          "node_modules/raw-body": 2,
+          "node_modules/safe-buffer": 1,
+          "node_modules/safer-buffer": 3,
+          "node_modules/send": 1,
+          "node_modules/send/node_modules/encodeurl": 2,
+          "node_modules/send/node_modules/ms": 2,
+          "node_modules/serve-static": 1,
+          "node_modules/setprototypeof": 1,
+          "node_modules/side-channel": 2,
+          "node_modules/side-channel-list": 3,
+          "node_modules/side-channel-map": 3,
+          "node_modules/side-channel-weakmap": 3,
+          "node_modules/statuses": 1,
+          "node_modules/toidentifier": 2,
+          "node_modules/type-is": 1,
+          "node_modules/unpipe": 2,
+          "node_modules/utils-merge": 1,
+          "node_modules/vary": 1
+        },
+        "unreachable_locations": [],
+        "unresolved_edges": [],
+        "unversioned_optional_or_peer_locations": []
+      },
+      "provider_comparison": {
+        "exact_matches": 67,
+        "observed_count": 68,
+        "observed_only": [
+          [
+            "NPM",
+            "get-intrinsic",
+            "1.3.0"
+          ]
+        ],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 71,
+        "reference_only": [
+          [
+            "NPM",
+            "async-function",
+            "1.0.0"
+          ],
+          [
+            "NPM",
+            "async-generator-function",
+            "1.0.0"
+          ],
+          [
+            "NPM",
+            "generator-function",
+            "2.0.1"
+          ],
+          [
+            "NPM",
+            "get-intrinsic",
+            "1.3.1"
+          ]
+        ],
+        "same_name_different_version_sets": [
+          {
+            "name": "get-intrinsic",
+            "observed": [
+              "1.3.0"
+            ],
+            "reference": [
+              "1.3.1"
+            ],
+            "system": "NPM"
+          }
+        ]
+      },
+      "provider_edge_comparison": {
+        "exact_identity_edge_matches": 112,
+        "native_dependency_edges": 125,
+        "native_only": [
+          [
+            [
+              "NPM",
+              "call-bound",
+              "1.0.4"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "call-bind-apply-helpers",
+              "1.0.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "es-define-property",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "es-errors",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "es-object-atoms",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "function-bind",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "get-proto",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "gopd",
+              "1.2.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "has-symbols",
+              "1.1.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "hasown",
+              "2.0.4"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "math-intrinsics",
+              "1.1.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "side-channel-map",
+              "1.0.1"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "side-channel-weakmap",
+              "1.0.2"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ]
+          ]
+        ],
+        "peer_edges_reported_separately": 0,
+        "provider_edges": 128,
+        "provider_only": [
+          [
+            [
+              "NPM",
+              "call-bound",
+              "1.0.4"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "async-function",
+              "1.0.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "async-generator-function",
+              "1.0.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "call-bind-apply-helpers",
+              "1.0.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "es-define-property",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "es-errors",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "es-object-atoms",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "function-bind",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "generator-function",
+              "2.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "get-proto",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "gopd",
+              "1.2.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "has-symbols",
+              "1.1.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "hasown",
+              "2.0.4"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "math-intrinsics",
+              "1.1.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "side-channel-map",
+              "1.0.1"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "side-channel-weakmap",
+              "1.0.2"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ]
+          ]
+        ]
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "NPM",
+        "express",
+        "4.21.2"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 68,
+            "observed_count": 68,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 68,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": true
+        }
+      },
+      "target": {
+        "machine": "x86_64",
+        "platform": "linux",
+        "scope": "lock_inventory_including_optional_and_peer_metadata"
+      }
+    },
+    {
+      "case": "axios-npm",
+      "native_dependency_versions": [
+        [
+          "NPM",
+          "asynckit",
+          "0.4.0"
+        ],
+        [
+          "NPM",
+          "call-bind-apply-helpers",
+          "1.0.2"
+        ],
+        [
+          "NPM",
+          "combined-stream",
+          "1.0.8"
+        ],
+        [
+          "NPM",
+          "delayed-stream",
+          "1.0.0"
+        ],
+        [
+          "NPM",
+          "dunder-proto",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "es-define-property",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "es-errors",
+          "1.3.0"
+        ],
+        [
+          "NPM",
+          "es-object-atoms",
+          "1.1.2"
+        ],
+        [
+          "NPM",
+          "es-set-tostringtag",
+          "2.1.0"
+        ],
+        [
+          "NPM",
+          "follow-redirects",
+          "1.16.3"
+        ],
+        [
+          "NPM",
+          "form-data",
+          "4.0.7"
+        ],
+        [
+          "NPM",
+          "function-bind",
+          "1.1.2"
+        ],
+        [
+          "NPM",
+          "get-intrinsic",
+          "1.3.0"
+        ],
+        [
+          "NPM",
+          "get-proto",
+          "1.0.1"
+        ],
+        [
+          "NPM",
+          "gopd",
+          "1.2.0"
+        ],
+        [
+          "NPM",
+          "has-symbols",
+          "1.1.0"
+        ],
+        [
+          "NPM",
+          "has-tostringtag",
+          "1.0.2"
+        ],
+        [
+          "NPM",
+          "hasown",
+          "2.0.4"
+        ],
+        [
+          "NPM",
+          "math-intrinsics",
+          "1.1.0"
+        ],
+        [
+          "NPM",
+          "mime-db",
+          "1.52.0"
+        ],
+        [
+          "NPM",
+          "mime-types",
+          "2.1.35"
+        ],
+        [
+          "NPM",
+          "proxy-from-env",
+          "1.1.0"
+        ]
+      ],
+      "native_details": {
+        "dev_locations": 0,
+        "edges": [
+          {
+            "kind": "dependency",
+            "name": "follow-redirects",
+            "optional": false,
+            "requirement": "^1.15.6",
+            "source": "node_modules/axios",
+            "target": "node_modules/follow-redirects"
+          },
+          {
+            "kind": "dependency",
+            "name": "form-data",
+            "optional": false,
+            "requirement": "^4.0.0",
+            "source": "node_modules/axios",
+            "target": "node_modules/form-data"
+          },
+          {
+            "kind": "dependency",
+            "name": "proxy-from-env",
+            "optional": false,
+            "requirement": "^1.1.0",
+            "source": "node_modules/axios",
+            "target": "node_modules/proxy-from-env"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/call-bind-apply-helpers",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "function-bind",
+            "optional": false,
+            "requirement": "^1.1.2",
+            "source": "node_modules/call-bind-apply-helpers",
+            "target": "node_modules/function-bind"
+          },
+          {
+            "kind": "dependency",
+            "name": "delayed-stream",
+            "optional": false,
+            "requirement": "~1.0.0",
+            "source": "node_modules/combined-stream",
+            "target": "node_modules/delayed-stream"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bind-apply-helpers",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/dunder-proto",
+            "target": "node_modules/call-bind-apply-helpers"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/dunder-proto",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "gopd",
+            "optional": false,
+            "requirement": "^1.2.0",
+            "source": "node_modules/dunder-proto",
+            "target": "node_modules/gopd"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/es-object-atoms",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/es-set-tostringtag",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "get-intrinsic",
+            "optional": false,
+            "requirement": "^1.2.6",
+            "source": "node_modules/es-set-tostringtag",
+            "target": "node_modules/get-intrinsic"
+          },
+          {
+            "kind": "dependency",
+            "name": "has-tostringtag",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/es-set-tostringtag",
+            "target": "node_modules/has-tostringtag"
+          },
+          {
+            "kind": "dependency",
+            "name": "hasown",
+            "optional": false,
+            "requirement": "^2.0.2",
+            "source": "node_modules/es-set-tostringtag",
+            "target": "node_modules/hasown"
+          },
+          {
+            "kind": "dependency",
+            "name": "asynckit",
+            "optional": false,
+            "requirement": "^0.4.0",
+            "source": "node_modules/form-data",
+            "target": "node_modules/asynckit"
+          },
+          {
+            "kind": "dependency",
+            "name": "combined-stream",
+            "optional": false,
+            "requirement": "^1.0.8",
+            "source": "node_modules/form-data",
+            "target": "node_modules/combined-stream"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-set-tostringtag",
+            "optional": false,
+            "requirement": "^2.1.0",
+            "source": "node_modules/form-data",
+            "target": "node_modules/es-set-tostringtag"
+          },
+          {
+            "kind": "dependency",
+            "name": "hasown",
+            "optional": false,
+            "requirement": "^2.0.4",
+            "source": "node_modules/form-data",
+            "target": "node_modules/hasown"
+          },
+          {
+            "kind": "dependency",
+            "name": "mime-types",
+            "optional": false,
+            "requirement": "^2.1.35",
+            "source": "node_modules/form-data",
+            "target": "node_modules/mime-types"
+          },
+          {
+            "kind": "dependency",
+            "name": "call-bind-apply-helpers",
+            "optional": false,
+            "requirement": "^1.0.2",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/call-bind-apply-helpers"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-define-property",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/es-define-property"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-errors",
+            "optional": false,
+            "requirement": "^1.3.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/es-errors"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-object-atoms",
+            "optional": false,
+            "requirement": "^1.1.1",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/es-object-atoms"
+          },
+          {
+            "kind": "dependency",
+            "name": "function-bind",
+            "optional": false,
+            "requirement": "^1.1.2",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/function-bind"
+          },
+          {
+            "kind": "dependency",
+            "name": "get-proto",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/get-proto"
+          },
+          {
+            "kind": "dependency",
+            "name": "gopd",
+            "optional": false,
+            "requirement": "^1.2.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/gopd"
+          },
+          {
+            "kind": "dependency",
+            "name": "has-symbols",
+            "optional": false,
+            "requirement": "^1.1.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/has-symbols"
+          },
+          {
+            "kind": "dependency",
+            "name": "hasown",
+            "optional": false,
+            "requirement": "^2.0.2",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/hasown"
+          },
+          {
+            "kind": "dependency",
+            "name": "math-intrinsics",
+            "optional": false,
+            "requirement": "^1.1.0",
+            "source": "node_modules/get-intrinsic",
+            "target": "node_modules/math-intrinsics"
+          },
+          {
+            "kind": "dependency",
+            "name": "dunder-proto",
+            "optional": false,
+            "requirement": "^1.0.1",
+            "source": "node_modules/get-proto",
+            "target": "node_modules/dunder-proto"
+          },
+          {
+            "kind": "dependency",
+            "name": "es-object-atoms",
+            "optional": false,
+            "requirement": "^1.0.0",
+            "source": "node_modules/get-proto",
+            "target": "node_modules/es-object-atoms"
+          },
+          {
+            "kind": "dependency",
+            "name": "has-symbols",
+            "optional": false,
+            "requirement": "^1.0.3",
+            "source": "node_modules/has-tostringtag",
+            "target": "node_modules/has-symbols"
+          },
+          {
+            "kind": "dependency",
+            "name": "function-bind",
+            "optional": false,
+            "requirement": "^1.1.2",
+            "source": "node_modules/hasown",
+            "target": "node_modules/function-bind"
+          },
+          {
+            "kind": "dependency",
+            "name": "mime-db",
+            "optional": false,
+            "requirement": "1.52.0",
+            "source": "node_modules/mime-types",
+            "target": "node_modules/mime-db"
+          }
+        ],
+        "identity_duplicates": [],
+        "location_identities": {
+          "node_modules/asynckit": [
+            "NPM",
+            "asynckit",
+            "0.4.0"
+          ],
+          "node_modules/axios": [
+            "NPM",
+            "axios",
+            "1.7.9"
+          ],
+          "node_modules/call-bind-apply-helpers": [
+            "NPM",
+            "call-bind-apply-helpers",
+            "1.0.2"
+          ],
+          "node_modules/combined-stream": [
+            "NPM",
+            "combined-stream",
+            "1.0.8"
+          ],
+          "node_modules/delayed-stream": [
+            "NPM",
+            "delayed-stream",
+            "1.0.0"
+          ],
+          "node_modules/dunder-proto": [
+            "NPM",
+            "dunder-proto",
+            "1.0.1"
+          ],
+          "node_modules/es-define-property": [
+            "NPM",
+            "es-define-property",
+            "1.0.1"
+          ],
+          "node_modules/es-errors": [
+            "NPM",
+            "es-errors",
+            "1.3.0"
+          ],
+          "node_modules/es-object-atoms": [
+            "NPM",
+            "es-object-atoms",
+            "1.1.2"
+          ],
+          "node_modules/es-set-tostringtag": [
+            "NPM",
+            "es-set-tostringtag",
+            "2.1.0"
+          ],
+          "node_modules/follow-redirects": [
+            "NPM",
+            "follow-redirects",
+            "1.16.3"
+          ],
+          "node_modules/form-data": [
+            "NPM",
+            "form-data",
+            "4.0.7"
+          ],
+          "node_modules/function-bind": [
+            "NPM",
+            "function-bind",
+            "1.1.2"
+          ],
+          "node_modules/get-intrinsic": [
+            "NPM",
+            "get-intrinsic",
+            "1.3.0"
+          ],
+          "node_modules/get-proto": [
+            "NPM",
+            "get-proto",
+            "1.0.1"
+          ],
+          "node_modules/gopd": [
+            "NPM",
+            "gopd",
+            "1.2.0"
+          ],
+          "node_modules/has-symbols": [
+            "NPM",
+            "has-symbols",
+            "1.1.0"
+          ],
+          "node_modules/has-tostringtag": [
+            "NPM",
+            "has-tostringtag",
+            "1.0.2"
+          ],
+          "node_modules/hasown": [
+            "NPM",
+            "hasown",
+            "2.0.4"
+          ],
+          "node_modules/math-intrinsics": [
+            "NPM",
+            "math-intrinsics",
+            "1.1.0"
+          ],
+          "node_modules/mime-db": [
+            "NPM",
+            "mime-db",
+            "1.52.0"
+          ],
+          "node_modules/mime-types": [
+            "NPM",
+            "mime-types",
+            "2.1.35"
+          ],
+          "node_modules/proxy-from-env": [
+            "NPM",
+            "proxy-from-env",
+            "1.1.0"
+          ]
+        },
+        "lock_locations": 23,
+        "optional_locations": 0,
+        "peer_locations": 0,
+        "reachable_location_depths": {
+          "node_modules/asynckit": 2,
+          "node_modules/axios": 0,
+          "node_modules/call-bind-apply-helpers": 4,
+          "node_modules/combined-stream": 2,
+          "node_modules/delayed-stream": 3,
+          "node_modules/dunder-proto": 5,
+          "node_modules/es-define-property": 4,
+          "node_modules/es-errors": 3,
+          "node_modules/es-object-atoms": 4,
+          "node_modules/es-set-tostringtag": 2,
+          "node_modules/follow-redirects": 1,
+          "node_modules/form-data": 1,
+          "node_modules/function-bind": 3,
+          "node_modules/get-intrinsic": 3,
+          "node_modules/get-proto": 4,
+          "node_modules/gopd": 4,
+          "node_modules/has-symbols": 4,
+          "node_modules/has-tostringtag": 3,
+          "node_modules/hasown": 2,
+          "node_modules/math-intrinsics": 4,
+          "node_modules/mime-db": 3,
+          "node_modules/mime-types": 2,
+          "node_modules/proxy-from-env": 1
+        },
+        "unreachable_locations": [],
+        "unresolved_edges": [],
+        "unversioned_optional_or_peer_locations": []
+      },
+      "provider_comparison": {
+        "exact_matches": 21,
+        "observed_count": 22,
+        "observed_only": [
+          [
+            "NPM",
+            "get-intrinsic",
+            "1.3.0"
+          ]
+        ],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 25,
+        "reference_only": [
+          [
+            "NPM",
+            "async-function",
+            "1.0.0"
+          ],
+          [
+            "NPM",
+            "async-generator-function",
+            "1.0.0"
+          ],
+          [
+            "NPM",
+            "generator-function",
+            "2.0.1"
+          ],
+          [
+            "NPM",
+            "get-intrinsic",
+            "1.3.1"
+          ]
+        ],
+        "same_name_different_version_sets": [
+          {
+            "name": "get-intrinsic",
+            "observed": [
+              "1.3.0"
+            ],
+            "reference": [
+              "1.3.1"
+            ],
+            "system": "NPM"
+          }
+        ]
+      },
+      "provider_edge_comparison": {
+        "exact_identity_edge_matches": 23,
+        "native_dependency_edges": 34,
+        "native_only": [
+          [
+            [
+              "NPM",
+              "es-set-tostringtag",
+              "2.1.0"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "call-bind-apply-helpers",
+              "1.0.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "es-define-property",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "es-errors",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "es-object-atoms",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "function-bind",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "get-proto",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "gopd",
+              "1.2.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "has-symbols",
+              "1.1.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "hasown",
+              "2.0.4"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.0"
+            ],
+            [
+              "NPM",
+              "math-intrinsics",
+              "1.1.0"
+            ]
+          ]
+        ],
+        "peer_edges_reported_separately": 0,
+        "provider_edges": 37,
+        "provider_only": [
+          [
+            [
+              "NPM",
+              "es-set-tostringtag",
+              "2.1.0"
+            ],
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "async-function",
+              "1.0.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "async-generator-function",
+              "1.0.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "call-bind-apply-helpers",
+              "1.0.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "es-define-property",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "es-errors",
+              "1.3.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "es-object-atoms",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "function-bind",
+              "1.1.2"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "generator-function",
+              "2.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "get-proto",
+              "1.0.1"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "gopd",
+              "1.2.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "has-symbols",
+              "1.1.0"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "hasown",
+              "2.0.4"
+            ]
+          ],
+          [
+            [
+              "NPM",
+              "get-intrinsic",
+              "1.3.1"
+            ],
+            [
+              "NPM",
+              "math-intrinsics",
+              "1.1.0"
+            ]
+          ]
+        ]
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "NPM",
+        "axios",
+        "1.7.9"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 22,
+            "observed_count": 22,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 22,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": true
+        }
+      },
+      "target": {
+        "machine": "x86_64",
+        "platform": "linux",
+        "scope": "lock_inventory_including_optional_and_peer_metadata"
+      }
+    },
+    {
+      "case": "commander-npm",
+      "native_dependency_versions": [],
+      "native_details": {
+        "dev_locations": 0,
+        "edges": [],
+        "identity_duplicates": [],
+        "location_identities": {
+          "node_modules/commander": [
+            "NPM",
+            "commander",
+            "12.1.0"
+          ]
+        },
+        "lock_locations": 1,
+        "optional_locations": 0,
+        "peer_locations": 0,
+        "reachable_location_depths": {
+          "node_modules/commander": 0
+        },
+        "unreachable_locations": [],
+        "unresolved_edges": [],
+        "unversioned_optional_or_peer_locations": []
+      },
+      "provider_comparison": {
+        "exact_matches": 0,
+        "observed_count": 0,
+        "observed_only": [],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 0,
+        "reference_only": [],
+        "same_name_different_version_sets": []
+      },
+      "provider_edge_comparison": {
+        "exact_identity_edge_matches": 0,
+        "native_dependency_edges": 0,
+        "native_only": [],
+        "peer_edges_reported_separately": 0,
+        "provider_edges": 0,
+        "provider_only": []
+      },
+      "provider_graph_status": "available",
+      "root": [
+        "NPM",
+        "commander",
+        "12.1.0"
+      ],
+      "syft": {
+        "native_lock": {
+          "comparison": {
+            "exact_matches": 0,
+            "observed_count": 0,
+            "observed_only": [],
+            "pypi_pep440_equivalent_spellings": [],
+            "reference_count": 0,
+            "reference_only": [],
+            "same_name_different_version_sets": []
+          },
+          "duplicate_identities": [],
+          "invalid_or_unversioned_purls": [],
+          "other_ecosystem_purls": [],
+          "root_present": true,
+          "wrapper_present": true
+        }
+      },
+      "target": {
+        "machine": "x86_64",
+        "platform": "linux",
+        "scope": "lock_inventory_including_optional_and_peer_metadata"
+      }
+    }
+  ],
+  "provider_archive_sha256": "c8fe1342788579a0fc73ef59a6ffc5e1bd1b51a14ff7c57f9aa18fdb170fac2f",
+  "python_platform_controls": [
+    {
+      "linux_vs_windows": {
+        "exact_matches": 6,
+        "observed_count": 6,
+        "observed_only": [],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 6,
+        "reference_only": [],
+        "same_name_different_version_sets": []
+      },
+      "root": [
+        "PYPI",
+        "flask",
+        "3.1.2"
+      ]
+    },
+    {
+      "linux_vs_windows": {
+        "exact_matches": 6,
+        "observed_count": 6,
+        "observed_only": [],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 6,
+        "reference_only": [],
+        "same_name_different_version_sets": []
+      },
+      "root": [
+        "PYPI",
+        "httpx",
+        "0.28.1"
+      ]
+    },
+    {
+      "linux_vs_windows": {
+        "exact_matches": 4,
+        "observed_count": 4,
+        "observed_only": [],
+        "pypi_pep440_equivalent_spellings": [],
+        "reference_count": 4,
+        "reference_only": [],
+        "same_name_different_version_sets": []
+      },
+      "root": [
+        "PYPI",
+        "requests",
+        "2.32.5"
+      ]
+    }
+  ],
+  "schema": 1,
+  "tools": {
+    "host": "Linux x86_64",
+    "node": "v24.24.0",
+    "npm": "11.21.3",
+    "python": "3.12.16",
+    "syft": "Application:   syft\nVersion:       1.57.2\nBuildDate:     2026-11-16T19:59:16Z\nGitCommit:     1a72047fd46c72e0a12ee77e24b23d2316753d08\nGitDescription: v1.57.2\nPlatform:      linux/amd64\nGoVersion:     go1.27.3\nCompiler:      gc\nSchemaVersion: 16.1.13",
+    "uv": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+  }
+}

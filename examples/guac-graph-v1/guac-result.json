@@ -1,0 +1,1186 @@
+{
+  "all_scoped_edges": {
+    "expected": 345,
+    "extra": [],
+    "matches": 345,
+    "missing": [],
+    "observed": 345
+  },
+  "duplicate_global_edge_rows": 0,
+  "guac_version": "v1.1.0",
+  "packages": {
+    "expected": 118,
+    "extra": [],
+    "matches": 118,
+    "missing": [],
+    "observed": 118
+  },
+  "schema": 1,
+  "scopes": [
+    {
+      "depths": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 0,
+      "reachable_osv_unknown": 0,
+      "scope": "go:GO|github.com/emicklei/go-restful/v3|v3.7.4",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 1,
+        "extra": [],
+        "matches": 1,
+        "missing": [],
+        "observed": 1
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 1,
+        "extra": [],
+        "matches": 1,
+        "missing": [],
+        "observed": 1
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 1,
+      "reachable_osv_unknown": 0,
+      "scope": "go:GO|github.com/spf13/cobra|v1.9.1",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 22,
+        "extra": [],
+        "matches": 22,
+        "missing": [],
+        "observed": 22
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 34,
+        "extra": [],
+        "matches": 34,
+        "missing": [],
+        "observed": 34
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 22,
+      "reachable_osv_unknown": 0,
+      "scope": "native:axios-npm",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 0,
+      "reachable_osv_unknown": 0,
+      "scope": "native:commander-npm",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 68,
+        "extra": [],
+        "matches": 68,
+        "missing": [],
+        "observed": 68
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 125,
+        "extra": [],
+        "matches": 125,
+        "missing": [],
+        "observed": 125
+      },
+      "reachable_osv_attestations": {
+        "expected": 8,
+        "extra": [],
+        "matches": 8,
+        "missing": [],
+        "observed": 8
+      },
+      "reachable_osv_complete": 68,
+      "reachable_osv_unknown": 0,
+      "scope": "native:express-npm",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 25,
+        "extra": [],
+        "matches": 25,
+        "missing": [],
+        "observed": 25
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 37,
+        "extra": [],
+        "matches": 37,
+        "missing": [],
+        "observed": 37
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 25,
+      "reachable_osv_unknown": 0,
+      "scope": "provider:NPM|axios|1.7.9",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 0,
+      "reachable_osv_unknown": 0,
+      "scope": "provider:NPM|commander|12.1.0",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 71,
+        "extra": [],
+        "matches": 71,
+        "missing": [],
+        "observed": 71
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 128,
+        "extra": [],
+        "matches": 128,
+        "missing": [],
+        "observed": 128
+      },
+      "reachable_osv_attestations": {
+        "expected": 8,
+        "extra": [],
+        "matches": 8,
+        "missing": [],
+        "observed": 8
+      },
+      "reachable_osv_complete": 71,
+      "reachable_osv_unknown": 0,
+      "scope": "provider:NPM|express|4.21.2",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 6,
+        "extra": [],
+        "matches": 6,
+        "missing": [],
+        "observed": 6
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 8,
+        "extra": [],
+        "matches": 8,
+        "missing": [],
+        "observed": 8
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 6,
+      "reachable_osv_unknown": 0,
+      "scope": "provider:PYPI|flask|3.1.2",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 6,
+        "extra": [],
+        "matches": 6,
+        "missing": [],
+        "observed": 6
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 8,
+        "extra": [],
+        "matches": 8,
+        "missing": [],
+        "observed": 8
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 6,
+      "reachable_osv_unknown": 0,
+      "scope": "provider:PYPI|httpx|0.28.1",
+      "unknown_depth_count": 0
+    },
+    {
+      "depths": {
+        "expected": 4,
+        "extra": [],
+        "matches": 4,
+        "missing": [],
+        "observed": 4
+      },
+      "duplicate_edge_rows": 0,
+      "edges": {
+        "expected": 4,
+        "extra": [],
+        "matches": 4,
+        "missing": [],
+        "observed": 4
+      },
+      "reachable_osv_attestations": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_osv_complete": 4,
+      "reachable_osv_unknown": 0,
+      "scope": "provider:PYPI|requests|2.32.5",
+      "unknown_depth_count": 0
+    }
+  ],
+  "shared_fanout": {
+    "go": {
+      "cross_ecosystem_candidate_repositories": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_identities": 1,
+      "repository_mapped_reachable_identities": 0,
+      "shared_exact_identities": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      }
+    },
+    "native": {
+      "cross_ecosystem_candidate_repositories": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_identities": 76,
+      "repository_mapped_reachable_identities": 76,
+      "shared_exact_identities": {
+        "expected": 14,
+        "extra": [],
+        "matches": 14,
+        "missing": [],
+        "observed": 14
+      }
+    },
+    "provider": {
+      "cross_ecosystem_candidate_repositories": {
+        "expected": 0,
+        "extra": [],
+        "matches": 0,
+        "missing": [],
+        "observed": 0
+      },
+      "reachable_identities": 93,
+      "repository_mapped_reachable_identities": 93,
+      "shared_exact_identities": {
+        "expected": 19,
+        "extra": [],
+        "matches": 19,
+        "missing": [],
+        "observed": 19
+      }
+    }
+  },
+  "vulnerability_attestations": {
+    "expected": 49,
+    "extra": [],
+    "matches": 49,
+    "missing": [],
+    "observed": 49
+  },
+  "vulnerability_attestations_literal": {
+    "expected": 49,
+    "extra": [
+      [
+        [
+          "GO",
+          "github.com/emicklei/go-restful/v3",
+          "v3.7.4"
+        ],
+        "ghsa-r48q-9g5r-8q2h"
+      ],
+      [
+        [
+          "GO",
+          "github.com/emicklei/go-restful/v3",
+          "v3.7.4"
+        ],
+        "go-2022-0619"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-26pv-57r2-4g6r"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-35jp-ww65-95wh"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-3g43-6gmg-66jw"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-3p68-rc4w-qgx5"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-3w6x-2g7m-8v23"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-42h9-826w-cgv3"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-43fc-jf86-j433"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-445q-vr5w-6q77"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-4hjh-wcwx-xvwj"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-5c9x-8gcm-mpgx"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-62hf-57xw-28j9"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-6746-99mh-37fc"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-6chq-wfr3-2hj9"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-777c-7fjr-54vf"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-7q8q-rj6j-mhjq"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-898c-q2cr-xwhg"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-9fr6-4gfg-395g"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-fvcv-3m26-pcqx"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-hfxv-24rg-xrqf"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-j5f8-grm9-p9fc"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-j8rh-479h-cp32"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-jqh4-m9w3-8hp9"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-jr5f-v2jv-69x6"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-m7pr-hjqh-92cm"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-mmx7-hfxf-jppx"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-p92q-9vqr-4j8v"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-pf86-5x62-jrwf"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-pmv8-rq9r-6j72"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-pmwg-cvhr-8vh7"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-q8qp-cvcw-x6jj"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-vf2m-468p-8v99"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-vh66-26gq-q6x8"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-w9j2-pvgh-6h63"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-xhjh-pmcv-23jw"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "ghsa-xx6v-rp6x-q39c"
+      ],
+      [
+        [
+          "NPM",
+          "body-parser",
+          "1.20.3"
+        ],
+        "ghsa-27r3-jxmh-p828"
+      ],
+      [
+        [
+          "NPM",
+          "body-parser",
+          "1.20.3"
+        ],
+        "ghsa-v422-hmwv-36x6"
+      ],
+      [
+        [
+          "NPM",
+          "path-to-regexp",
+          "0.1.12"
+        ],
+        "ghsa-37ch-88jc-xwx2"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "ghsa-4mjr-xmp4-gh2g"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "ghsa-6pq8-jhm2-2vcw"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "ghsa-6rw7-vpxm-498p"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "ghsa-q8mj-m7cp-5q26"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "ghsa-w7fw-mjwx-w883"
+      ],
+      [
+        [
+          "PYPI",
+          "flask",
+          "3.1.2"
+        ],
+        "ghsa-68rp-wp8r-4726"
+      ],
+      [
+        [
+          "PYPI",
+          "flask",
+          "3.1.2"
+        ],
+        "pysec-2026-2151"
+      ],
+      [
+        [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ],
+        "ghsa-gc5v-m9x4-r6x2"
+      ],
+      [
+        [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ],
+        "pysec-2026-2275"
+      ]
+    ],
+    "matches": 0,
+    "missing": [
+      [
+        [
+          "GO",
+          "github.com/emicklei/go-restful/v3",
+          "v3.7.4"
+        ],
+        "GHSA-r48q-9g5r-8q2h"
+      ],
+      [
+        [
+          "GO",
+          "github.com/emicklei/go-restful/v3",
+          "v3.7.4"
+        ],
+        "GO-2022-0619"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-26pv-57r2-4g6r"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-35jp-ww65-95wh"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-3g43-6gmg-66jw"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-3p68-rc4w-qgx5"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-3w6x-2g7m-8v23"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-42h9-826w-cgv3"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-43fc-jf86-j433"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-445q-vr5w-6q77"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-4hjh-wcwx-xvwj"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-5c9x-8gcm-mpgx"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-62hf-57xw-28j9"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-6746-99mh-37fc"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-6chq-wfr3-2hj9"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-777c-7fjr-54vf"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-7q8q-rj6j-mhjq"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-898c-q2cr-xwhg"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-9fr6-4gfg-395g"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-fvcv-3m26-pcqx"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-hfxv-24rg-xrqf"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-j5f8-grm9-p9fc"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-j8rh-479h-cp32"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-jqh4-m9w3-8hp9"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-jr5f-v2jv-69x6"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-m7pr-hjqh-92cm"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-mmx7-hfxf-jppx"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-p92q-9vqr-4j8v"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-pf86-5x62-jrwf"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-pmv8-rq9r-6j72"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-pmwg-cvhr-8vh7"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-q8qp-cvcw-x6jj"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-vf2m-468p-8v99"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-vh66-26gq-q6x8"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-w9j2-pvgh-6h63"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-xhjh-pmcv-23jw"
+      ],
+      [
+        [
+          "NPM",
+          "axios",
+          "1.7.9"
+        ],
+        "GHSA-xx6v-rp6x-q39c"
+      ],
+      [
+        [
+          "NPM",
+          "body-parser",
+          "1.20.3"
+        ],
+        "GHSA-27r3-jxmh-p828"
+      ],
+      [
+        [
+          "NPM",
+          "body-parser",
+          "1.20.3"
+        ],
+        "GHSA-v422-hmwv-36x6"
+      ],
+      [
+        [
+          "NPM",
+          "path-to-regexp",
+          "0.1.12"
+        ],
+        "GHSA-37ch-88jc-xwx2"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "GHSA-4mjr-xmp4-gh2g"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "GHSA-6pq8-jhm2-2vcw"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "GHSA-6rw7-vpxm-498p"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "GHSA-q8mj-m7cp-5q26"
+      ],
+      [
+        [
+          "NPM",
+          "qs",
+          "6.13.0"
+        ],
+        "GHSA-w7fw-mjwx-w883"
+      ],
+      [
+        [
+          "PYPI",
+          "flask",
+          "3.1.2"
+        ],
+        "GHSA-68rp-wp8r-4726"
+      ],
+      [
+        [
+          "PYPI",
+          "flask",
+          "3.1.2"
+        ],
+        "PYSEC-2026-2151"
+      ],
+      [
+        [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ],
+        "GHSA-gc5v-m9x4-r6x2"
+      ],
+      [
+        [
+          "PYPI",
+          "requests",
+          "2.32.5"
+        ],
+        "PYSEC-2026-2275"
+      ]
+    ],
+    "observed": 49
+  },
+  "vulnerability_provenance_mismatches": []
+}

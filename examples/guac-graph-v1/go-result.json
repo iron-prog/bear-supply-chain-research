@@ -1,0 +1,545 @@
+{
+  "cases": [
+    {
+      "go_mod_dependencies": [
+        [
+          "github.com/inconshreveable/mousetrap",
+          "v1.1.0"
+        ],
+        [
+          "github.com/spf13/pflag",
+          "v1.0.6"
+        ]
+      ],
+      "imported_dependencies": [
+        {
+          "depth": 1,
+          "key": [
+            "github.com/spf13/pflag",
+            "v1.0.6"
+          ]
+        }
+      ],
+      "module_import_edges": [
+        [
+          [
+            "github.com/spf13/cobra",
+            "v1.9.1"
+          ],
+          [
+            "github.com/spf13/pflag",
+            "v1.0.6"
+          ]
+        ]
+      ],
+      "module_requirements": [
+        [
+          "example.invalid/bear-study",
+          "github.com/inconshreveable/mousetrap",
+          "v1.1.0",
+          "v1.1.0"
+        ],
+        [
+          "example.invalid/bear-study",
+          "github.com/spf13/cobra",
+          "v1.9.1",
+          "v1.9.1"
+        ],
+        [
+          "example.invalid/bear-study",
+          "github.com/spf13/pflag",
+          "v1.0.6",
+          "v1.0.6"
+        ],
+        [
+          "github.com/cpuguy83/go-md2man/v2@v2.0.6",
+          "github.com/russross/blackfriday/v2",
+          "v2.1.0",
+          "v2.1.0"
+        ],
+        [
+          "github.com/spf13/cobra@v1.9.1",
+          "github.com/cpuguy83/go-md2man/v2",
+          "v2.0.6",
+          "v2.0.6"
+        ],
+        [
+          "github.com/spf13/cobra@v1.9.1",
+          "github.com/inconshreveable/mousetrap",
+          "v1.1.0",
+          "v1.1.0"
+        ],
+        [
+          "github.com/spf13/cobra@v1.9.1",
+          "github.com/spf13/pflag",
+          "v1.0.6",
+          "v1.0.6"
+        ],
+        [
+          "github.com/spf13/cobra@v1.9.1",
+          "gopkg.in/yaml.v3",
+          "v3.0.1",
+          "v3.0.1"
+        ],
+        [
+          "gopkg.in/yaml.v3@v3.0.1",
+          "gopkg.in/check.v1",
+          "v0.0.0-20161208181325-20d25e280405",
+          "v0.0.0-20161208181325-20d25e280405"
+        ]
+      ],
+      "osv_evidence": [
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/cpuguy83/go-md2man/v2",
+            "v2.0.6"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/inconshreveable/mousetrap",
+            "v1.1.0"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/russross/blackfriday/v2",
+            "v2.1.0"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/spf13/cobra",
+            "v1.9.1"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/spf13/pflag",
+            "v1.0.6"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "gopkg.in/check.v1",
+            "v0.0.0-20161208181325-20d25e280405"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:16.573416+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "gopkg.in/yaml.v3",
+            "v3.0.1"
+          ],
+          "status": "no_match"
+        }
+      ],
+      "root": [
+        "github.com/spf13/cobra",
+        "v1.9.1"
+      ],
+      "sbom": {
+        "exact_matches": 2,
+        "expected_count": 6,
+        "extra": [],
+        "go_mod_count": 2,
+        "go_mod_matches": 2,
+        "imported_count": 1,
+        "imported_matches": 1,
+        "invalid_purls": [],
+        "missing": [
+          [
+            "github.com/cpuguy83/go-md2man/v2",
+            "v2.0.6"
+          ],
+          [
+            "github.com/russross/blackfriday/v2",
+            "v2.1.0"
+          ],
+          [
+            "gopkg.in/check.v1",
+            "v0.0.0-20161208181325-20d25e280405"
+          ],
+          [
+            "gopkg.in/yaml.v3",
+            "v3.0.1"
+          ]
+        ],
+        "observed_count": 2,
+        "root_present": true,
+        "wrapper_present": true
+      },
+      "selected_dependencies": [
+        [
+          "github.com/cpuguy83/go-md2man/v2",
+          "v2.0.6"
+        ],
+        [
+          "github.com/inconshreveable/mousetrap",
+          "v1.1.0"
+        ],
+        [
+          "github.com/russross/blackfriday/v2",
+          "v2.1.0"
+        ],
+        [
+          "github.com/spf13/pflag",
+          "v1.0.6"
+        ],
+        [
+          "gopkg.in/check.v1",
+          "v0.0.0-20161208181325-20d25e280405"
+        ],
+        [
+          "gopkg.in/yaml.v3",
+          "v3.0.1"
+        ]
+      ],
+      "selected_not_imported": [
+        [
+          "github.com/cpuguy83/go-md2man/v2",
+          "v2.0.6"
+        ],
+        [
+          "github.com/inconshreveable/mousetrap",
+          "v1.1.0"
+        ],
+        [
+          "github.com/russross/blackfriday/v2",
+          "v2.1.0"
+        ],
+        [
+          "gopkg.in/check.v1",
+          "v0.0.0-20161208181325-20d25e280405"
+        ],
+        [
+          "gopkg.in/yaml.v3",
+          "v3.0.1"
+        ]
+      ]
+    },
+    {
+      "go_mod_dependencies": [
+        [
+          "github.com/json-iterator/go",
+          "v1.1.12"
+        ],
+        [
+          "github.com/modern-go/concurrent",
+          "v0.0.0-20180228061459-e0a39a4cb421"
+        ],
+        [
+          "github.com/modern-go/reflect2",
+          "v1.0.2"
+        ]
+      ],
+      "imported_dependencies": [],
+      "module_import_edges": [],
+      "module_requirements": [
+        [
+          "example.invalid/bear-study",
+          "github.com/emicklei/go-restful/v3",
+          "v3.7.4",
+          "v3.7.4"
+        ],
+        [
+          "example.invalid/bear-study",
+          "github.com/json-iterator/go",
+          "v1.1.12",
+          "v1.1.12"
+        ],
+        [
+          "example.invalid/bear-study",
+          "github.com/modern-go/concurrent",
+          "v0.0.0-20180228061459-e0a39a4cb421",
+          "v0.0.0-20180228061459-e0a39a4cb421"
+        ],
+        [
+          "example.invalid/bear-study",
+          "github.com/modern-go/reflect2",
+          "v1.0.2",
+          "v1.0.2"
+        ],
+        [
+          "github.com/json-iterator/go@v1.1.12",
+          "github.com/davecgh/go-spew",
+          "v1.1.1",
+          "v1.1.1"
+        ],
+        [
+          "github.com/json-iterator/go@v1.1.12",
+          "github.com/google/gofuzz",
+          "v1.0.0",
+          "v1.0.0"
+        ],
+        [
+          "github.com/json-iterator/go@v1.1.12",
+          "github.com/modern-go/concurrent",
+          "v0.0.0-20180228061459-e0a39a4cb421",
+          "v0.0.0-20180228061459-e0a39a4cb421"
+        ],
+        [
+          "github.com/json-iterator/go@v1.1.12",
+          "github.com/modern-go/reflect2",
+          "v1.0.2",
+          "v1.0.2"
+        ],
+        [
+          "github.com/json-iterator/go@v1.1.12",
+          "github.com/stretchr/testify",
+          "v1.3.0",
+          "v1.3.0"
+        ],
+        [
+          "github.com/stretchr/testify@v1.3.0",
+          "github.com/davecgh/go-spew",
+          "v1.1.0",
+          "v1.1.1"
+        ],
+        [
+          "github.com/stretchr/testify@v1.3.0",
+          "github.com/pmezard/go-difflib",
+          "v1.0.0",
+          "v1.0.0"
+        ],
+        [
+          "github.com/stretchr/testify@v1.3.0",
+          "github.com/stretchr/objx",
+          "v0.1.0",
+          "v0.1.0"
+        ]
+      ],
+      "osv_evidence": [
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/davecgh/go-spew",
+            "v1.1.1"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [
+            "GHSA-r48q-9g5r-8q2h",
+            "GO-2022-0619"
+          ],
+          "key": [
+            "GO",
+            "github.com/emicklei/go-restful/v3",
+            "v3.7.4"
+          ],
+          "status": "match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/google/gofuzz",
+            "v1.0.0"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/json-iterator/go",
+            "v1.1.12"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/modern-go/concurrent",
+            "v0.0.0-20180228061459-e0a39a4cb421"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/modern-go/reflect2",
+            "v1.0.2"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/pmezard/go-difflib",
+            "v1.0.0"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/stretchr/objx",
+            "v0.1.0"
+          ],
+          "status": "no_match"
+        },
+        {
+          "captured_at": "2026-12-28T17:19:38.944543+00:00",
+          "ids": [],
+          "key": [
+            "GO",
+            "github.com/stretchr/testify",
+            "v1.3.0"
+          ],
+          "status": "no_match"
+        }
+      ],
+      "root": [
+        "github.com/emicklei/go-restful/v3",
+        "v3.7.4"
+      ],
+      "sbom": {
+        "exact_matches": 3,
+        "expected_count": 8,
+        "extra": [],
+        "go_mod_count": 3,
+        "go_mod_matches": 3,
+        "imported_count": 0,
+        "imported_matches": 0,
+        "invalid_purls": [],
+        "missing": [
+          [
+            "github.com/davecgh/go-spew",
+            "v1.1.1"
+          ],
+          [
+            "github.com/google/gofuzz",
+            "v1.0.0"
+          ],
+          [
+            "github.com/pmezard/go-difflib",
+            "v1.0.0"
+          ],
+          [
+            "github.com/stretchr/objx",
+            "v0.1.0"
+          ],
+          [
+            "github.com/stretchr/testify",
+            "v1.3.0"
+          ]
+        ],
+        "observed_count": 3,
+        "root_present": true,
+        "wrapper_present": true
+      },
+      "selected_dependencies": [
+        [
+          "github.com/davecgh/go-spew",
+          "v1.1.1"
+        ],
+        [
+          "github.com/google/gofuzz",
+          "v1.0.0"
+        ],
+        [
+          "github.com/json-iterator/go",
+          "v1.1.12"
+        ],
+        [
+          "github.com/modern-go/concurrent",
+          "v0.0.0-20180228061459-e0a39a4cb421"
+        ],
+        [
+          "github.com/modern-go/reflect2",
+          "v1.0.2"
+        ],
+        [
+          "github.com/pmezard/go-difflib",
+          "v1.0.0"
+        ],
+        [
+          "github.com/stretchr/objx",
+          "v0.1.0"
+        ],
+        [
+          "github.com/stretchr/testify",
+          "v1.3.0"
+        ]
+      ],
+      "selected_not_imported": [
+        [
+          "github.com/davecgh/go-spew",
+          "v1.1.1"
+        ],
+        [
+          "github.com/google/gofuzz",
+          "v1.0.0"
+        ],
+        [
+          "github.com/json-iterator/go",
+          "v1.1.12"
+        ],
+        [
+          "github.com/modern-go/concurrent",
+          "v0.0.0-20180228061459-e0a39a4cb421"
+        ],
+        [
+          "github.com/modern-go/reflect2",
+          "v1.0.2"
+        ],
+        [
+          "github.com/pmezard/go-difflib",
+          "v1.0.0"
+        ],
+        [
+          "github.com/stretchr/objx",
+          "v0.1.0"
+        ],
+        [
+          "github.com/stretchr/testify",
+          "v1.3.0"
+        ]
+      ]
+    }
+  ],
+  "go_version": "go version go1.27.5 linux/amd64",
+  "schema": 1,
+  "syft_version": "Application:   syft\nVersion:       1.57.2\nBuildDate:     2026-11-16T19:59:16Z\nGitCommit:     1a72047fd46c72e0a12ee77e24b23d2316753d08\nGitDescription: v1.57.2\nPlatform:      linux/amd64\nGoVersion:     go1.27.3\nCompiler:      gc\nSchemaVersion: 16.1.13"
+}
