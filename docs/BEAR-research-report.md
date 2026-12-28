@@ -46,8 +46,8 @@ uv run --offline --no-sync python -m bear_research.verify_research
 uv run --offline --no-sync pytest -q
 ```
 
-The consolidated verification command recomputes six JSON reports
-(Phase 4 has two) and the generated benchmark Markdown summary and
+The consolidated verification command recomputes seven JSON reports
+(Phase 4 has two) and both generated Markdown summaries and
 requires byte equality with the committed results. CI also runs
 this verification. The captures retain SHA-256 evidence inventories
 and anchor downstream captures to their specific input archives.
@@ -73,7 +73,8 @@ flowchart TD
 ```
 
 The analysis separates package version, repository candidate, advisory
-identifier and graph occurrence. No composite risk score is fitted.
+identifier and graph occurrence. No composite risk score is fitted to an outcome; Phase 6 stress-tests
+an illustrative index.
 OSV evidence is exact-version query evidence, not exploitability,
 reachability at runtime or proof of safety. Scorecard is a repository
 observation at a recorded commit and date, not a package-version rating.
@@ -327,6 +328,13 @@ to 0.530. These are conditional bounds and counterfactual stress
 outcomes, not validated risk probabilities. See the
 [generated results](../examples/sensitivity-v1/summary.md) for all
 scenarios and the exact input digests.
+
+## 10. Mentor-facing demonstration
+
+Use the [walkthrough](mentor-demo.md) and [architecture map](research-architecture.md)
+to reproduce and discuss the findings. The demonstration verifies frozen
+reports before presenting a compact summary; the full underlying data
+and limitations remain available in each phase.
 
 ## References and source interfaces
 

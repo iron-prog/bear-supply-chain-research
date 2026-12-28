@@ -17,6 +17,22 @@ uv run --offline --no-sync pytest -q
 After environment setup, the command replays every research phase
 without network access or native tooling. CI checks the frozen output.
 
+## Phase 7: mentor-facing reproducible demonstration
+
+Start with the [five-minute walkthrough](docs/mentor-demo.md) and
+[architecture and module map](docs/research-architecture.md). After
+setup, this one command verifies all six phases and shows the key
+results from the archived evidence:
+
+```sh
+uv run --offline --no-sync python -m bear_research.mentor_demo
+```
+
+The expected transcript is versioned in `examples/mentor-demo-v1/`.
+The project remains an independent BEAR-aligned research prototype:
+the small, purposive sample and illustrative risk model do not support
+population or predictive security claims.
+
 ## Phase 6: sensitivity, uncertainty and robustness
 
 An illustrative inherited-exposure index is stress-tested against
