@@ -1,0 +1,12 @@
+{
+  "description": "Purposive methodological pilot, not a population sample. Three PyPI and three npm roots, plus a Go graph availability control. Versions pinned before collection; dependency graphs reflect deps.dev resolution at capture time.",
+  "roots": [
+    ["PYPI", "requests", "2.32.5"],
+    ["PYPI", "flask", "3.1.2"],
+    ["PYPI", "httpx", "0.28.1"],
+    ["NPM", "express", "4.21.2"],
+    ["NPM", "axios", "1.7.9"],
+    ["NPM", "commander", "12.1.0"],
+    ["GO", "github.com/spf13/cobra", "v1.9.1"]
+  ]
+}

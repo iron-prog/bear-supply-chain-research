@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "description": "Prespecified purposive benchmark, balanced by ecosystem, not a random sample. Frozen before requests; controls are hypotheses, not guaranteed outcomes.",
+  "roots": [
+    {"key":["PYPI","requests","2.19.0"],"role":"historical-version positive hypothesis"},
+    {"key":["PYPI","click","8.1.7"],"role":"Windows-only dependency marker hypothesis"},
+    {"key":["PYPI","flask","3.1.2"],"role":"prior pilot replication"},
+    {"key":["PYPI","idna","3.10"],"role":"zero-dependency hypothesis"},
+    {"key":["PYPI","rich","13.9.4"],"role":"additional nontrivial library"},
+    {"key":["NPM","express","4.17.1"],"role":"historical transitive-positive hypothesis"},
+    {"key":["NPM","axios","1.7.9"],"role":"prior pilot replication"},
+    {"key":["NPM","commander","12.1.0"],"role":"zero-dependency control"},
+    {"key":["NPM","lodash","4.17.21"],"role":"second zero-dependency hypothesis"},
+    {"key":["NPM","yargs","17.7.2"],"role":"additional nontrivial library"},
+    {"key":["GO","github.com/spf13/cobra","v1.9.1"],"role":"prior provider availability control"},
+    {"key":["GO","github.com/emicklei/go-restful/v3","v3.7.4"],"role":"semantic import path positive control"},
+    {"key":["GO","github.com/google/uuid","v1.6.0"],"role":"zero-dependency hypothesis"},
+    {"key":["GO","github.com/pkg/errors","v0.9.1"],"role":"second zero-dependency hypothesis"},
+    {"key":["GO","github.com/rs/zerolog","v1.33.0"],"role":"additional nontrivial module"}
+  ]
+}

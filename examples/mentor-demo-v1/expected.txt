@@ -1,0 +1,52 @@
+Phase 1: verified
+Phase 2: verified
+Phase 3: verified
+Phase 4 Go: verified
+Phase 4 GUAC: verified
+Phase 5: verified
+Phase 5 Markdown summary: verified
+Phase 6: verified
+Phase 6 Markdown summary: verified
+
+BEAR independent research pilot | verified frozen evidence
+Roots: 15; target cases: 20; security responses: 375
+Primary native scope: 120 occurrences, 118 unique identities
+
+1. Repository mapping (separate Phase 1 pilot)
+  https_only: 19/93 identities with Scorecard
+  structured: 76/93 identities with Scorecard
+
+2. Scanner exact identity recovery (Phase 5; reference-specific)
+  Python raw pylock: 0/13
+  Python requirements projection: 13/13
+  npm native lock: 86/86
+  Go manifest: 8/8
+  Go selected modules: 8/21
+  Go static imports: 4/4
+  Synthetic equal-count version substitutions detected: 13/13; count-only: 0/13
+
+3. Observed inherited exposure (Phase 5, roots excluded)
+  OSV query complete: 118/118; positive: 9
+  Scorecard available: 102/118
+  Below-6 Scorecard count: 70–86 (conditional missing-evidence bound)
+  github.com/rs/zerolog@v1.33.0: golang.org/x/sys@v0.12.0, known depth 3
+
+4. GUAC round trip (separate Phase 4 pilot)
+  Packages: 118/118
+  Scoped edges: 345/345
+  Depth observations: 203/203
+  Literal advisory pairs: 0/49
+  Normalized advisory pairs: 49/49
+
+5. Sensitivity (counterfactual trials on Phase 5 evidence)
+  Rankable roots: 9/15; certain top-three: 0
+  Maximum strict reversals: 15
+  Mask trials: 240
+  Both channels masked 0%: mean interval width 0.087
+  Both channels masked 25%: mean interval width 0.306
+  Both channels masked 50%: mean interval width 0.530
+  Both channels masked 100%: mean interval width 1.000
+
+Interpretation: sample-specific observations, not calibrated risk probabilities.
+Empty scopes are unranked; no-match evidence is not proof of safety.
+Pilot GUAC results do not establish full benchmark compatibility.
